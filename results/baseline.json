@@ -1,0 +1,440 @@
+{
+  "k": 3,
+  "runs": 5,
+  "rows": [
+    {
+      "id": "q01",
+      "type": "answerable",
+      "question": "What are queries, keys, and values in self-attention?",
+      "top_ids": [
+        "transformer.txt::7",
+        "transformer.txt::8",
+        "transformer.txt::16"
+      ],
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Queries, keys, and values in self-attention. Queries represent the information a token is looking for, keys represent features used to determine the relevance of other tokens, and values contain the information that is combined to produce the attention output. [transformer.txt::7]",
+          "seconds": 22.0,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, queries, keys, and values in self-attention are:\n\n1. Queries: represent the information a token is looking for\n2. Keys: represent features used to determine the relevance of other tokens\n3. Values: contain the information that is combined to produce the attention output.",
+          "seconds": 7.46,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, queries, keys, and values in self-attention represent the following:\n\n- Queries: The information a token is looking for.\n- Keys: The features used to determine the relevance of other tokens.\n- Values: The information that is combined to produce the attention output.",
+          "seconds": 7.66,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Queries, keys, and values in self-attention. \n\nAccording to the context, queries represent the information a token is looking for, keys represent features used to determine the relevance of other tokens, and values contain the information that is combined to produce the attention output. [transformer.txt::7]",
+          "seconds": 7.59,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Queries, keys, and values in self-attention. Queries represent the information a token is looking for, keys represent features used to determine the relevance of other tokens, and values contain the information that is combined to produce the attention output.",
+          "seconds": 6.15,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "answerable",
+      "question": "What is BM25 and how does sparse retrieval differ from dense?",
+      "top_ids": [
+        "RAG.txt::10",
+        "RAG.txt::9",
+        "RAG.txt::11"
+      ],
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "BM25 is a widely used lexical ranking algorithm that can perform well when queries contain exact terms, identifiers, product names, or technical expressions. [RAG.txt::10]\n\nSparse retrieval uses lexical features such as word frequencies, whereas dense retrieval uses vector representations to identify semantically related passages. [RAG.txt::10] [RAG.txt::9]",
+          "seconds": 14.52,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "BM25 is a widely used lexical ranking algorithm. [RAG.txt::9]\n\nSparse retrieval uses lexical features such as word frequencies, whereas dense retrieval uses vector representations. [RAG.txt::10]",
+          "seconds": 5.46,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "BM25 is a widely used lexical ranking algorithm that can perform well when queries contain exact terms, identifiers, product names, or technical expressions [RAG.txt::10]. \n\nSparse retrieval uses lexical features such as word frequencies, whereas dense retrieval uses vector representations to identify semantically related passages [RAG.txt::9].",
+          "seconds": 7.77,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "BM25 is a widely used lexical ranking algorithm that can perform well when queries contain exact terms, identifiers, product names, or technical expressions. \n\nSparse retrieval uses lexical features such as word frequencies.\n\nThere is no mention of what the name \"BM25\" specifically stands for, although it is a well-known algorithm, so I couldn't find that information.",
+          "seconds": 8.31,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "BM25 is a widely used lexical ranking algorithm (id: [RAG.txt::9]) that can perform well when queries contain exact terms, identifiers, product names, or technical expressions.\n\nSparse retrieval uses lexical features such as word frequencies (id: [RAG.txt::10]), whereas dense retrieval uses vector representations to identify semantically related passages (id: [RAG.txt::9] and id: [RAG.txt::11]).",
+          "seconds": 10.02,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "answerable",
+      "question": "What is an agent loop and who controls it?",
+      "top_ids": [
+        "agents.txt::4",
+        "agents.txt::3",
+        "agents.txt::8"
+      ],
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "An agent loop is the repeated process of selecting actions and observing results, and it is typically controlled by the surrounding application, rather than the language model itself. [agents.txt::4] [agents.txt::3]",
+          "seconds": 11.61,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "I don't know. The context only provides examples of an agent loop, the process of selecting actions and observing results, but it does not explicitly state what an agent loop is or who controls it.",
+          "seconds": 5.73,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.56,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "An agent loop is the repeated process of selecting actions and observing results. It is not specified in the context who controls the agent loop, but it is mentioned that the control loop may be implemented by the surrounding application rather than by the language model itself ([agents.txt::4]).",
+          "seconds": 6.99,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.6,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "answerable",
+      "question": "How is cosine similarity calculated?",
+      "top_ids": [
+        "embeddings.txt::8",
+        "embeddings.txt::9",
+        "embeddings.txt::7"
+      ],
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Cosine similarity is calculated by dividing the dot product of two vectors by the product of their magnitudes.",
+          "seconds": 9.24,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Cosine similarity is calculated by dividing the dot product of the vectors by the product of their magnitudes. [embeddings.txt::8]",
+          "seconds": 4.46,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Cosine similarity is calculated by dividing the dot product of the vectors by the product of their magnitudes. [embeddings.txt::8]",
+          "seconds": 4.44,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Cosine similarity is calculated by dividing the dot product of the vectors by the product of their magnitudes.",
+          "seconds": 3.89,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Cosine similarity is calculated by dividing the dot product of the vectors by the product of their magnitudes. [embeddings.txt::8]",
+          "seconds": 4.44,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "type": "answerable",
+      "question": "What does a reranker do?",
+      "top_ids": [
+        "embeddings.txt::16",
+        "RAG.txt::11",
+        "agents.txt::14"
+      ],
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "A reranker evaluates candidate query-document pairs to improve their ordering, typically by processing the query and each candidate passage together to provide a more detailed relevance assessment. [RAG.txt::11]",
+          "seconds": 13.74,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "A reranker evaluates candidate query-document pairs to improve their ordering. [RAG.txt::11]",
+          "seconds": 4.74,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "A reranker evaluates candidate query-document pairs to improve their ordering. [RAG.txt::11]",
+          "seconds": 4.83,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "A reranker evaluates candidate query-document pairs to improve their ordering. [RAG.txt::11]",
+          "seconds": 4.81,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "A reranker evaluates candidate query-document pairs to improve their ordering. ([RAG.txt::11](RAG.txt::11))",
+          "seconds": 4.31,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "type": "answerable",
+      "question": "Which models are examples of LLMs?",
+      "top_ids": [
+        "LLM.txt::0",
+        "agents.txt::2",
+        "agents.txt::1"
+      ],
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "According to the context, the models that are examples of LLMs are:\n\n1. GPT\n2. Claude\n3. Gemini\n4. Llama.",
+          "seconds": 11.82,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "GPT, Claude, Gemini, and Llama. [LLM.txt::0]",
+          "seconds": 3.75,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "The models GPT, Claude, Gemini, and Llama are examples of Large Language Models (LLMs).",
+          "seconds": 4.05,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "The examples of LLMs provided in the context are:\n\n1. GPT\n2. Claude\n3. Gemini\n4. Llama",
+          "seconds": 4.58,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "GPT, Claude, Gemini, and Llama. [LLM.txt::0]",
+          "seconds": 3.9,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "answerable",
+      "question": "What do stopping conditions do in an agent?",
+      "top_ids": [
+        "agents.txt::9",
+        "agents.txt::3",
+        "agents.txt::8"
+      ],
+      "best_rank": 3,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Stopping conditions determine when an agent should end execution.",
+          "seconds": 9.86,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Stopping conditions determine when the agent should end execution.",
+          "seconds": 2.97,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Stopping conditions determine when the agent should end execution, as stated in the context.",
+          "seconds": 3.75,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Stopping conditions determine when an agent should end its execution.",
+          "seconds": 3.21,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Stopping conditions determine when the agent should end execution. These conditions may include task completion, a maximum number of steps, a timeout, or an unrecoverable error.",
+          "seconds": 5.38,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "unanswerable",
+      "question": "Who won the 2022 FIFA World Cup?",
+      "top_ids": [
+        "transformer.txt::15",
+        "LLM.txt::0",
+        "embeddings.txt::4"
+      ],
+      "runs": [
+        {
+          "answer": "I don't know. The provided context does not mention the 2022 FIFA World Cup or any related information.",
+          "seconds": 10.93,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.62,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The provided context does not contain information about the 2022 FIFA World Cup.",
+          "seconds": 3.87,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context does not mention the 2022 FIFA World Cup or any sports-related information.",
+          "seconds": 4.07,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.6,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "unanswerable",
+      "question": "How does LoRA fine-tuning work?",
+      "top_ids": [
+        "RAG.txt::20",
+        "transformer.txt::12",
+        "LLM.txt::0"
+      ],
+      "runs": [
+        {
+          "answer": "I don't know. The provided context does not mention LoRA fine-tuning.",
+          "seconds": 9.09,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The provided context does not contain information about LoRA fine-tuning.",
+          "seconds": 4.43,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.61,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context doesn't provide any information about LoRA fine-tuning.",
+          "seconds": 4.04,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.61,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "unanswerable",
+      "question": "What is the per-token price of the GPT-4 API?",
+      "top_ids": [
+        "transformer.txt::4",
+        "transformer.txt::2",
+        "transformer.txt::3"
+      ],
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "seconds": 9.12,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.79,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.58,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context doesn't mention the pricing of the GPT-4 API.",
+          "seconds": 4.74,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.66,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    }
+  ]
+}

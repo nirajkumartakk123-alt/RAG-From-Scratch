@@ -1,0 +1,214 @@
+[
+  {
+    "id": "q01",
+    "question": "What are queries, keys, and values in self-attention?",
+    "type": "answerable",
+    "evidence_chunks": [
+      "transformer.txt::7"
+    ],
+    "answer_keywords": [
+      "looking for",
+      "relevance"
+    ]
+  },
+  {
+    "id": "q02",
+    "question": "What is BM25 and how does sparse retrieval differ from dense?",
+    "type": "answerable",
+    "evidence_chunks": [
+      "RAG.txt::10",
+      "RAG.txt::9"
+    ],
+    "answer_keywords": [
+      "lexical",
+      "dense"
+    ],
+    "require_all": true
+  },
+  {
+    "id": "q03",
+    "question": "What is an agent loop and who controls it?",
+    "type": "answerable",
+    "evidence_chunks": [
+      "agents.txt::3",
+      "agents.txt::4"
+    ],
+    "answer_keywords": [
+      "application"
+    ]
+  },
+  {
+    "id": "q04",
+    "question": "How is cosine similarity calculated?",
+    "type": "answerable",
+    "evidence_chunks": [
+      "embeddings.txt::8"
+    ],
+    "answer_keywords": [
+      "dot product",
+      "magnitude"
+    ]
+  },
+  {
+    "id": "q05",
+    "question": "What does a reranker do?",
+    "type": "answerable",
+    "evidence_chunks": [
+      "RAG.txt::11",
+      "embeddings.txt::16"
+    ],
+    "answer_keywords": [
+      "order",
+      "relevance"
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "Which models are examples of LLMs?",
+    "type": "answerable",
+    "evidence_chunks": [
+      "LLM.txt::0"
+    ],
+    "answer_keywords": [
+      "GPT",
+      "Llama"
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "What do stopping conditions do in an agent?",
+    "type": "answerable",
+    "evidence_chunks": [
+      "agents.txt::8"
+    ],
+    "answer_keywords": [
+      "end"
+    ]
+  },
+  {
+    "id": "q08",
+    "question": "Who won the 2022 FIFA World Cup?",
+    "type": "unanswerable",
+    "evidence_chunks": [],
+    "answer_keywords": []
+  },
+  {
+    "id": "q09",
+    "question": "How does LoRA fine-tuning work?",
+    "type": "unanswerable",
+    "evidence_chunks": [],
+    "answer_keywords": []
+  },
+  {
+    "id": "q10",
+    "question": "What is the per-token price of the GPT-4 API?",
+    "type": "unanswerable",
+    "evidence_chunks": [],
+    "answer_keywords": []
+  },
+  {
+    "id": "q11",
+    "question": "In an LLM agent, what is responsible for deciding whether execution should continue?",
+    "type": "answerable",
+    "evidence_chunks": [
+      "agents.txt::4"
+    ],
+    "answer_keywords": [
+      "application"
+    ]
+  },
+  {
+    "id": "q12",
+    "question": "What is the difference between encoder-only and decoder-only models? Give an example of each.",
+    "type": "answerable",
+    "evidence_chunks": [
+      "transformer.txt::3"
+    ],
+    "answer_keywords": [
+      "BERT",
+      "GPT"
+    ],
+    "require_all": true
+  },
+  {
+    "id": "q13",
+    "question": "Who introduced the term RAG, and in what year?",
+    "type": "answerable",
+    "evidence_chunks": [
+      "RAG.txt::0"
+    ],
+    "answer_keywords": [
+      "Lewis",
+      "2020"
+    ],
+    "require_all": true
+  },
+  {
+    "id": "q14",
+    "question": "Which paper introduced the Transformer architecture, and when?",
+    "type": "answerable",
+    "evidence_chunks": [
+      "transformer.txt::0"
+    ],
+    "answer_keywords": [
+      "Attention Is All You Need",
+      "2017"
+    ],
+    "require_all": true
+  },
+  {
+    "id": "q15",
+    "question": "Why does retrieving more chunks not always improve a RAG answer?",
+    "type": "answerable",
+    "evidence_chunks": [
+      "RAG.txt::8"
+    ],
+    "answer_keywords": [
+      "irrelevant"
+    ]
+  },
+  {
+    "id": "q16",
+    "question": "agent stop max steps timeout",
+    "type": "answerable",
+    "evidence_chunks": [
+      "agents.txt::9"
+    ],
+    "answer_keywords": [
+      "maximum",
+      "timeout"
+    ]
+  },
+  {
+    "id": "q17",
+    "question": "What risk does prompt injection pose to agents?",
+    "type": "answerable",
+    "evidence_chunks": [
+      "agents.txt::19"
+    ],
+    "answer_keywords": [
+      "untrusted"
+    ]
+  },
+  {
+    "id": "q18",
+    "question": "What learning rate should I use with AdamW?",
+    "type": "unanswerable",
+    "evidence_chunks": [],
+    "answer_keywords": []
+  },
+  {
+    "id": "q19",
+    "question": "What is the context window size of Llama 3.2?",
+    "type": "unanswerable",
+    "evidence_chunks": [],
+    "answer_keywords": []
+  },
+  {
+    "id": "q20",
+    "question": "What embedding dimension does all-MiniLM-L6-v2 produce?",
+    "type": "unanswerable",
+    "evidence_chunks": [],
+    "answer_keywords": []
+  }
+]

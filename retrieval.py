@@ -1,10 +1,10 @@
 import numpy as np
 from sentence_transformers import SentenceTransformer
-from chunking import load_documents, build_chunks
+from chunking import load_documents, build_chunks, CHUNK_SIZE, OVERLAP
 from embedding import MODEL_NAME, embed_texts
 
-def build_index(folder = "data"):
-    chunks = build_chunks(load_documents(folder))
+def build_index(folder = "data", chunk_size = CHUNK_SIZE, overlap = OVERLAP, chunker = "fixed"):
+    chunks = build_chunks(load_documents(folder), chunk_size, overlap, chunker)
     model = SentenceTransformer(MODEL_NAME)
     vectors = embed_texts(model, [c["text"] for c in chunks])
     return model, chunks, vectors
