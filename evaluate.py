@@ -13,7 +13,7 @@ from pathlib import Path
 
 from chunking import load_documents, CHUNK_SIZE, OVERLAP
 from labels import evidence_chunk_ids, sentence_intact, validate_phrases
-from retrieval import build_index, retrieve
+from retrieval import build_index, build_bm25, retrieve_mode
 from prompting import build_prompt
 from generation import ask_llm
 
@@ -23,6 +23,8 @@ ap.add_argument("--k", type=int, default=3, help="chunks placed in the prompt")
 ap.add_argument("--chunk-size", type=int, default=CHUNK_SIZE, help="characters per chunk")
 ap.add_argument("--chunker", choices=["fixed", "sentence"], default="fixed", help="how documents are cut into chunks")
 ap.add_argument("--overlap", type=int, default=OVERLAP, help="characters shared by neighbouring chunks")
+ap.add_argument("--retriever", choices=["dense", "bm25", "hybrid"], default="dense", help="how chunks are ranked")
+ap.add_argument("--eval", default="eval_set.json", help="which question file to score")
 ap.add_argument("--no-llm", action="store_true")
 ap.add_argument("--out", default=None, help="save full results as JSON, e.g. results/baseline.json")
 args = ap.parse_args()
@@ -33,9 +35,10 @@ def is_refusal(text):
     return "don't know" in t or "do not know" in t
 
 
-cases = json.loads(Path("eval_set.json").read_text(encoding="utf-8"))
+cases = json.loads(Path(args.eval).read_text(encoding="utf-8"))
 model, chunks, vectors = build_index(chunk_size=args.chunk_size, overlap=args.overlap, chunker=args.chunker)
-print(f"chunking: {args.chunker} size={args.chunk_size} overlap={args.overlap} -> {len(chunks)} chunks, mean length {statistics.mean(len(c['text']) for c in chunks):.0f} chars, k={args.k}")
+bm25 = build_bm25(chunks)
+print(f"chunking: {args.chunker} size={args.chunk_size} overlap={args.overlap} -> {len(chunks)} chunks, retriever={args.retriever}, mean length {statistics.mean(len(c['text']) for c in chunks):.0f} chars, k={args.k}")
 
 problems = validate_phrases(cases, load_documents("data"))
 if problems:
@@ -44,7 +47,7 @@ if problems:
 rows = []
 for case in cases:
     # Rank ALL chunks so we can see where the evidence sits, not just whether it is in the top k.
-    ranked = retrieve(case["question"], model, chunks, vectors, k=len(chunks))
+    ranked = retrieve_mode(args.retriever, case["question"], model, chunks, vectors, bm25, k=len(chunks))
     ids = [r["id"] for r in ranked]
     row = {"id": case["id"], "type": case["type"], "question": case["question"],
            "top_ids": ids[:args.k],
@@ -128,5 +131,5 @@ if not args.no_llm:
 
 if args.out:
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
-    Path(args.out).write_text(json.dumps({"k": args.k, "runs": args.runs, "chunker": args.chunker, "chunk_size": args.chunk_size, "overlap": args.overlap, "n_chunks": len(chunks), "rows": rows}, indent=2), encoding="utf-8")
+    Path(args.out).write_text(json.dumps({"k": args.k, "runs": args.runs, "chunker": args.chunker, "retriever": args.retriever, "chunk_size": args.chunk_size, "overlap": args.overlap, "n_chunks": len(chunks), "rows": rows}, indent=2), encoding="utf-8")
     print("\nsaved", args.out)

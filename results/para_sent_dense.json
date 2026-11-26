@@ -1,0 +1,318 @@
+{
+  "k": 3,
+  "runs": 3,
+  "chunker": "sentence",
+  "retriever": "dense",
+  "chunk_size": 500,
+  "overlap": 100,
+  "n_chunks": 82,
+  "rows": [
+    {
+      "id": "q01",
+      "type": "answerable",
+      "question": "In a Transformer's attention layer, what role does each of the three learned vectors play for a token?",
+      "top_ids": [
+        "transformer.txt::11",
+        "transformer.txt::6",
+        "transformer.txt::10"
+      ],
+      "context_chars": 1118,
+      "evidence_ids": [
+        "transformer.txt::8"
+      ],
+      "sentence_intact": true,
+      "best_rank": 12,
+      "hit": false
+    },
+    {
+      "id": "q02",
+      "type": "answerable",
+      "question": "Which popular keyword-based ranking function exists, and how does it differ from embedding-based search?",
+      "top_ids": [
+        "embeddings.txt::2",
+        "embeddings.txt::16",
+        "RAG.txt::7"
+      ],
+      "context_chars": 1325,
+      "evidence_ids": [
+        "RAG.txt::9"
+      ],
+      "sentence_intact": true,
+      "best_rank": 9,
+      "hit": false
+    },
+    {
+      "id": "q03",
+      "type": "answerable",
+      "question": "What do we call the cycle of choosing an action and then observing its outcome, and which part of the system runs it?",
+      "top_ids": [
+        "agents.txt::3",
+        "agents.txt::13",
+        "agents.txt::8"
+      ],
+      "context_chars": 1332,
+      "evidence_ids": [
+        "agents.txt::3"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true
+    },
+    {
+      "id": "q04",
+      "type": "answerable",
+      "question": "What computation gives the angle-based similarity between two embedding vectors?",
+      "top_ids": [
+        "embeddings.txt::8",
+        "embeddings.txt::10",
+        "embeddings.txt::9"
+      ],
+      "context_chars": 1383,
+      "evidence_ids": [
+        "embeddings.txt::8"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true
+    },
+    {
+      "id": "q05",
+      "type": "answerable",
+      "question": "After a first search returns candidate passages, what can be done to sort them more accurately?",
+      "top_ids": [
+        "RAG.txt::11",
+        "RAG.txt::10",
+        "RAG.txt::8"
+      ],
+      "context_chars": 1377,
+      "evidence_ids": [
+        "embeddings.txt::16",
+        "RAG.txt::10",
+        "RAG.txt::11"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true
+    },
+    {
+      "id": "q06",
+      "type": "answerable",
+      "question": "Can you name a few widely used large language models?",
+      "top_ids": [
+        "LLM.txt::0",
+        "transformer.txt::16",
+        "transformer.txt::15"
+      ],
+      "context_chars": 1346,
+      "evidence_ids": [
+        "LLM.txt::0"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true
+    },
+    {
+      "id": "q07",
+      "type": "answerable",
+      "question": "How does an agent know when to quit working on a task?",
+      "top_ids": [
+        "agents.txt::8",
+        "agents.txt::3",
+        "agents.txt::13"
+      ],
+      "context_chars": 1332,
+      "evidence_ids": [
+        "agents.txt::8"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true
+    },
+    {
+      "id": "q08",
+      "type": "unanswerable",
+      "question": "Who won the 2022 FIFA World Cup?",
+      "top_ids": [
+        "transformer.txt::16",
+        "LLM.txt::0",
+        "embeddings.txt::4"
+      ],
+      "context_chars": 1290
+    },
+    {
+      "id": "q09",
+      "type": "unanswerable",
+      "question": "How does LoRA fine-tuning work?",
+      "top_ids": [
+        "transformer.txt::15",
+        "RAG.txt::20",
+        "agents.txt::2"
+      ],
+      "context_chars": 1023
+    },
+    {
+      "id": "q10",
+      "type": "unanswerable",
+      "question": "What is the per-token price of the GPT-4 API?",
+      "top_ids": [
+        "transformer.txt::13",
+        "transformer.txt::3",
+        "transformer.txt::4"
+      ],
+      "context_chars": 1353
+    },
+    {
+      "id": "q11",
+      "type": "answerable",
+      "question": "In an agent system, which component has the final say on whether to keep going?",
+      "top_ids": [
+        "agents.txt::9",
+        "agents.txt::3",
+        "agents.txt::2"
+      ],
+      "context_chars": 1339,
+      "evidence_ids": [
+        "agents.txt::4"
+      ],
+      "sentence_intact": true,
+      "best_rank": 9,
+      "hit": false
+    },
+    {
+      "id": "q12",
+      "type": "answerable",
+      "question": "Which Transformer variant is mainly used for understanding text and which for writing it? Name an example of each.",
+      "top_ids": [
+        "transformer.txt::2",
+        "transformer.txt::3",
+        "transformer.txt::0"
+      ],
+      "context_chars": 1391,
+      "evidence_ids": [
+        "transformer.txt::3"
+      ],
+      "sentence_intact": true,
+      "best_rank": 2,
+      "hit": true
+    },
+    {
+      "id": "q13",
+      "type": "answerable",
+      "question": "Who is credited with coining the name RAG, and in what year?",
+      "top_ids": [
+        "RAG.txt::1",
+        "RAG.txt::14",
+        "RAG.txt::19"
+      ],
+      "context_chars": 1330,
+      "evidence_ids": [
+        "RAG.txt::0",
+        "RAG.txt::1"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true
+    },
+    {
+      "id": "q14",
+      "type": "answerable",
+      "question": "Which research article first presented the Transformer, and in which year?",
+      "top_ids": [
+        "transformer.txt::0",
+        "transformer.txt::2",
+        "transformer.txt::6"
+      ],
+      "context_chars": 1191,
+      "evidence_ids": [
+        "transformer.txt::0"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true
+    },
+    {
+      "id": "q15",
+      "type": "answerable",
+      "question": "Why can fetching a larger number of passages hurt answer quality?",
+      "top_ids": [
+        "RAG.txt::8",
+        "embeddings.txt::13",
+        "RAG.txt::4"
+      ],
+      "context_chars": 1473,
+      "evidence_ids": [
+        "RAG.txt::8"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true
+    },
+    {
+      "id": "q16",
+      "type": "answerable",
+      "question": "How can an agent be kept from looping forever?",
+      "top_ids": [
+        "agents.txt::9",
+        "agents.txt::3",
+        "agents.txt::8"
+      ],
+      "context_chars": 1306,
+      "evidence_ids": [
+        "agents.txt::9"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true
+    },
+    {
+      "id": "q17",
+      "type": "answerable",
+      "question": "How can malicious content in the data an agent reads hijack its behaviour?",
+      "top_ids": [
+        "agents.txt::19",
+        "agents.txt::4",
+        "agents.txt::0"
+      ],
+      "context_chars": 1277,
+      "evidence_ids": [
+        "agents.txt::19"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true
+    },
+    {
+      "id": "q18",
+      "type": "unanswerable",
+      "question": "What learning rate should I use with AdamW?",
+      "top_ids": [
+        "transformer.txt::13",
+        "embeddings.txt::15",
+        "transformer.txt::17"
+      ],
+      "context_chars": 1345
+    },
+    {
+      "id": "q19",
+      "type": "unanswerable",
+      "question": "What is the context window size of Llama 3.2?",
+      "top_ids": [
+        "LLM.txt::0",
+        "agents.txt::2",
+        "transformer.txt::16"
+      ],
+      "context_chars": 1420
+    },
+    {
+      "id": "q20",
+      "type": "unanswerable",
+      "question": "What embedding dimension does all-MiniLM-L6-v2 produce?",
+      "top_ids": [
+        "embeddings.txt::1",
+        "embeddings.txt::0",
+        "transformer.txt::5"
+      ],
+      "context_chars": 1404
+    }
+  ]
+}

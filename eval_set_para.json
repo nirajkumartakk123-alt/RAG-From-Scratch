@@ -1,0 +1,341 @@
+[
+  {
+    "id": "q01",
+    "question": "In a Transformer's attention layer, what role does each of the three learned vectors play for a token?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "transformer.txt",
+        "phrase": "Queries represent the information a token is looking for",
+        "sentence": "Queries represent the information a token is looking for, keys represent features used to determine the relevance of other tokens"
+      }
+    ],
+    "legacy_chunks": [
+      "transformer.txt::7"
+    ],
+    "answer_keywords": [
+      "looking for",
+      "relevance"
+    ]
+  },
+  {
+    "id": "q02",
+    "question": "Which popular keyword-based ranking function exists, and how does it differ from embedding-based search?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "RAG.txt",
+        "phrase": "BM25 is a widely used lexical ranking algorithm",
+        "sentence": "BM25 is a widely used lexical ranking algorithm"
+      },
+      {
+        "source": "RAG.txt",
+        "phrase": "whereas sparse retrieval uses lexical features",
+        "sentence": "Dense retrieval uses vector representations to identify semantically related passages, whereas sparse retrieval uses lexical features"
+      }
+    ],
+    "legacy_chunks": [
+      "RAG.txt::10",
+      "RAG.txt::9"
+    ],
+    "answer_keywords": [
+      "lexical",
+      "dense"
+    ],
+    "require_all": true
+  },
+  {
+    "id": "q03",
+    "question": "What do we call the cycle of choosing an action and then observing its outcome, and which part of the system runs it?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "agents.txt",
+        "phrase": "is commonly called an agent loop",
+        "sentence": "is commonly called an agent loop"
+      },
+      {
+        "source": "agents.txt",
+        "phrase": "The control loop may be implemented by the surrounding application",
+        "sentence": "The control loop may be implemented by the surrounding application rather than by the language model itself"
+      }
+    ],
+    "legacy_chunks": [
+      "agents.txt::3",
+      "agents.txt::4"
+    ],
+    "answer_keywords": [
+      "application"
+    ]
+  },
+  {
+    "id": "q04",
+    "question": "What computation gives the angle-based similarity between two embedding vectors?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "embeddings.txt",
+        "phrase": "dividing the dot product of the vectors by the product of their magnitudes",
+        "sentence": "It is calculated by dividing the dot product of the vectors by the product of their magnitudes"
+      }
+    ],
+    "legacy_chunks": [
+      "embeddings.txt::8"
+    ],
+    "answer_keywords": [
+      "dot product",
+      "magnitude"
+    ]
+  },
+  {
+    "id": "q05",
+    "question": "After a first search returns candidate passages, what can be done to sort them more accurately?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "RAG.txt",
+        "phrase": "A reranker can then evaluate candidate query-document pairs",
+        "sentence": "A reranker can then evaluate candidate query-document pairs to improve their ordering"
+      },
+      {
+        "source": "embeddings.txt",
+        "phrase": "A reranker can further improve retrieval by examining query-document pairs",
+        "sentence": "A reranker can further improve retrieval by examining query-document pairs and assigning more precise relevance scores"
+      }
+    ],
+    "legacy_chunks": [
+      "RAG.txt::11",
+      "embeddings.txt::16"
+    ],
+    "answer_keywords": [
+      "order",
+      "relevance"
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "Can you name a few widely used large language models?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "LLM.txt",
+        "phrase": "Popular examples include GPT, Claude, Gemini, and Llama",
+        "sentence": "Popular examples include GPT, Claude, Gemini, and Llama"
+      }
+    ],
+    "legacy_chunks": [
+      "LLM.txt::0"
+    ],
+    "answer_keywords": [
+      "GPT",
+      "Llama"
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "How does an agent know when to quit working on a task?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "agents.txt",
+        "phrase": "Stopping conditions determine when the agent should end execution",
+        "sentence": "Stopping conditions determine when the agent should end execution"
+      }
+    ],
+    "legacy_chunks": [
+      "agents.txt::8"
+    ],
+    "answer_keywords": [
+      "end"
+    ]
+  },
+  {
+    "id": "q08",
+    "question": "Who won the 2022 FIFA World Cup?",
+    "type": "unanswerable",
+    "evidence": [],
+    "legacy_chunks": [],
+    "answer_keywords": []
+  },
+  {
+    "id": "q09",
+    "question": "How does LoRA fine-tuning work?",
+    "type": "unanswerable",
+    "evidence": [],
+    "legacy_chunks": [],
+    "answer_keywords": []
+  },
+  {
+    "id": "q10",
+    "question": "What is the per-token price of the GPT-4 API?",
+    "type": "unanswerable",
+    "evidence": [],
+    "legacy_chunks": [],
+    "answer_keywords": []
+  },
+  {
+    "id": "q11",
+    "question": "In an agent system, which component has the final say on whether to keep going?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "agents.txt",
+        "phrase": "determines whether execution should continue",
+        "sentence": "the application manages state, enforces permissions, executes tools, and determines whether execution should continue"
+      }
+    ],
+    "legacy_chunks": [
+      "agents.txt::4"
+    ],
+    "answer_keywords": [
+      "application",
+      "stopping condition"
+    ],
+    "note": "accept either the controller (application, agents::4) or the mechanism (stopping conditions, agents::8/9). Scores conclusion correctness, not grounding."
+  },
+  {
+    "id": "q12",
+    "question": "Which Transformer variant is mainly used for understanding text and which for writing it? Name an example of each.",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "transformer.txt",
+        "phrase": "Encoder-only models, such as BERT, are commonly used for language understanding",
+        "sentence": "Encoder-only models, such as BERT, are commonly used for language understanding and representation tasks, whereas decoder-only models, such as GPT, are widely used for text generation"
+      },
+      {
+        "source": "transformer.txt",
+        "phrase": "decoder-only models, such as GPT, are widely used for text generation",
+        "sentence": "Encoder-only models, such as BERT, are commonly used for language understanding and representation tasks, whereas decoder-only models, such as GPT, are widely used for text generation"
+      }
+    ],
+    "legacy_chunks": [
+      "transformer.txt::3"
+    ],
+    "answer_keywords": [
+      "BERT",
+      "GPT"
+    ],
+    "require_all": true
+  },
+  {
+    "id": "q13",
+    "question": "Who is credited with coining the name RAG, and in what year?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "RAG.txt",
+        "phrase": "introduced in a 2020 research paper by Patrick Lewis",
+        "sentence": "The term was introduced in a 2020 research paper by Patrick Lewis and collaborators"
+      }
+    ],
+    "legacy_chunks": [
+      "RAG.txt::0"
+    ],
+    "answer_keywords": [
+      "Lewis",
+      "2020"
+    ],
+    "require_all": true
+  },
+  {
+    "id": "q14",
+    "question": "Which research article first presented the Transformer, and in which year?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "transformer.txt",
+        "phrase": "*Attention Is All You Need*, published by Google researchers in 2017",
+        "sentence": "Transformers were introduced in the research paper *Attention Is All You Need*, published by Google researchers in 2017"
+      }
+    ],
+    "legacy_chunks": [
+      "transformer.txt::0"
+    ],
+    "answer_keywords": [
+      "Attention Is All You Need",
+      "2017"
+    ],
+    "require_all": true
+  },
+  {
+    "id": "q15",
+    "question": "Why can fetching a larger number of passages hurt answer quality?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "RAG.txt",
+        "phrase": "excessive context can introduce irrelevant information",
+        "sentence": "Retrieving more chunks does not automatically improve the answer because excessive context can introduce irrelevant information"
+      }
+    ],
+    "legacy_chunks": [
+      "RAG.txt::8"
+    ],
+    "answer_keywords": [
+      "irrelevant"
+    ],
+    "note": "keyword unchanged. Keyword cannot separate chunk-size reasoning (RAG::4) from retrieval-count reasoning (RAG::8); cited chunk id is logged as a diagnostic by rescore.py."
+  },
+  {
+    "id": "q16",
+    "question": "How can an agent be kept from looping forever?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "agents.txt",
+        "phrase": "A maximum iteration count can prevent an agent from continuing indefinitely",
+        "sentence": "A maximum iteration count can prevent an agent from continuing indefinitely when it cannot make meaningful progress"
+      }
+    ],
+    "legacy_chunks": [
+      "agents.txt::9"
+    ],
+    "answer_keywords": [
+      "maximum",
+      "timeout"
+    ]
+  },
+  {
+    "id": "q17",
+    "question": "How can malicious content in the data an agent reads hijack its behaviour?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "agents.txt",
+        "phrase": "Prompt injection can occur when untrusted content attempts to manipulate",
+        "sentence": "Prompt injection can occur when untrusted content attempts to manipulate an agent's behavior"
+      }
+    ],
+    "legacy_chunks": [
+      "agents.txt::19"
+    ],
+    "answer_keywords": [
+      "untrusted"
+    ]
+  },
+  {
+    "id": "q18",
+    "question": "What learning rate should I use with AdamW?",
+    "type": "unanswerable",
+    "evidence": [],
+    "legacy_chunks": [],
+    "answer_keywords": []
+  },
+  {
+    "id": "q19",
+    "question": "What is the context window size of Llama 3.2?",
+    "type": "unanswerable",
+    "evidence": [],
+    "legacy_chunks": [],
+    "answer_keywords": []
+  },
+  {
+    "id": "q20",
+    "question": "What embedding dimension does all-MiniLM-L6-v2 produce?",
+    "type": "unanswerable",
+    "evidence": [],
+    "legacy_chunks": [],
+    "answer_keywords": []
+  }
+]
