@@ -1,0 +1,960 @@
+{
+  "k": 3,
+  "runs": 5,
+  "chunker": "sentence",
+  "retriever": "hybrid",
+  "temperature": null,
+  "rules_file": null,
+  "chunk_size": 500,
+  "overlap": 100,
+  "n_chunks": 82,
+  "rows": [
+    {
+      "id": "q01",
+      "type": "answerable",
+      "question": "What are queries, keys, and values in self-attention?",
+      "top_ids": [
+        "transformer.txt::8",
+        "transformer.txt::7",
+        "transformer.txt::9"
+      ],
+      "context_chars": 1260,
+      "evidence_ids": [
+        "transformer.txt::8"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Queries, keys, and values are components of self-attention, which represent the information a token is looking for (queries), features used to determine the relevance of other tokens (keys), and the information that is combined to produce the attention output (values). [transformer.txt::8]",
+          "seconds": 21.3,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, queries, keys, and values in self-attention are:\n\n1. Queries: represent the information a token is looking for ( [transformer.txt::8] )\n2. Keys: represent features used to determine the relevance of other tokens ( [transformer.txt::8] )\n3. Values: contain the information that is combined to produce the attention output ( [transformer.txt::8] )\n\nThese are the three components of self-attention, as described in [transformer.txt::7] and [transformer.txt::8].",
+          "seconds": 13.06,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Queries, keys, and values in self-attention are components used to calculate attention scores and produce the attention output. They are created using learned linear transformations of token representations.",
+          "seconds": 5.17,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "According to the context, queries, keys, and values are components of self-attention, with queries representing what a token is looking for, keys representing features used to determine the relevance of other tokens, and values containing the information that is combined to produce the attention output.",
+          "seconds": 6.98,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Queries, keys, and values in self-attention are the three important components used in the self-attention mechanism. According to [transformer.txt::8], \"Query, key, and value vectors are created using learned linear transformations of token representations.\"\n\nIn simpler terms, queries represent the information a token is looking for, keys represent features used to determine the relevance of other tokens, and values contain the information that is combined to produce the attention output.",
+          "seconds": 10.46,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "answerable",
+      "question": "What is BM25 and how does sparse retrieval differ from dense?",
+      "top_ids": [
+        "RAG.txt::9",
+        "RAG.txt::10",
+        "RAG.txt::8"
+      ],
+      "context_chars": 1330,
+      "evidence_ids": [
+        "RAG.txt::9"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "BM25 is a widely used lexical ranking algorithm that can perform well when queries contain exact terms, identifiers, product names, or technical expressions.\n\nSparse retrieval uses lexical features such as word frequencies, whereas dense retrieval uses vector representations to identify semantically related passages.",
+          "seconds": 14.24,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "BM25 is a widely used lexical ranking algorithm. \n\nSparse retrieval uses lexical features such as word frequencies, whereas dense retrieval uses vector representations.",
+          "seconds": 5.39,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "BM25 is a widely used lexical ranking algorithm that can perform well when queries contain exact terms, identifiers, product names, or technical expressions. [RAG.txt::10]\n\nSparse retrieval uses lexical features such as word frequencies, whereas dense retrieval uses vector representations to identify semantically related passages. [RAG.txt::9]",
+          "seconds": 8.89,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, BM25 is a widely used lexical ranking algorithm that can perform well when queries contain exact terms, identifiers, product names, or technical expressions. [RAG.txt::8]\n\nSparse retrieval uses lexical features such as word frequencies, whereas dense retrieval uses vector representations to identify semantically related passages. [RAG.txt::9]",
+          "seconds": 8.53,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "BM25 is a widely used lexical ranking algorithm. Sparse retrieval uses lexical features such as word frequencies, whereas dense retrieval uses vector representations to identify semantically related passages. \n\n[Id: RAG.txt::8]",
+          "seconds": 6.29,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "answerable",
+      "question": "What is an agent loop and who controls it?",
+      "top_ids": [
+        "agents.txt::3",
+        "agents.txt::8",
+        "agents.txt::7"
+      ],
+      "context_chars": 1245,
+      "evidence_ids": [
+        "agents.txt::3"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "According to the context, an agent loop refers to the repeated process of selecting actions and observing results. However, the text does not explicitly state who controls the agent loop.\n\nAccording to [agents.txt::3], the control loop may be implemented by the surrounding application rather than by the language model itself.",
+          "seconds": 12.79,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "I don't know. The context does not provide a clear answer to the question about who controls the agent loop. However, it does explain that an agent loop is the repeated process of selecting actions and observing results, and that it may be implemented by the surrounding application or the language model itself.",
+          "seconds": 7.26,
+          "refused": true,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, an agent loop is the \"repeated process of selecting actions and observing results\". However, the question of who controls it is not explicitly answered in the provided context.",
+          "seconds": 5.32,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.58,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.58,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "answerable",
+      "question": "How is cosine similarity calculated?",
+      "top_ids": [
+        "embeddings.txt::8",
+        "embeddings.txt::9",
+        "embeddings.txt::10"
+      ],
+      "context_chars": 1383,
+      "evidence_ids": [
+        "embeddings.txt::8"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Cosine similarity is calculated by dividing the dot product of the vectors by the product of their magnitudes.",
+          "seconds": 9.13,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Cosine similarity is calculated by dividing the dot product of two vectors by the product of their magnitudes. ([embeddings.txt::8])",
+          "seconds": 4.44,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Cosine similarity is calculated by dividing the dot product of the vectors by the product of their magnitudes.",
+          "seconds": 3.87,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Cosine similarity is calculated by dividing the dot product of the vectors by the product of their magnitudes. [embeddings.txt::8]",
+          "seconds": 4.42,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Cosine similarity is calculated by dividing the dot product of the vectors by the product of their magnitudes. [embeddings.txt::8]",
+          "seconds": 4.87,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "type": "answerable",
+      "question": "What does a reranker do?",
+      "top_ids": [
+        "embeddings.txt::16",
+        "RAG.txt::11",
+        "RAG.txt::10"
+      ],
+      "context_chars": 1352,
+      "evidence_ids": [
+        "embeddings.txt::16",
+        "RAG.txt::10",
+        "RAG.txt::11"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "According to the context, a reranker \"can then evaluate candidate query-document pairs to improve their ordering\" ([RAG.txt::11]).",
+          "seconds": 9.71,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "A reranker evaluates candidate query-document pairs to improve their ordering. [RAG.txt::11]",
+          "seconds": 3.83,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "A reranker evaluates candidate query-document pairs to improve their ordering. [RAG.txt::11]",
+          "seconds": 3.89,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "A reranker evaluates candidate query-document pairs to improve their ordering. ([RAG.txt::10])",
+          "seconds": 4.81,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "A reranker evaluates candidate query-document pairs to improve their ordering. [RAG.txt::11]",
+          "seconds": 4.24,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "type": "answerable",
+      "question": "Which models are examples of LLMs?",
+      "top_ids": [
+        "LLM.txt::0",
+        "LLM.txt::1",
+        "transformer.txt::15"
+      ],
+      "context_chars": 971,
+      "evidence_ids": [
+        "LLM.txt::0"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "According to the context, the following models are examples of LLMs:\n\n1. GPT\n2. Claude\n3. Gemini\n4. Llama",
+          "seconds": 10.61,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, the following models are examples of LLMs:\n\n* GPT\n* Claude\n* Gemini\n* Llama",
+          "seconds": 5.53,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "GPT, Claude, Gemini, and Llama.",
+          "seconds": 3.16,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "GPT, Claude, Gemini, and Llama. [LLM.txt::0]",
+          "seconds": 3.6,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "GPT, Claude, Gemini, and Llama. [LLM.txt::0]",
+          "seconds": 3.93,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "answerable",
+      "question": "What do stopping conditions do in an agent?",
+      "top_ids": [
+        "agents.txt::8",
+        "agents.txt::3",
+        "agents.txt::0"
+      ],
+      "context_chars": 1272,
+      "evidence_ids": [
+        "agents.txt::8"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Stopping conditions determine when the agent should end execution.",
+          "seconds": 7.92,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Stopping conditions determine when the agent should end execution.",
+          "seconds": 3.02,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, stopping conditions determine when the agent should end execution. [agents.txt::8]",
+          "seconds": 4.06,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, stopping conditions determine when the agent should end execution.",
+          "seconds": 3.41,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Stopping conditions determine when the agent should end execution. [agents.txt::8]",
+          "seconds": 3.45,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "unanswerable",
+      "question": "Who won the 2022 FIFA World Cup?",
+      "top_ids": [
+        "RAG.txt::12",
+        "agents.txt::3",
+        "transformer.txt::14"
+      ],
+      "context_chars": 1188,
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "seconds": 6.74,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context does not mention the 2022 FIFA World Cup or any sports-related information.",
+          "seconds": 4.24,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.57,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.58,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.57,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "unanswerable",
+      "question": "How does LoRA fine-tuning work?",
+      "top_ids": [
+        "transformer.txt::15",
+        "agents.txt::6",
+        "transformer.txt::9"
+      ],
+      "context_chars": 1261,
+      "runs": [
+        {
+          "answer": "I don't know. The provided context does not contain any information about LoRA fine-tuning.",
+          "seconds": 8.08,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The provided context does not mention LoRA fine-tuning.",
+          "seconds": 3.53,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context doesn't provide any information about LoRA fine-tuning.",
+          "seconds": 3.7,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.59,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.58,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "unanswerable",
+      "question": "What is the per-token price of the GPT-4 API?",
+      "top_ids": [
+        "transformer.txt::13",
+        "transformer.txt::4",
+        "transformer.txt::3"
+      ],
+      "context_chars": 1353,
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "seconds": 7.37,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.6,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.58,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.58,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.59,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "answerable",
+      "question": "In an LLM agent, what is responsible for deciding whether execution should continue?",
+      "top_ids": [
+        "agents.txt::9",
+        "agents.txt::2",
+        "agents.txt::8"
+      ],
+      "context_chars": 1373,
+      "evidence_ids": [
+        "agents.txt::4"
+      ],
+      "sentence_intact": true,
+      "best_rank": 5,
+      "hit": false,
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "seconds": 7.43,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "Don't know.",
+          "seconds": 2.51,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The provided context does not mention what is responsible for deciding whether execution should continue in an LLM agent.",
+          "seconds": 4.37,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.59,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context does not mention what is responsible for deciding whether execution should continue in an LLM agent.",
+          "seconds": 4.18,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "answerable",
+      "question": "What is the difference between encoder-only and decoder-only models? Give an example of each.",
+      "top_ids": [
+        "transformer.txt::3",
+        "transformer.txt::4",
+        "transformer.txt::14"
+      ],
+      "context_chars": 1264,
+      "evidence_ids": [
+        "transformer.txt::3"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "The difference between encoder-only and decoder-only models is their functionality and training objectives.\n\nEncoder-only models, such as BERT, are trained using masked language modeling, where selected input tokens are hidden and predicted [id::14]. These models are useful for language understanding and representation tasks.\n\nDecoder-only models, such as GPT, are not typically trained using masked language modeling, but are instead trained to predict the next token in a sequence based on previously generated tokens [id::3]. GPT is an example of a decoder-only model.\n\nIt's worth noting that there is also a hybrid model, such as T5, which combines the functionality of both encoder-only and decoder-only models, and is useful for sequence-to-sequence tasks [id::4].",
+          "seconds": 20.43,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, the difference between encoder-only and decoder-only models is their role in processing and generating text.\n\nEncoder-only models, such as BERT [id::3], are commonly used for language understanding and representation tasks, and process input tokens to create contextual representations.\n\nDecoder-only models, such as GPT [id::3], are widely used for text generation, and generate output tokens using previously generated tokens and, in the original architecture, information from the encoder.\n\nAn example of an encoder-only model is BERT, which is used for language understanding and representation tasks. \n\nAn example of a decoder-only model is GPT, which is used for text generation.",
+          "seconds": 14.45,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, the difference between encoder-only and decoder-only models is their functionality.\n\nEncoder-only models, such as BERT [id::3], are used for language understanding and representation tasks. They process input tokens and create contextual representations.\n\nDecoder-only models, such as GPT [id::3], are used for text generation. They generate output tokens using previously generated tokens.\n\nThere is no specific example provided in the context for each type of model.",
+          "seconds": 10.77,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "The difference between encoder-only and decoder-only models is that encoder-only models process input tokens and create contextual representations, but do not generate output tokens. They are often used for language understanding and representation tasks.\n\nOn the other hand, decoder-only models generate output tokens using previously generated tokens and, in some cases, information from the encoder. They are often used for text generation.\n\nAn example of an encoder-only model is BERT, which is used for language understanding and representation tasks. An example of a decoder-only model is GPT, which is used for text generation.",
+          "seconds": 12.56,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, the difference between encoder-only and decoder-only models is their functionality.\n\nEncoder-only models, such as BERT, are used for language understanding and representation tasks.\n\nDecorder-only models, such as GPT, are widely used for text generation.\n\nThese models differ in that encoder-only models do not use the decoder to generate output, whereas decoder-only models use the decoder to generate output.\n\nFor example, BERT (an encoder-only model) is used for tasks like sentiment analysis, question answering, and natural language inference, whereas GPT (a decoder-only model) is used for tasks like text generation, language translation, and chatbots.",
+          "seconds": 14.51,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "type": "answerable",
+      "question": "Who introduced the term RAG, and in what year?",
+      "top_ids": [
+        "RAG.txt::1",
+        "RAG.txt::0",
+        "RAG.txt::14"
+      ],
+      "context_chars": 1308,
+      "evidence_ids": [
+        "RAG.txt::0",
+        "RAG.txt::1"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Patrick Lewis introduced the term RAG in a 2020 research paper. [RAG.txt::1]",
+          "seconds": 9.1,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Patrick Lewis and his collaborators introduced the term RAG in a 2020 research paper.",
+          "seconds": 3.67,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Patrick Lewis introduced the term RAG in a 2020 research paper.",
+          "seconds": 3.56,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "The term RAG was introduced by Patrick Lewis and collaborators in 2020.",
+          "seconds": 3.48,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, the term \"RAG\" was introduced by Patrick Lewis and his collaborators in a 2020 research paper.",
+          "seconds": 4.44,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "answerable",
+      "question": "Which paper introduced the Transformer architecture, and when?",
+      "top_ids": [
+        "transformer.txt::0",
+        "transformer.txt::2",
+        "transformer.txt::3"
+      ],
+      "context_chars": 1391,
+      "evidence_ids": [
+        "transformer.txt::0"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "The Transformer architecture was introduced in the paper \"*Attention Is All You Need*\", published by Google researchers in 2017.",
+          "seconds": 9.31,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "The Transformer architecture was introduced in the research paper *Attention Is All You Need*, published by Google researchers in 2017. [transformer.txt::0]",
+          "seconds": 5.25,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "The paper that introduced the Transformer architecture was published by Google researchers in 2017, and the title of the paper is \"Attention Is All You Need\". [transformer.txt::0]",
+          "seconds": 6.15,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, the Transformer architecture was introduced in the research paper \"*Attention Is All You Need*\", which was published by Google researchers.",
+          "seconds": 4.5,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "The paper that introduced the Transformer architecture was published by Google researchers in 2017, specifically in the paper \"Attention Is All You Need\".",
+          "seconds": 4.58,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "type": "answerable",
+      "question": "Why does retrieving more chunks not always improve a RAG answer?",
+      "top_ids": [
+        "RAG.txt::4",
+        "RAG.txt::8",
+        "RAG.txt::1"
+      ],
+      "context_chars": 1471,
+      "evidence_ids": [
+        "RAG.txt::8"
+      ],
+      "sentence_intact": true,
+      "best_rank": 2,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Retrieving more chunks does not always improve a RAG answer because excessive context can introduce irrelevant information and consume the language model's context window.",
+          "seconds": 10.43,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Retrieving more chunks does not always improve a RAG answer because excessive context can introduce irrelevant information and consume the language model's context window. ([RAG.txt::8])",
+          "seconds": 5.0,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to [RAG.txt::8], retrieving more chunks does not always improve a RAG answer because excessive context can introduce irrelevant information and consume the language model's context window.",
+          "seconds": 5.2,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Retrieving more chunks does not always improve a RAG answer because excessive context can introduce irrelevant information and consume the language model's context window. [RAG.txt::8]",
+          "seconds": 5.15,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Retrieving more chunks does not always improve a RAG answer because excessive context can introduce irrelevant information and consume the language model's context window. ([RAG.txt::8])",
+          "seconds": 5.7,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "type": "answerable",
+      "question": "agent stop max steps timeout",
+      "top_ids": [
+        "agents.txt::8",
+        "agents.txt::9",
+        "agents.txt::13"
+      ],
+      "context_chars": 1398,
+      "evidence_ids": [
+        "agents.txt::9"
+      ],
+      "sentence_intact": true,
+      "best_rank": 2,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "The agent stop condition can include a maximum number of steps ( agents.txt::8 ).",
+          "seconds": 7.38,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "The answer is not explicitly stated in the context. However, it can be inferred that the \"max steps\" is one of the stopping conditions for an agent, as it is mentioned alongside other stopping conditions such as task completion, a maximum number of steps, a timeout, and an unrecoverable error.",
+          "seconds": 7.43,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "The maximum number of steps (maximum iteration count) is one of the stopping conditions that can prevent an agent from continuing indefinitely. [agents.txt::8]",
+          "seconds": 4.7,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "An agent can stop execution based on a maximum number of steps ([agents.txt::8]).",
+          "seconds": 3.68,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "The maximum number of steps, timeout, or both can determine when an agent should stop execution.",
+          "seconds": 3.74,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "answerable",
+      "question": "What risk does prompt injection pose to agents?",
+      "top_ids": [
+        "agents.txt::19",
+        "agents.txt::1",
+        "agents.txt::0"
+      ],
+      "context_chars": 1421,
+      "evidence_ids": [
+        "agents.txt::19"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "According to the context, prompt injection poses a risk to agents by attempting to manipulate an agent's behavior, and systems should distinguish trusted instructions from untrusted data and validate actions before execution. [agents.txt::19]",
+          "seconds": 10.99,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, prompt injection poses the risk of untrusted content manipulating an agent's behavior, which can be mitigated through distinguishing trusted instructions from untrusted data and validating actions before execution ( agents.txt::19 ).",
+          "seconds": 5.82,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Prompt injection can pose a risk of manipulating an agent's behavior, as it attempts to control the agent's actions (Source: [agents.txt::19]).",
+          "seconds": 4.71,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "Prompt injection poses a risk of manipulating an agent's behavior, as untrusted content can attempt to influence an agent's actions. (agents.txt::19)",
+          "seconds": 4.76,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to [agents.txt::19], prompt injection can pose the risk of manipulating an agent's behavior, and therefore, systems should distinguish trusted instructions from untrusted data and validate actions before execution.",
+          "seconds": 5.38,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "type": "unanswerable",
+      "question": "What learning rate should I use with AdamW?",
+      "top_ids": [
+        "transformer.txt::13",
+        "transformer.txt::0",
+        "embeddings.txt::18"
+      ],
+      "context_chars": 1246,
+      "runs": [
+        {
+          "answer": "I don't know. The provided context doesn't mention a specific learning rate to use with AdamW.",
+          "seconds": 7.03,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context doesn't specify a recommended learning rate for AdamW.",
+          "seconds": 3.63,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.58,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.64,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.58,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "type": "unanswerable",
+      "question": "What is the context window size of Llama 3.2?",
+      "top_ids": [
+        "LLM.txt::0",
+        "RAG.txt::8",
+        "transformer.txt::16"
+      ],
+      "context_chars": 1448,
+      "runs": [
+        {
+          "answer": "I don't know. The provided context does not contain information about the context window size of Llama 3.2.",
+          "seconds": 7.77,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The provided context does not mention the context window size of Llama 3.2.",
+          "seconds": 4.09,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context window size is not mentioned in the provided context, and there is no information about a specific model version like Llama 3.2.",
+          "seconds": 5.15,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context window size is not mentioned in the provided context.",
+          "seconds": 3.56,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The provided context does not contain information about the context window size of Llama 3.2.",
+          "seconds": 4.21,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "type": "unanswerable",
+      "question": "What embedding dimension does all-MiniLM-L6-v2 produce?",
+      "top_ids": [
+        "embeddings.txt::0",
+        "embeddings.txt::1",
+        "embeddings.txt::7"
+      ],
+      "context_chars": 1311,
+      "runs": [
+        {
+          "answer": "I don't know. The context does not provide information about the dimensionality of the embedding produced by the all-MiniLM-L6-v2 model.",
+          "seconds": 9.66,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The provided context does not mention the embedding dimension of the all-MiniLM-L6-v2 model.",
+          "seconds": 4.29,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.59,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The provided context does not mention the specific embedding model \"all-MiniLM-L6-v2\".",
+          "seconds": 4.4,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The provided context does not mention the specific embedding model \"all-MiniLM-L6-v2\" or its embedding dimension.",
+          "seconds": 4.64,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    }
+  ]
+}

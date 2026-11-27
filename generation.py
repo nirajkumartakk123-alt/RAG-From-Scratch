@@ -5,16 +5,15 @@ from prompting import build_prompt
 OLLAMA_URL = "http://localhost:11434/api/chat"
 LLM_MODEL = "llama3.2:3b"
 
-def ask_llm(prompt, model=LLM_MODEL):
-    resp = requests.post(
-        OLLAMA_URL,
-        json={
-            "model": model,
-            "messages": [{"role": "user", "content": prompt}],
-            "stream": False,
-        },
-        timeout=300,
-    )
+def ask_llm(prompt, model=LLM_MODEL, temperature=None):
+    payload = {
+        "model": model,
+        "messages": [{"role": "user", "content": prompt}],
+        "stream": False,
+    }
+    if temperature is not None:          # None = keep Ollama's default sampling
+        payload["options"] = {"temperature": temperature}
+    resp = requests.post(OLLAMA_URL, json=payload, timeout=300)
     resp.raise_for_status()
     return resp.json()["message"]["content"]
 

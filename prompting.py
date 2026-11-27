@@ -3,6 +3,7 @@ from retrieval import build_index, retrieve
 SYSTEM_RULES = (
     "Answer the question using ONLY the context below. "
     "If the context does not contain the answer, say you don't know. "
+    "The question may be worded differently from the context, so match on meaning, not exact words. "
     "Cite sources by their [id]."
 )
 

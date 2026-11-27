@@ -14,6 +14,7 @@ from pathlib import Path
 from chunking import load_documents, CHUNK_SIZE, OVERLAP
 from labels import evidence_chunk_ids, sentence_intact, validate_phrases
 from retrieval import build_index, build_bm25, retrieve_mode
+import prompting
 from prompting import build_prompt
 from generation import ask_llm
 
@@ -25,6 +26,8 @@ ap.add_argument("--chunker", choices=["fixed", "sentence"], default="fixed", hel
 ap.add_argument("--overlap", type=int, default=OVERLAP, help="characters shared by neighbouring chunks")
 ap.add_argument("--retriever", choices=["dense", "bm25", "hybrid"], default="dense", help="how chunks are ranked")
 ap.add_argument("--eval", default="eval_set.json", help="which question file to score")
+ap.add_argument("--temperature", type=float, default=None, help="sampling temperature; omit for Ollama default")
+ap.add_argument("--rules-file", default=None, help="text file that replaces SYSTEM_RULES (prompt experiments)")
 ap.add_argument("--no-llm", action="store_true")
 ap.add_argument("--out", default=None, help="save full results as JSON, e.g. results/baseline.json")
 args = ap.parse_args()
@@ -35,6 +38,10 @@ def is_refusal(text):
     return "don't know" in t or "do not know" in t
 
 
+if args.rules_file:
+    prompting.SYSTEM_RULES = Path(args.rules_file).read_text(encoding="utf-8").strip()
+    print(f"[rules overridden from {args.rules_file}]")
+print(f"temperature: {args.temperature if args.temperature is not None else 'Ollama default'}")
 cases = json.loads(Path(args.eval).read_text(encoding="utf-8"))
 model, chunks, vectors = build_index(chunk_size=args.chunk_size, overlap=args.overlap, chunker=args.chunker)
 bm25 = build_bm25(chunks)
@@ -74,7 +81,7 @@ for case in cases:
         runs = []
         for _ in range(args.runs):
             t0 = time.perf_counter()
-            text = ask_llm(prompt)
+            text = ask_llm(prompt, temperature=args.temperature)
             runs.append({
                 "answer": text,
                 "seconds": round(time.perf_counter() - t0, 2),
@@ -121,8 +128,12 @@ if not args.no_llm:
     print(f"  false refusal rate (answerable):        {statistics.mean(o['refused'] for o in a_runs):.0%}  ({len(a_runs)} runs)")
     print(f"  correct answer rate (answerable):       {statistics.mean((not o['refused']) and o['has_keyword'] for o in a_runs):.0%}")
     print(f"  correct refusal rate (unanswerable):    {statistics.mean(o['refused'] for o in u_runs):.0%}  ({len(u_runs)} runs)")
+    miss = [o for r in ans if not r["hit"] for o in r["runs"]]
+    hit_ = [o for r in ans if r["hit"] for o in r["runs"]]
+    print(f"  refused when evidence NOT in prompt:    {sum(o['refused'] for o in miss)}/{len(miss)}")
+    print(f"  refused when evidence IN prompt:        {sum(o['refused'] for o in hit_)}/{len(hit_)}   <- the real false refusals")
     print(f"  median seconds per LLM call:            {statistics.median(o['seconds'] for r in rows for o in r['runs']):.1f}")
-    leaks = [(r["id"], o["answer"][:100]) for r in rows if r["type"] == "unanswerable"
+    leaks = [(r["id"], o["answer"][:200]) for r in rows if r["type"] == "unanswerable"
              for o in r["runs"] if not o["refused"]]
     if leaks:
         print("\n  Unanswerable questions that did NOT refuse (read these, possible hallucinations):")
@@ -131,5 +142,5 @@ if not args.no_llm:
 
 if args.out:
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
-    Path(args.out).write_text(json.dumps({"k": args.k, "runs": args.runs, "chunker": args.chunker, "retriever": args.retriever, "chunk_size": args.chunk_size, "overlap": args.overlap, "n_chunks": len(chunks), "rows": rows}, indent=2), encoding="utf-8")
+    Path(args.out).write_text(json.dumps({"k": args.k, "runs": args.runs, "chunker": args.chunker, "retriever": args.retriever, "temperature": args.temperature, "rules_file": args.rules_file, "chunk_size": args.chunk_size, "overlap": args.overlap, "n_chunks": len(chunks), "rows": rows}, indent=2), encoding="utf-8")
     print("\nsaved", args.out)
