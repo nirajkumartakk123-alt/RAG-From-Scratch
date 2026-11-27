@@ -1,0 +1,1693 @@
+{
+  "pool": 20,
+  "k": 3,
+  "model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "summary": [
+    {
+      "eval": "eval_set.json",
+      "retriever": "hybrid",
+      "hit_before": 12,
+      "hit_after": 13,
+      "mrr_before": 0.886,
+      "mrr_after": 0.946,
+      "in_pool": 14,
+      "n": 14,
+      "median_ms": 458.3,
+      "ans_top_min": 2.96,
+      "una_top_max": -0.41
+    },
+    {
+      "eval": "eval_set.json",
+      "retriever": "dense",
+      "hit_before": 11,
+      "hit_after": 13,
+      "mrr_before": 0.769,
+      "mrr_after": 0.946,
+      "in_pool": 14,
+      "n": 14,
+      "median_ms": 434.9,
+      "ans_top_min": 2.96,
+      "una_top_max": -0.41
+    },
+    {
+      "eval": "eval_set_para.json",
+      "retriever": "hybrid",
+      "hit_before": 7,
+      "hit_after": 10,
+      "mrr_before": 0.597,
+      "mrr_after": 0.608,
+      "in_pool": 14,
+      "n": 14,
+      "median_ms": 515.0,
+      "ans_top_min": -8.09,
+      "una_top_max": -0.41
+    },
+    {
+      "eval": "eval_set_para.json",
+      "retriever": "dense",
+      "hit_before": 6,
+      "hit_after": 10,
+      "mrr_before": 0.481,
+      "mrr_after": 0.607,
+      "in_pool": 14,
+      "n": 14,
+      "median_ms": 504.1,
+      "ans_top_min": -8.09,
+      "una_top_max": -0.41
+    }
+  ],
+  "results": {
+    "eval_set.json|hybrid": [
+      {
+        "id": "q01",
+        "type": "answerable",
+        "top_score": 8.99424934387207,
+        "ms": 481.1,
+        "before_top": [
+          "transformer.txt::7",
+          "transformer.txt::8",
+          "transformer.txt::16"
+        ],
+        "after_top": [
+          "transformer.txt::7",
+          "transformer.txt::8",
+          "transformer.txt::16"
+        ],
+        "evidence_ids": [
+          "transformer.txt::7"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q02",
+        "type": "answerable",
+        "top_score": 9.081586837768555,
+        "ms": 484.9,
+        "before_top": [
+          "RAG.txt::10",
+          "RAG.txt::9",
+          "RAG.txt::11"
+        ],
+        "after_top": [
+          "RAG.txt::10",
+          "RAG.txt::9",
+          "RAG.txt::11"
+        ],
+        "evidence_ids": [
+          "RAG.txt::10"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q03",
+        "type": "answerable",
+        "top_score": 6.714133262634277,
+        "ms": 580.6,
+        "before_top": [
+          "agents.txt::3",
+          "agents.txt::4",
+          "agents.txt::8"
+        ],
+        "after_top": [
+          "agents.txt::4",
+          "agents.txt::3",
+          "agents.txt::2"
+        ],
+        "evidence_ids": [
+          "agents.txt::3",
+          "agents.txt::4"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q04",
+        "type": "answerable",
+        "top_score": 8.926767349243164,
+        "ms": 433.3,
+        "before_top": [
+          "embeddings.txt::8",
+          "embeddings.txt::7",
+          "embeddings.txt::9"
+        ],
+        "after_top": [
+          "embeddings.txt::8",
+          "embeddings.txt::7",
+          "embeddings.txt::9"
+        ],
+        "evidence_ids": [
+          "embeddings.txt::8"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q05",
+        "type": "answerable",
+        "top_score": 6.465027809143066,
+        "ms": 462.4,
+        "before_top": [
+          "embeddings.txt::16",
+          "RAG.txt::11",
+          "agents.txt::14"
+        ],
+        "after_top": [
+          "embeddings.txt::16",
+          "RAG.txt::11",
+          "agents.txt::7"
+        ],
+        "evidence_ids": [
+          "embeddings.txt::16",
+          "RAG.txt::11"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q06",
+        "type": "answerable",
+        "top_score": 8.722785949707031,
+        "ms": 424.7,
+        "before_top": [
+          "LLM.txt::0",
+          "LLM.txt::1",
+          "transformer.txt::3"
+        ],
+        "after_top": [
+          "LLM.txt::0",
+          "agents.txt::2",
+          "LLM.txt::1"
+        ],
+        "evidence_ids": [
+          "LLM.txt::0"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q07",
+        "type": "answerable",
+        "top_score": 6.126834869384766,
+        "ms": 425.3,
+        "before_top": [
+          "agents.txt::8",
+          "agents.txt::3",
+          "agents.txt::9"
+        ],
+        "after_top": [
+          "agents.txt::8",
+          "agents.txt::3",
+          "agents.txt::9"
+        ],
+        "evidence_ids": [
+          "agents.txt::8"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q08",
+        "type": "unanswerable",
+        "top_score": -10.752397537231445,
+        "ms": 466.6,
+        "before_top": [
+          "RAG.txt::12",
+          "agents.txt::3",
+          "transformer.txt::13"
+        ],
+        "after_top": [
+          "RAG.txt::0",
+          "LLM.txt::0",
+          "embeddings.txt::8"
+        ]
+      },
+      {
+        "id": "q09",
+        "type": "unanswerable",
+        "top_score": -0.8537540435791016,
+        "ms": 416.3,
+        "before_top": [
+          "agents.txt::15",
+          "transformer.txt::14",
+          "agents.txt::7"
+        ],
+        "after_top": [
+          "transformer.txt::14",
+          "transformer.txt::8",
+          "transformer.txt::9"
+        ]
+      },
+      {
+        "id": "q10",
+        "type": "unanswerable",
+        "top_score": -6.723499298095703,
+        "ms": 472.5,
+        "before_top": [
+          "transformer.txt::4",
+          "transformer.txt::12",
+          "transformer.txt::13"
+        ],
+        "after_top": [
+          "transformer.txt::4",
+          "transformer.txt::2",
+          "transformer.txt::3"
+        ]
+      },
+      {
+        "id": "q11",
+        "type": "answerable",
+        "top_score": 3.9526097774505615,
+        "ms": 454.2,
+        "before_top": [
+          "agents.txt::9",
+          "agents.txt::2",
+          "agents.txt::3"
+        ],
+        "after_top": [
+          "agents.txt::4",
+          "agents.txt::9",
+          "agents.txt::2"
+        ],
+        "evidence_ids": [
+          "agents.txt::4"
+        ],
+        "before": 5,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q12",
+        "type": "answerable",
+        "top_score": 7.5806884765625,
+        "ms": 542.0,
+        "before_top": [
+          "transformer.txt::3",
+          "transformer.txt::4",
+          "transformer.txt::13"
+        ],
+        "after_top": [
+          "transformer.txt::3",
+          "transformer.txt::4",
+          "transformer.txt::13"
+        ],
+        "evidence_ids": [
+          "transformer.txt::3"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q13",
+        "type": "answerable",
+        "top_score": 7.2165117263793945,
+        "ms": 440.4,
+        "before_top": [
+          "RAG.txt::0",
+          "agents.txt::12",
+          "RAG.txt::1"
+        ],
+        "after_top": [
+          "RAG.txt::0",
+          "RAG.txt::1",
+          "RAG.txt::15"
+        ],
+        "evidence_ids": [
+          "RAG.txt::0"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q14",
+        "type": "answerable",
+        "top_score": 6.140905380249023,
+        "ms": 476.3,
+        "before_top": [
+          "transformer.txt::0",
+          "transformer.txt::2",
+          "transformer.txt::11"
+        ],
+        "after_top": [
+          "transformer.txt::0",
+          "transformer.txt::2",
+          "RAG.txt::0"
+        ],
+        "evidence_ids": [
+          "transformer.txt::0"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q15",
+        "type": "answerable",
+        "top_score": 3.7691001892089844,
+        "ms": 424.0,
+        "before_top": [
+          "RAG.txt::1",
+          "RAG.txt::4",
+          "RAG.txt::17"
+        ],
+        "after_top": [
+          "RAG.txt::8",
+          "RAG.txt::19",
+          "RAG.txt::1"
+        ],
+        "evidence_ids": [
+          "RAG.txt::9"
+        ],
+        "before": 5,
+        "in_pool": true,
+        "after": 4
+      },
+      {
+        "id": "q16",
+        "type": "answerable",
+        "top_score": 3.2098679542541504,
+        "ms": 419.4,
+        "before_top": [
+          "agents.txt::9",
+          "agents.txt::7",
+          "agents.txt::16"
+        ],
+        "after_top": [
+          "agents.txt::9",
+          "agents.txt::7",
+          "agents.txt::8"
+        ],
+        "evidence_ids": [
+          "agents.txt::9"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q17",
+        "type": "answerable",
+        "top_score": 2.9573562145233154,
+        "ms": 412.3,
+        "before_top": [
+          "agents.txt::19",
+          "agents.txt::3",
+          "agents.txt::0"
+        ],
+        "after_top": [
+          "agents.txt::19",
+          "agents.txt::20",
+          "agents.txt::7"
+        ],
+        "evidence_ids": [
+          "agents.txt::19"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q18",
+        "type": "unanswerable",
+        "top_score": -6.600258827209473,
+        "ms": 437.3,
+        "before_top": [
+          "transformer.txt::12",
+          "transformer.txt::0",
+          "transformer.txt::18"
+        ],
+        "after_top": [
+          "transformer.txt::12",
+          "transformer.txt::11",
+          "RAG.txt::0"
+        ]
+      },
+      {
+        "id": "q19",
+        "type": "unanswerable",
+        "top_score": -6.924633026123047,
+        "ms": 469.4,
+        "before_top": [
+          "LLM.txt::0",
+          "transformer.txt::15",
+          "agents.txt::2"
+        ],
+        "after_top": [
+          "LLM.txt::0",
+          "transformer.txt::15",
+          "RAG.txt::9"
+        ]
+      },
+      {
+        "id": "q20",
+        "type": "unanswerable",
+        "top_score": -0.41325098276138306,
+        "ms": 521.0,
+        "before_top": [
+          "embeddings.txt::0",
+          "embeddings.txt::1",
+          "RAG.txt::8"
+        ],
+        "after_top": [
+          "embeddings.txt::0",
+          "embeddings.txt::1",
+          "embeddings.txt::3"
+        ]
+      }
+    ],
+    "eval_set.json|dense": [
+      {
+        "id": "q01",
+        "type": "answerable",
+        "top_score": 8.99424934387207,
+        "ms": 435.8,
+        "before_top": [
+          "transformer.txt::7",
+          "transformer.txt::8",
+          "transformer.txt::16"
+        ],
+        "after_top": [
+          "transformer.txt::7",
+          "transformer.txt::8",
+          "transformer.txt::16"
+        ],
+        "evidence_ids": [
+          "transformer.txt::7"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q02",
+        "type": "answerable",
+        "top_score": 9.081586837768555,
+        "ms": 493.4,
+        "before_top": [
+          "RAG.txt::10",
+          "RAG.txt::9",
+          "RAG.txt::11"
+        ],
+        "after_top": [
+          "RAG.txt::10",
+          "RAG.txt::9",
+          "RAG.txt::11"
+        ],
+        "evidence_ids": [
+          "RAG.txt::10"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q03",
+        "type": "answerable",
+        "top_score": 6.714133262634277,
+        "ms": 427.1,
+        "before_top": [
+          "agents.txt::4",
+          "agents.txt::3",
+          "agents.txt::8"
+        ],
+        "after_top": [
+          "agents.txt::4",
+          "agents.txt::3",
+          "agents.txt::2"
+        ],
+        "evidence_ids": [
+          "agents.txt::3",
+          "agents.txt::4"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q04",
+        "type": "answerable",
+        "top_score": 8.926767349243164,
+        "ms": 471.9,
+        "before_top": [
+          "embeddings.txt::8",
+          "embeddings.txt::9",
+          "embeddings.txt::7"
+        ],
+        "after_top": [
+          "embeddings.txt::8",
+          "embeddings.txt::7",
+          "embeddings.txt::9"
+        ],
+        "evidence_ids": [
+          "embeddings.txt::8"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q05",
+        "type": "answerable",
+        "top_score": 6.465027809143066,
+        "ms": 385.4,
+        "before_top": [
+          "embeddings.txt::16",
+          "RAG.txt::11",
+          "agents.txt::14"
+        ],
+        "after_top": [
+          "embeddings.txt::16",
+          "RAG.txt::11",
+          "agents.txt::7"
+        ],
+        "evidence_ids": [
+          "embeddings.txt::16",
+          "RAG.txt::11"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q06",
+        "type": "answerable",
+        "top_score": 8.722785949707031,
+        "ms": 436.3,
+        "before_top": [
+          "LLM.txt::0",
+          "agents.txt::2",
+          "agents.txt::1"
+        ],
+        "after_top": [
+          "LLM.txt::0",
+          "agents.txt::2",
+          "LLM.txt::1"
+        ],
+        "evidence_ids": [
+          "LLM.txt::0"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q07",
+        "type": "answerable",
+        "top_score": 6.126834869384766,
+        "ms": 418.2,
+        "before_top": [
+          "agents.txt::9",
+          "agents.txt::3",
+          "agents.txt::8"
+        ],
+        "after_top": [
+          "agents.txt::8",
+          "agents.txt::3",
+          "agents.txt::9"
+        ],
+        "evidence_ids": [
+          "agents.txt::8"
+        ],
+        "before": 3,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q08",
+        "type": "unanswerable",
+        "top_score": -10.752397537231445,
+        "ms": 460.9,
+        "before_top": [
+          "transformer.txt::15",
+          "LLM.txt::0",
+          "embeddings.txt::4"
+        ],
+        "after_top": [
+          "RAG.txt::0",
+          "LLM.txt::0",
+          "embeddings.txt::3"
+        ]
+      },
+      {
+        "id": "q09",
+        "type": "unanswerable",
+        "top_score": -0.8537530303001404,
+        "ms": 420.5,
+        "before_top": [
+          "RAG.txt::20",
+          "transformer.txt::12",
+          "LLM.txt::0"
+        ],
+        "after_top": [
+          "transformer.txt::14",
+          "transformer.txt::8",
+          "transformer.txt::10"
+        ]
+      },
+      {
+        "id": "q10",
+        "type": "unanswerable",
+        "top_score": -6.723499298095703,
+        "ms": 565.1,
+        "before_top": [
+          "transformer.txt::4",
+          "transformer.txt::2",
+          "transformer.txt::3"
+        ],
+        "after_top": [
+          "transformer.txt::4",
+          "transformer.txt::2",
+          "transformer.txt::3"
+        ]
+      },
+      {
+        "id": "q11",
+        "type": "answerable",
+        "top_score": 3.9526097774505615,
+        "ms": 470.8,
+        "before_top": [
+          "agents.txt::9",
+          "agents.txt::2",
+          "agents.txt::1"
+        ],
+        "after_top": [
+          "agents.txt::4",
+          "agents.txt::9",
+          "agents.txt::2"
+        ],
+        "evidence_ids": [
+          "agents.txt::4"
+        ],
+        "before": 9,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q12",
+        "type": "answerable",
+        "top_score": 7.5806884765625,
+        "ms": 495.0,
+        "before_top": [
+          "transformer.txt::3",
+          "transformer.txt::4",
+          "transformer.txt::11"
+        ],
+        "after_top": [
+          "transformer.txt::3",
+          "transformer.txt::4",
+          "transformer.txt::13"
+        ],
+        "evidence_ids": [
+          "transformer.txt::3"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q13",
+        "type": "answerable",
+        "top_score": 7.2165117263793945,
+        "ms": 428.6,
+        "before_top": [
+          "RAG.txt::1",
+          "RAG.txt::15",
+          "agents.txt::12"
+        ],
+        "after_top": [
+          "RAG.txt::0",
+          "RAG.txt::1",
+          "RAG.txt::15"
+        ],
+        "evidence_ids": [
+          "RAG.txt::0"
+        ],
+        "before": 4,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q14",
+        "type": "answerable",
+        "top_score": 6.140905380249023,
+        "ms": 510.2,
+        "before_top": [
+          "transformer.txt::0",
+          "transformer.txt::2",
+          "transformer.txt::9"
+        ],
+        "after_top": [
+          "transformer.txt::0",
+          "transformer.txt::2",
+          "RAG.txt::0"
+        ],
+        "evidence_ids": [
+          "transformer.txt::0"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q15",
+        "type": "answerable",
+        "top_score": 3.7691001892089844,
+        "ms": 433.9,
+        "before_top": [
+          "RAG.txt::1",
+          "RAG.txt::17",
+          "RAG.txt::4"
+        ],
+        "after_top": [
+          "RAG.txt::8",
+          "RAG.txt::19",
+          "RAG.txt::1"
+        ],
+        "evidence_ids": [
+          "RAG.txt::9"
+        ],
+        "before": 15,
+        "in_pool": true,
+        "after": 4
+      },
+      {
+        "id": "q16",
+        "type": "answerable",
+        "top_score": 3.2098679542541504,
+        "ms": 410.7,
+        "before_top": [
+          "agents.txt::9",
+          "agents.txt::21",
+          "agents.txt::7"
+        ],
+        "after_top": [
+          "agents.txt::9",
+          "agents.txt::7",
+          "agents.txt::8"
+        ],
+        "evidence_ids": [
+          "agents.txt::9"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q17",
+        "type": "answerable",
+        "top_score": 2.95735502243042,
+        "ms": 413.6,
+        "before_top": [
+          "agents.txt::19",
+          "agents.txt::20",
+          "agents.txt::7"
+        ],
+        "after_top": [
+          "agents.txt::19",
+          "agents.txt::20",
+          "agents.txt::7"
+        ],
+        "evidence_ids": [
+          "agents.txt::19"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q18",
+        "type": "unanswerable",
+        "top_score": -6.600257873535156,
+        "ms": 393.5,
+        "before_top": [
+          "transformer.txt::16",
+          "transformer.txt::12",
+          "transformer.txt::18"
+        ],
+        "after_top": [
+          "transformer.txt::12",
+          "transformer.txt::11",
+          "transformer.txt::0"
+        ]
+      },
+      {
+        "id": "q19",
+        "type": "unanswerable",
+        "top_score": -6.924633502960205,
+        "ms": 417.7,
+        "before_top": [
+          "LLM.txt::0",
+          "agents.txt::2",
+          "transformer.txt::15"
+        ],
+        "after_top": [
+          "LLM.txt::0",
+          "transformer.txt::15",
+          "RAG.txt::9"
+        ]
+      },
+      {
+        "id": "q20",
+        "type": "unanswerable",
+        "top_score": -0.41325098276138306,
+        "ms": 475.3,
+        "before_top": [
+          "embeddings.txt::0",
+          "embeddings.txt::1",
+          "embeddings.txt::18"
+        ],
+        "after_top": [
+          "embeddings.txt::0",
+          "embeddings.txt::1",
+          "embeddings.txt::3"
+        ]
+      }
+    ],
+    "eval_set_para.json|hybrid": [
+      {
+        "id": "q01",
+        "type": "answerable",
+        "top_score": 3.6116371154785156,
+        "ms": 507.2,
+        "before_top": [
+          "transformer.txt::6",
+          "transformer.txt::9",
+          "transformer.txt::10"
+        ],
+        "after_top": [
+          "transformer.txt::10",
+          "transformer.txt::6",
+          "transformer.txt::8"
+        ],
+        "evidence_ids": [
+          "transformer.txt::7"
+        ],
+        "before": 6,
+        "in_pool": true,
+        "after": 5
+      },
+      {
+        "id": "q02",
+        "type": "answerable",
+        "top_score": 4.086110591888428,
+        "ms": 500.1,
+        "before_top": [
+          "embeddings.txt::2",
+          "embeddings.txt::1",
+          "embeddings.txt::16"
+        ],
+        "after_top": [
+          "embeddings.txt::2",
+          "embeddings.txt::1",
+          "embeddings.txt::16"
+        ],
+        "evidence_ids": [
+          "RAG.txt::10"
+        ],
+        "before": 7,
+        "in_pool": true,
+        "after": 12
+      },
+      {
+        "id": "q03",
+        "type": "answerable",
+        "top_score": 2.781442642211914,
+        "ms": 546.4,
+        "before_top": [
+          "agents.txt::3",
+          "agents.txt::4",
+          "agents.txt::14"
+        ],
+        "after_top": [
+          "agents.txt::3",
+          "agents.txt::4",
+          "agents.txt::13"
+        ],
+        "evidence_ids": [
+          "agents.txt::3",
+          "agents.txt::4"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q04",
+        "type": "answerable",
+        "top_score": 3.452547073364258,
+        "ms": 529.9,
+        "before_top": [
+          "embeddings.txt::8",
+          "embeddings.txt::7",
+          "embeddings.txt::10"
+        ],
+        "after_top": [
+          "embeddings.txt::7",
+          "embeddings.txt::8",
+          "embeddings.txt::10"
+        ],
+        "evidence_ids": [
+          "embeddings.txt::8"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 2
+      },
+      {
+        "id": "q05",
+        "type": "answerable",
+        "top_score": -3.021350860595703,
+        "ms": 549.2,
+        "before_top": [
+          "RAG.txt::11",
+          "embeddings.txt::16",
+          "RAG.txt::8"
+        ],
+        "after_top": [
+          "RAG.txt::11",
+          "embeddings.txt::13",
+          "embeddings.txt::16"
+        ],
+        "evidence_ids": [
+          "embeddings.txt::16",
+          "RAG.txt::11"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q06",
+        "type": "answerable",
+        "top_score": 5.106070518493652,
+        "ms": 517.5,
+        "before_top": [
+          "LLM.txt::0",
+          "transformer.txt::14",
+          "transformer.txt::3"
+        ],
+        "after_top": [
+          "LLM.txt::0",
+          "transformer.txt::2",
+          "agents.txt::1"
+        ],
+        "evidence_ids": [
+          "LLM.txt::0"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q07",
+        "type": "answerable",
+        "top_score": 0.7662388682365417,
+        "ms": 475.9,
+        "before_top": [
+          "agents.txt::9",
+          "agents.txt::3",
+          "agents.txt::15"
+        ],
+        "after_top": [
+          "agents.txt::9",
+          "agents.txt::3",
+          "agents.txt::15"
+        ],
+        "evidence_ids": [
+          "agents.txt::8"
+        ],
+        "before": 5,
+        "in_pool": true,
+        "after": 4
+      },
+      {
+        "id": "q08",
+        "type": "unanswerable",
+        "top_score": -10.752397537231445,
+        "ms": 512.4,
+        "before_top": [
+          "RAG.txt::12",
+          "agents.txt::3",
+          "transformer.txt::13"
+        ],
+        "after_top": [
+          "RAG.txt::0",
+          "LLM.txt::0",
+          "embeddings.txt::8"
+        ]
+      },
+      {
+        "id": "q09",
+        "type": "unanswerable",
+        "top_score": -0.8537540435791016,
+        "ms": 454.8,
+        "before_top": [
+          "agents.txt::15",
+          "transformer.txt::14",
+          "agents.txt::7"
+        ],
+        "after_top": [
+          "transformer.txt::14",
+          "transformer.txt::8",
+          "transformer.txt::9"
+        ]
+      },
+      {
+        "id": "q10",
+        "type": "unanswerable",
+        "top_score": -6.723499298095703,
+        "ms": 548.1,
+        "before_top": [
+          "transformer.txt::4",
+          "transformer.txt::12",
+          "transformer.txt::13"
+        ],
+        "after_top": [
+          "transformer.txt::4",
+          "transformer.txt::2",
+          "transformer.txt::3"
+        ]
+      },
+      {
+        "id": "q11",
+        "type": "answerable",
+        "top_score": -2.5891284942626953,
+        "ms": 596.8,
+        "before_top": [
+          "agents.txt::3",
+          "agents.txt::15",
+          "agents.txt::9"
+        ],
+        "after_top": [
+          "agents.txt::9",
+          "agents.txt::15",
+          "agents.txt::4"
+        ],
+        "evidence_ids": [
+          "agents.txt::4"
+        ],
+        "before": 7,
+        "in_pool": true,
+        "after": 3
+      },
+      {
+        "id": "q12",
+        "type": "answerable",
+        "top_score": -0.7239096760749817,
+        "ms": 557.4,
+        "before_top": [
+          "transformer.txt::2",
+          "transformer.txt::4",
+          "transformer.txt::6"
+        ],
+        "after_top": [
+          "transformer.txt::2",
+          "transformer.txt::4",
+          "transformer.txt::0"
+        ],
+        "evidence_ids": [
+          "transformer.txt::3"
+        ],
+        "before": 5,
+        "in_pool": true,
+        "after": 7
+      },
+      {
+        "id": "q13",
+        "type": "answerable",
+        "top_score": -1.1981916427612305,
+        "ms": 444.0,
+        "before_top": [
+          "RAG.txt::0",
+          "RAG.txt::1",
+          "RAG.txt::15"
+        ],
+        "after_top": [
+          "RAG.txt::0",
+          "RAG.txt::1",
+          "RAG.txt::15"
+        ],
+        "evidence_ids": [
+          "RAG.txt::0"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q14",
+        "type": "answerable",
+        "top_score": 1.961619257926941,
+        "ms": 523.1,
+        "before_top": [
+          "transformer.txt::0",
+          "transformer.txt::2",
+          "transformer.txt::6"
+        ],
+        "after_top": [
+          "transformer.txt::0",
+          "transformer.txt::2",
+          "transformer.txt::10"
+        ],
+        "evidence_ids": [
+          "transformer.txt::0"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q15",
+        "type": "answerable",
+        "top_score": -8.092982292175293,
+        "ms": 480.3,
+        "before_top": [
+          "RAG.txt::4",
+          "RAG.txt::8",
+          "RAG.txt::18"
+        ],
+        "after_top": [
+          "RAG.txt::18",
+          "RAG.txt::9",
+          "RAG.txt::4"
+        ],
+        "evidence_ids": [
+          "RAG.txt::9"
+        ],
+        "before": 4,
+        "in_pool": true,
+        "after": 2
+      },
+      {
+        "id": "q16",
+        "type": "answerable",
+        "top_score": 1.4412896633148193,
+        "ms": 488.6,
+        "before_top": [
+          "agents.txt::9",
+          "agents.txt::7",
+          "agents.txt::3"
+        ],
+        "after_top": [
+          "agents.txt::9",
+          "agents.txt::7",
+          "agents.txt::8"
+        ],
+        "evidence_ids": [
+          "agents.txt::9"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q17",
+        "type": "answerable",
+        "top_score": 0.13859452307224274,
+        "ms": 487.1,
+        "before_top": [
+          "agents.txt::20",
+          "RAG.txt::14",
+          "agents.txt::7"
+        ],
+        "after_top": [
+          "agents.txt::20",
+          "agents.txt::19",
+          "RAG.txt::14"
+        ],
+        "evidence_ids": [
+          "agents.txt::19"
+        ],
+        "before": 4,
+        "in_pool": true,
+        "after": 2
+      },
+      {
+        "id": "q18",
+        "type": "unanswerable",
+        "top_score": -6.600258827209473,
+        "ms": 488.5,
+        "before_top": [
+          "transformer.txt::12",
+          "transformer.txt::0",
+          "transformer.txt::18"
+        ],
+        "after_top": [
+          "transformer.txt::12",
+          "transformer.txt::11",
+          "RAG.txt::0"
+        ]
+      },
+      {
+        "id": "q19",
+        "type": "unanswerable",
+        "top_score": -6.924633026123047,
+        "ms": 544.0,
+        "before_top": [
+          "LLM.txt::0",
+          "transformer.txt::15",
+          "agents.txt::2"
+        ],
+        "after_top": [
+          "LLM.txt::0",
+          "transformer.txt::15",
+          "RAG.txt::9"
+        ]
+      },
+      {
+        "id": "q20",
+        "type": "unanswerable",
+        "top_score": -0.41325098276138306,
+        "ms": 542.7,
+        "before_top": [
+          "embeddings.txt::0",
+          "embeddings.txt::1",
+          "RAG.txt::8"
+        ],
+        "after_top": [
+          "embeddings.txt::0",
+          "embeddings.txt::1",
+          "embeddings.txt::3"
+        ]
+      }
+    ],
+    "eval_set_para.json|dense": [
+      {
+        "id": "q01",
+        "type": "answerable",
+        "top_score": 3.6116371154785156,
+        "ms": 692.9,
+        "before_top": [
+          "transformer.txt::9",
+          "transformer.txt::6",
+          "transformer.txt::10"
+        ],
+        "after_top": [
+          "transformer.txt::10",
+          "transformer.txt::6",
+          "transformer.txt::8"
+        ],
+        "evidence_ids": [
+          "transformer.txt::7"
+        ],
+        "before": 15,
+        "in_pool": true,
+        "after": 5
+      },
+      {
+        "id": "q02",
+        "type": "answerable",
+        "top_score": 4.086110591888428,
+        "ms": 595.8,
+        "before_top": [
+          "embeddings.txt::2",
+          "embeddings.txt::1",
+          "embeddings.txt::16"
+        ],
+        "after_top": [
+          "embeddings.txt::2",
+          "embeddings.txt::1",
+          "embeddings.txt::16"
+        ],
+        "evidence_ids": [
+          "RAG.txt::10"
+        ],
+        "before": 5,
+        "in_pool": true,
+        "after": 14
+      },
+      {
+        "id": "q03",
+        "type": "answerable",
+        "top_score": 2.781442642211914,
+        "ms": 500.5,
+        "before_top": [
+          "agents.txt::3",
+          "agents.txt::4",
+          "agents.txt::8"
+        ],
+        "after_top": [
+          "agents.txt::3",
+          "agents.txt::4",
+          "agents.txt::13"
+        ],
+        "evidence_ids": [
+          "agents.txt::3",
+          "agents.txt::4"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q04",
+        "type": "answerable",
+        "top_score": 3.452547073364258,
+        "ms": 510.9,
+        "before_top": [
+          "embeddings.txt::8",
+          "embeddings.txt::10",
+          "embeddings.txt::7"
+        ],
+        "after_top": [
+          "embeddings.txt::7",
+          "embeddings.txt::8",
+          "embeddings.txt::10"
+        ],
+        "evidence_ids": [
+          "embeddings.txt::8"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 2
+      },
+      {
+        "id": "q05",
+        "type": "answerable",
+        "top_score": -3.021350860595703,
+        "ms": 507.6,
+        "before_top": [
+          "RAG.txt::11",
+          "embeddings.txt::16",
+          "RAG.txt::8"
+        ],
+        "after_top": [
+          "RAG.txt::11",
+          "embeddings.txt::13",
+          "embeddings.txt::16"
+        ],
+        "evidence_ids": [
+          "embeddings.txt::16",
+          "RAG.txt::11"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q06",
+        "type": "answerable",
+        "top_score": 5.106070518493652,
+        "ms": 512.9,
+        "before_top": [
+          "LLM.txt::0",
+          "transformer.txt::15",
+          "agents.txt::17"
+        ],
+        "after_top": [
+          "LLM.txt::0",
+          "transformer.txt::2",
+          "agents.txt::1"
+        ],
+        "evidence_ids": [
+          "LLM.txt::0"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q07",
+        "type": "answerable",
+        "top_score": 0.7662388682365417,
+        "ms": 444.1,
+        "before_top": [
+          "agents.txt::9",
+          "agents.txt::3",
+          "agents.txt::21"
+        ],
+        "after_top": [
+          "agents.txt::9",
+          "agents.txt::3",
+          "agents.txt::15"
+        ],
+        "evidence_ids": [
+          "agents.txt::8"
+        ],
+        "before": 6,
+        "in_pool": true,
+        "after": 4
+      },
+      {
+        "id": "q08",
+        "type": "unanswerable",
+        "top_score": -10.752397537231445,
+        "ms": 509.0,
+        "before_top": [
+          "transformer.txt::15",
+          "LLM.txt::0",
+          "embeddings.txt::4"
+        ],
+        "after_top": [
+          "RAG.txt::0",
+          "LLM.txt::0",
+          "embeddings.txt::3"
+        ]
+      },
+      {
+        "id": "q09",
+        "type": "unanswerable",
+        "top_score": -0.8537530303001404,
+        "ms": 455.8,
+        "before_top": [
+          "RAG.txt::20",
+          "transformer.txt::12",
+          "LLM.txt::0"
+        ],
+        "after_top": [
+          "transformer.txt::14",
+          "transformer.txt::8",
+          "transformer.txt::10"
+        ]
+      },
+      {
+        "id": "q10",
+        "type": "unanswerable",
+        "top_score": -6.723499298095703,
+        "ms": 494.9,
+        "before_top": [
+          "transformer.txt::4",
+          "transformer.txt::2",
+          "transformer.txt::3"
+        ],
+        "after_top": [
+          "transformer.txt::4",
+          "transformer.txt::2",
+          "transformer.txt::3"
+        ]
+      },
+      {
+        "id": "q11",
+        "type": "answerable",
+        "top_score": -2.5891284942626953,
+        "ms": 515.1,
+        "before_top": [
+          "agents.txt::9",
+          "agents.txt::3",
+          "agents.txt::15"
+        ],
+        "after_top": [
+          "agents.txt::9",
+          "agents.txt::15",
+          "agents.txt::4"
+        ],
+        "evidence_ids": [
+          "agents.txt::4"
+        ],
+        "before": 9,
+        "in_pool": true,
+        "after": 3
+      },
+      {
+        "id": "q12",
+        "type": "answerable",
+        "top_score": -0.7239096760749817,
+        "ms": 540.9,
+        "before_top": [
+          "transformer.txt::2",
+          "transformer.txt::4",
+          "transformer.txt::9"
+        ],
+        "after_top": [
+          "transformer.txt::2",
+          "transformer.txt::4",
+          "transformer.txt::0"
+        ],
+        "evidence_ids": [
+          "transformer.txt::3"
+        ],
+        "before": 11,
+        "in_pool": true,
+        "after": 7
+      },
+      {
+        "id": "q13",
+        "type": "answerable",
+        "top_score": -1.1981916427612305,
+        "ms": 466.0,
+        "before_top": [
+          "RAG.txt::1",
+          "RAG.txt::15",
+          "agents.txt::12"
+        ],
+        "after_top": [
+          "RAG.txt::0",
+          "RAG.txt::1",
+          "RAG.txt::15"
+        ],
+        "evidence_ids": [
+          "RAG.txt::0"
+        ],
+        "before": 4,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q14",
+        "type": "answerable",
+        "top_score": 1.961619257926941,
+        "ms": 560.5,
+        "before_top": [
+          "transformer.txt::0",
+          "transformer.txt::2",
+          "transformer.txt::6"
+        ],
+        "after_top": [
+          "transformer.txt::0",
+          "transformer.txt::2",
+          "transformer.txt::10"
+        ],
+        "evidence_ids": [
+          "transformer.txt::0"
+        ],
+        "before": 1,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q15",
+        "type": "answerable",
+        "top_score": -8.092982292175293,
+        "ms": 453.6,
+        "before_top": [
+          "RAG.txt::18",
+          "RAG.txt::8",
+          "RAG.txt::4"
+        ],
+        "after_top": [
+          "RAG.txt::18",
+          "RAG.txt::9",
+          "RAG.txt::4"
+        ],
+        "evidence_ids": [
+          "RAG.txt::9"
+        ],
+        "before": 7,
+        "in_pool": true,
+        "after": 2
+      },
+      {
+        "id": "q16",
+        "type": "answerable",
+        "top_score": 1.4412896633148193,
+        "ms": 450.6,
+        "before_top": [
+          "agents.txt::4",
+          "agents.txt::9",
+          "agents.txt::3"
+        ],
+        "after_top": [
+          "agents.txt::9",
+          "agents.txt::7",
+          "agents.txt::8"
+        ],
+        "evidence_ids": [
+          "agents.txt::9"
+        ],
+        "before": 2,
+        "in_pool": true,
+        "after": 1
+      },
+      {
+        "id": "q17",
+        "type": "answerable",
+        "top_score": 0.13859452307224274,
+        "ms": 486.7,
+        "before_top": [
+          "agents.txt::20",
+          "RAG.txt::14",
+          "agents.txt::4"
+        ],
+        "after_top": [
+          "agents.txt::20",
+          "agents.txt::19",
+          "RAG.txt::14"
+        ],
+        "evidence_ids": [
+          "agents.txt::19"
+        ],
+        "before": 5,
+        "in_pool": true,
+        "after": 2
+      },
+      {
+        "id": "q18",
+        "type": "unanswerable",
+        "top_score": -6.600257873535156,
+        "ms": 446.4,
+        "before_top": [
+          "transformer.txt::16",
+          "transformer.txt::12",
+          "transformer.txt::18"
+        ],
+        "after_top": [
+          "transformer.txt::12",
+          "transformer.txt::11",
+          "transformer.txt::0"
+        ]
+      },
+      {
+        "id": "q19",
+        "type": "unanswerable",
+        "top_score": -6.924633502960205,
+        "ms": 469.6,
+        "before_top": [
+          "LLM.txt::0",
+          "agents.txt::2",
+          "transformer.txt::15"
+        ],
+        "after_top": [
+          "LLM.txt::0",
+          "transformer.txt::15",
+          "RAG.txt::9"
+        ]
+      },
+      {
+        "id": "q20",
+        "type": "unanswerable",
+        "top_score": -0.41325098276138306,
+        "ms": 553.3,
+        "before_top": [
+          "embeddings.txt::0",
+          "embeddings.txt::1",
+          "embeddings.txt::18"
+        ],
+        "after_top": [
+          "embeddings.txt::0",
+          "embeddings.txt::1",
+          "embeddings.txt::3"
+        ]
+      }
+    ]
+  }
+}
