@@ -24,6 +24,7 @@ from retrieval import build_index, build_bm25, retrieve_mode
 ap = argparse.ArgumentParser()
 ap.add_argument("--pool", type=int, default=20, help="candidates handed to the reranker")
 ap.add_argument("--k", type=int, default=3, help="hit@k cutoff")
+ap.add_argument("--chunker", choices=["fixed", "sentence"], default="sentence", help="default = the reference configuration")
 ap.add_argument("--model", default="cross-encoder/ms-marco-MiniLM-L-6-v2")
 ap.add_argument("--evals", nargs="+", default=["eval_set.json", "eval_set_para.json"])
 ap.add_argument("--retrievers", nargs="+", default=["hybrid", "dense"])
@@ -31,11 +32,11 @@ ap.add_argument("--out", default=None, help="save everything as JSON")
 args = ap.parse_args()
 
 reranker = CrossEncoder(args.model)
-model, chunks, vectors = build_index()
+model, chunks, vectors = build_index(chunker=args.chunker)
 bm25 = build_bm25(chunks)
 docs = load_documents("data")
 pool_size = min(args.pool, len(chunks))
-print(f"{len(chunks)} chunks, pool={pool_size}, k={args.k}, reranker={args.model}")
+print(f"chunker={args.chunker}: {len(chunks)} chunks, pool={pool_size}, k={args.k}, reranker={args.model}")
 
 
 def mrr(ranks):
@@ -123,6 +124,6 @@ for s in summary:
 
 if args.out:
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
-    Path(args.out).write_text(json.dumps({"pool": pool_size, "k": args.k, "model": args.model,
+    Path(args.out).write_text(json.dumps({"chunker": args.chunker, "n_chunks": len(chunks), "pool": pool_size, "k": args.k, "model": args.model,
                                           "summary": summary, "results": results}, indent=2), encoding="utf-8")
-    print("\nsaved", args.out)  
+    print("\nsaved", args.out)
