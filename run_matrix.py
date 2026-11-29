@@ -42,8 +42,7 @@ for ev in args.evals:
                "--retriever", args.retriever, "--runs", args.runs, "--out", str(out)]
         if args.temperature != "default":
             cmd += ["--temperature", args.temperature]
-        if POOLS[cfg]:
-            cmd += ["--rerank-pool", str(POOLS[cfg])]
+        cmd += ["--rerank-pool", str(POOLS[cfg])]      # always explicit: 0 must mean "off", never the default
         print("\n>>", " ".join(cmd))
         if args.dry_run:
             continue

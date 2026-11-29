@@ -13,23 +13,23 @@ from pathlib import Path
 
 from chunking import load_documents, CHUNK_SIZE, OVERLAP
 from labels import evidence_chunk_ids, sentence_intact, validate_phrases
-from retrieval import build_index, build_bm25, retrieve_mode
+from pipeline import Pipeline, CHUNKER, RETRIEVER, RERANK_POOL
 import prompting
 from prompting import build_prompt
 from generation import ask_llm
-from rerank import load_reranker, rerank_pool, DEFAULT_RERANKER
+from rerank import DEFAULT_RERANKER
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--runs", type=int, default=3, help="LLM calls per question (sampling is on)")
 ap.add_argument("--k", type=int, default=3, help="chunks placed in the prompt")
 ap.add_argument("--chunk-size", type=int, default=CHUNK_SIZE, help="characters per chunk")
-ap.add_argument("--chunker", choices=["fixed", "sentence"], default="fixed", help="how documents are cut into chunks")
+ap.add_argument("--chunker", choices=["fixed", "sentence"], default=CHUNKER, help="how documents are cut into chunks")
 ap.add_argument("--overlap", type=int, default=OVERLAP, help="characters shared by neighbouring chunks")
-ap.add_argument("--retriever", choices=["dense", "bm25", "hybrid"], default="dense", help="how chunks are ranked")
+ap.add_argument("--retriever", choices=["dense", "bm25", "hybrid"], default=RETRIEVER, help="how chunks are ranked")
 ap.add_argument("--eval", default="eval_set.json", help="which question file to score")
 ap.add_argument("--temperature", type=float, default=None, help="sampling temperature; omit for Ollama default")
 ap.add_argument("--rules-file", default=None, help="text file that replaces SYSTEM_RULES (prompt experiments)")
-ap.add_argument("--rerank-pool", type=int, default=0, help="rerank the top N first-stage chunks with a cross-encoder; 0 = off")
+ap.add_argument("--rerank-pool", type=int, default=RERANK_POOL, help="rerank the top N first-stage chunks with a cross-encoder; 0 = off")
 ap.add_argument("--reranker-model", default=DEFAULT_RERANKER, help="cross-encoder used when --rerank-pool > 0")
 ap.add_argument("--no-llm", action="store_true")
 ap.add_argument("--out", default=None, help="save full results as JSON, e.g. results/baseline.json")
@@ -46,10 +46,11 @@ if args.rules_file:
     print(f"[rules overridden from {args.rules_file}]")
 print(f"temperature: {args.temperature if args.temperature is not None else 'Ollama default'}")
 cases = json.loads(Path(args.eval).read_text(encoding="utf-8"))
-model, chunks, vectors = build_index(chunk_size=args.chunk_size, overlap=args.overlap, chunker=args.chunker)
-bm25 = build_bm25(chunks)
-reranker = load_reranker(args.reranker_model) if args.rerank_pool else None
-if reranker:
+pipeline = Pipeline(chunker=args.chunker, chunk_size=args.chunk_size, overlap=args.overlap,
+                    retriever=args.retriever, rerank_pool=args.rerank_pool, reranker_model=args.reranker_model)
+chunks = pipeline.chunks
+print(f"vectors: {'loaded from cache' if pipeline.from_cache else 'computed and cached'} ({pipeline.fingerprint})")
+if pipeline.reranker:
     print(f"rerank: top {args.rerank_pool} candidates re-scored by {args.reranker_model}")
 print(f"chunking: {args.chunker} size={args.chunk_size} overlap={args.overlap} -> {len(chunks)} chunks, retriever={args.retriever}, mean length {statistics.mean(len(c['text']) for c in chunks):.0f} chars, k={args.k}")
 
@@ -60,9 +61,7 @@ if problems:
 rows = []
 for case in cases:
     # Rank ALL chunks so we can see where the evidence sits, not just whether it is in the top k.
-    ranked = retrieve_mode(args.retriever, case["question"], model, chunks, vectors, bm25, k=len(chunks))
-    if reranker:
-        ranked = rerank_pool(reranker, case["question"], ranked, args.rerank_pool)
+    ranked = pipeline.rank(case["question"])
     ids = [r["id"] for r in ranked]
     row = {"id": case["id"], "type": case["type"], "question": case["question"],
            "top_ids": ids[:args.k],
