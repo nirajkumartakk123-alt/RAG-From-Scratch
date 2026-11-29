@@ -1,0 +1,747 @@
+[
+  {
+    "id": "q01",
+    "question": "In a Transformer's attention layer, what role does each of the three learned vectors play for a token?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "transformer.txt",
+        "phrase": "Queries represent the information a token is looking for",
+        "sentence": "Queries represent the information a token is looking for, keys represent features used to determine the relevance of other tokens"
+      }
+    ],
+    "legacy_chunks": [
+      "transformer.txt::7"
+    ],
+    "answer_keywords": [
+      "looking for",
+      "relevance"
+    ]
+  },
+  {
+    "id": "q02",
+    "question": "Which popular keyword-based ranking function exists, and how does it differ from embedding-based search?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "RAG.txt",
+        "phrase": "BM25 is a widely used lexical ranking algorithm",
+        "sentence": "BM25 is a widely used lexical ranking algorithm"
+      },
+      {
+        "source": "RAG.txt",
+        "phrase": "whereas sparse retrieval uses lexical features",
+        "sentence": "Dense retrieval uses vector representations to identify semantically related passages, whereas sparse retrieval uses lexical features"
+      }
+    ],
+    "legacy_chunks": [
+      "RAG.txt::10",
+      "RAG.txt::9"
+    ],
+    "answer_keywords": [
+      "lexical",
+      "dense"
+    ],
+    "require_all": true
+  },
+  {
+    "id": "q03",
+    "question": "What do we call the cycle of choosing an action and then observing its outcome, and which part of the system runs it?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "agents.txt",
+        "phrase": "is commonly called an agent loop",
+        "sentence": "is commonly called an agent loop"
+      },
+      {
+        "source": "agents.txt",
+        "phrase": "The control loop may be implemented by the surrounding application",
+        "sentence": "The control loop may be implemented by the surrounding application rather than by the language model itself"
+      }
+    ],
+    "legacy_chunks": [
+      "agents.txt::3",
+      "agents.txt::4"
+    ],
+    "answer_keywords": [
+      "application"
+    ]
+  },
+  {
+    "id": "q04",
+    "question": "What computation gives the angle-based similarity between two embedding vectors?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "embeddings.txt",
+        "phrase": "dividing the dot product of the vectors by the product of their magnitudes",
+        "sentence": "It is calculated by dividing the dot product of the vectors by the product of their magnitudes"
+      }
+    ],
+    "legacy_chunks": [
+      "embeddings.txt::8"
+    ],
+    "answer_keywords": [
+      "dot product",
+      "magnitude"
+    ]
+  },
+  {
+    "id": "q05",
+    "question": "After a first search returns candidate passages, what can be done to sort them more accurately?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "RAG.txt",
+        "phrase": "A reranker can then evaluate candidate query-document pairs",
+        "sentence": "A reranker can then evaluate candidate query-document pairs to improve their ordering"
+      },
+      {
+        "source": "embeddings.txt",
+        "phrase": "A reranker can further improve retrieval by examining query-document pairs",
+        "sentence": "A reranker can further improve retrieval by examining query-document pairs and assigning more precise relevance scores"
+      }
+    ],
+    "legacy_chunks": [
+      "RAG.txt::11",
+      "embeddings.txt::16"
+    ],
+    "answer_keywords": [
+      "order",
+      "relevance"
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "Can you name a few widely used large language models?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "LLM.txt",
+        "phrase": "Popular examples include GPT, Claude, Gemini, and Llama",
+        "sentence": "Popular examples include GPT, Claude, Gemini, and Llama"
+      }
+    ],
+    "legacy_chunks": [
+      "LLM.txt::0"
+    ],
+    "answer_keywords": [
+      "GPT",
+      "Llama"
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "How does an agent know when to quit working on a task?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "agents.txt",
+        "phrase": "Stopping conditions determine when the agent should end execution",
+        "sentence": "Stopping conditions determine when the agent should end execution"
+      }
+    ],
+    "legacy_chunks": [
+      "agents.txt::8"
+    ],
+    "answer_keywords": [
+      "end"
+    ]
+  },
+  {
+    "id": "q08",
+    "question": "Who won the 2022 FIFA World Cup?",
+    "type": "unanswerable",
+    "evidence": [],
+    "legacy_chunks": [],
+    "answer_keywords": []
+  },
+  {
+    "id": "q09",
+    "question": "How does LoRA fine-tuning work?",
+    "type": "unanswerable",
+    "evidence": [],
+    "legacy_chunks": [],
+    "answer_keywords": []
+  },
+  {
+    "id": "q10",
+    "question": "What is the per-token price of the GPT-4 API?",
+    "type": "unanswerable",
+    "evidence": [],
+    "legacy_chunks": [],
+    "answer_keywords": []
+  },
+  {
+    "id": "q11",
+    "question": "In an agent system, which component has the final say on whether to keep going?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "agents.txt",
+        "phrase": "determines whether execution should continue",
+        "sentence": "the application manages state, enforces permissions, executes tools, and determines whether execution should continue"
+      }
+    ],
+    "legacy_chunks": [
+      "agents.txt::4"
+    ],
+    "answer_keywords": [
+      "application",
+      "stopping condition"
+    ],
+    "note": "accept either the controller (application, agents::4) or the mechanism (stopping conditions, agents::8/9). Scores conclusion correctness, not grounding."
+  },
+  {
+    "id": "q12",
+    "question": "Which Transformer variant is mainly used for understanding text and which for writing it? Name an example of each.",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "transformer.txt",
+        "phrase": "Encoder-only models, such as BERT, are commonly used for language understanding",
+        "sentence": "Encoder-only models, such as BERT, are commonly used for language understanding and representation tasks, whereas decoder-only models, such as GPT, are widely used for text generation"
+      },
+      {
+        "source": "transformer.txt",
+        "phrase": "decoder-only models, such as GPT, are widely used for text generation",
+        "sentence": "Encoder-only models, such as BERT, are commonly used for language understanding and representation tasks, whereas decoder-only models, such as GPT, are widely used for text generation"
+      }
+    ],
+    "legacy_chunks": [
+      "transformer.txt::3"
+    ],
+    "answer_keywords": [
+      "BERT",
+      "GPT"
+    ],
+    "require_all": true
+  },
+  {
+    "id": "q13",
+    "question": "Who is credited with coining the name RAG, and in what year?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "RAG.txt",
+        "phrase": "introduced in a 2020 research paper by Patrick Lewis",
+        "sentence": "The term was introduced in a 2020 research paper by Patrick Lewis and collaborators"
+      }
+    ],
+    "legacy_chunks": [
+      "RAG.txt::0"
+    ],
+    "answer_keywords": [
+      "Lewis",
+      "2020"
+    ],
+    "require_all": true
+  },
+  {
+    "id": "q14",
+    "question": "Which research article first presented the Transformer, and in which year?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "transformer.txt",
+        "phrase": "*Attention Is All You Need*, published by Google researchers in 2017",
+        "sentence": "Transformers were introduced in the research paper *Attention Is All You Need*, published by Google researchers in 2017"
+      }
+    ],
+    "legacy_chunks": [
+      "transformer.txt::0"
+    ],
+    "answer_keywords": [
+      "Attention Is All You Need",
+      "2017"
+    ],
+    "require_all": true
+  },
+  {
+    "id": "q15",
+    "question": "Why can fetching a larger number of passages hurt answer quality?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "RAG.txt",
+        "phrase": "excessive context can introduce irrelevant information",
+        "sentence": "Retrieving more chunks does not automatically improve the answer because excessive context can introduce irrelevant information"
+      }
+    ],
+    "legacy_chunks": [
+      "RAG.txt::8"
+    ],
+    "answer_keywords": [
+      "irrelevant"
+    ],
+    "note": "keyword unchanged. Keyword cannot separate chunk-size reasoning (RAG::4) from retrieval-count reasoning (RAG::8); cited chunk id is logged as a diagnostic by rescore.py."
+  },
+  {
+    "id": "q16",
+    "question": "How can an agent be kept from looping forever?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "agents.txt",
+        "phrase": "A maximum iteration count can prevent an agent from continuing indefinitely",
+        "sentence": "A maximum iteration count can prevent an agent from continuing indefinitely when it cannot make meaningful progress"
+      }
+    ],
+    "legacy_chunks": [
+      "agents.txt::9"
+    ],
+    "answer_keywords": [
+      "maximum",
+      "timeout"
+    ]
+  },
+  {
+    "id": "q17",
+    "question": "How can malicious content in the data an agent reads hijack its behaviour?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "agents.txt",
+        "phrase": "Prompt injection can occur when untrusted content attempts to manipulate",
+        "sentence": "Prompt injection can occur when untrusted content attempts to manipulate an agent's behavior"
+      }
+    ],
+    "legacy_chunks": [
+      "agents.txt::19"
+    ],
+    "answer_keywords": [
+      "untrusted"
+    ]
+  },
+  {
+    "id": "q18",
+    "question": "What learning rate should I use with AdamW?",
+    "type": "unanswerable",
+    "evidence": [],
+    "legacy_chunks": [],
+    "answer_keywords": []
+  },
+  {
+    "id": "q19",
+    "question": "What is the context window size of Llama 3.2?",
+    "type": "unanswerable",
+    "evidence": [],
+    "legacy_chunks": [],
+    "answer_keywords": []
+  },
+  {
+    "id": "q20",
+    "question": "What embedding dimension does all-MiniLM-L6-v2 produce?",
+    "type": "unanswerable",
+    "evidence": [],
+    "legacy_chunks": [],
+    "answer_keywords": []
+  },
+  {
+    "id": "q21",
+    "question": "Which technique combines the vectors of individual tokens into one sentence-level vector by computing their arithmetic mean?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "embeddings.txt",
+        "phrase": "Mean pooling averages selected token representations",
+        "sentence": "Mean pooling averages selected token representations, and other models use special tokens or learned pooling mechanisms"
+      }
+    ],
+    "answer_keywords": [
+      "averag"
+    ]
+  },
+  {
+    "id": "q22",
+    "question": "If two vectors score below zero on the angle-based measure, what does that say about how far apart they point?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "embeddings.txt",
+        "phrase": "A negative value indicates an angle greater than 90 degrees",
+        "sentence": "A negative value indicates an angle greater than 90 degrees"
+      }
+    ],
+    "answer_keywords": [
+      "90"
+    ]
+  },
+  {
+    "id": "q23",
+    "question": "Under what condition on the vectors do the angle-based score and the plain inner product order results identically?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "embeddings.txt",
+        "phrase": "For normalized vectors, cosine similarity and dot product produce the same ranking",
+        "sentence": "For normalized vectors, cosine similarity and dot product produce the same ranking"
+      }
+    ],
+    "answer_keywords": [
+      "normalized",
+      "normalised",
+      "unit"
+    ]
+  },
+  {
+    "id": "q24",
+    "question": "Which structure links vectors into a network so likely closest matches can be located without checking every stored item?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "embeddings.txt",
+        "phrase": "HNSW is a widely used graph-based approximate nearest-neighbor indexing method",
+        "sentence": "HNSW is a widely used graph-based approximate nearest-neighbor indexing method, while IVF-based approaches partition vector collections into groups to reduce the search space"
+      }
+    ],
+    "answer_keywords": [
+      "graph"
+    ]
+  },
+  {
+    "id": "q25",
+    "question": "What do you give up when a vector lookup trades exactness for speed?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "embeddings.txt",
+        "phrase": "at the cost of potentially missing some of the closest results",
+        "sentence": "Approximate search can improve speed and scalability at the cost of potentially missing some of the closest results"
+      }
+    ],
+    "answer_keywords": [
+      "miss"
+    ]
+  },
+  {
+    "id": "q26",
+    "question": "Why can a single cutoff on relevance numbers not be reused safely across different embedding setups?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "RAG.txt",
+        "phrase": "Thresholds must be calibrated because similarity scores vary between models and datasets",
+        "sentence": "Thresholds must be calibrated because similarity scores vary between models and datasets"
+      }
+    ],
+    "answer_keywords": [
+      "vary",
+      "differ"
+    ]
+  },
+  {
+    "id": "q27",
+    "question": "Which technique merges result lists produced by several different searchers into one ordering?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "RAG.txt",
+        "phrase": "Reciprocal rank fusion is one method of combining rankings",
+        "sentence": "Reciprocal rank fusion is one method of combining rankings from multiple retrieval systems"
+      }
+    ],
+    "answer_keywords": [
+      "combin",
+      "merg"
+    ]
+  },
+  {
+    "id": "q28",
+    "question": "What stance should a protected pipeline take toward fetched text that contains commands?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "RAG.txt",
+        "phrase": "should treat retrieved content as data rather than automatically obeying instructions",
+        "sentence": "A secure RAG system should treat retrieved content as data rather than automatically obeying instructions embedded within it"
+      }
+    ],
+    "answer_keywords": [
+      "as data"
+    ]
+  },
+  {
+    "id": "q29",
+    "question": "What do you pay for the finer scoring that a joint query-and-passage scorer delivers?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "RAG.txt",
+        "phrase": "providing a more detailed relevance assessment at the cost of additional computation and latency",
+        "sentence": "Cross-encoder rerankers typically process the query and each candidate passage together, providing a more detailed relevance assessment at the cost of additional computation and latency"
+      }
+    ],
+    "answer_keywords": [
+      "latency",
+      "computation"
+    ]
+  },
+  {
+    "id": "q30",
+    "question": "Which evaluation measure checks that statements in a produced reply are backed by the material provided?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "RAG.txt",
+        "phrase": "faithfulness evaluates whether generated claims are supported by the supplied context",
+        "sentence": "Context precision measures the relevance of retrieved passages, context recall measures whether the necessary information has been retrieved, faithfulness evaluates whether generated claims are supported by the supplied context, and answer relevance measures how well the response addresses the question"
+      }
+    ],
+    "answer_keywords": [
+      "supported"
+    ]
+  },
+  {
+    "id": "q31",
+    "question": "How can a knowledge base absorb edited files without starting over?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "RAG.txt",
+        "phrase": "Incremental indexing can process changed documents without rebuilding the entire collection",
+        "sentence": "Incremental indexing can process changed documents without rebuilding the entire collection, while deduplication can prevent repeated content from dominating search results"
+      }
+    ],
+    "answer_keywords": [
+      "changed documents",
+      "without rebuilding"
+    ]
+  },
+  {
+    "id": "q32",
+    "question": "What is the reason for dividing the query-key similarity numbers by a dimension-related factor?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "transformer.txt",
+        "phrase": "scaled by the square root of the key dimension to prevent excessively large values",
+        "sentence": "These scores are scaled by the square root of the key dimension to prevent excessively large values"
+      }
+    ],
+    "answer_keywords": [
+      "large"
+    ]
+  },
+  {
+    "id": "q33",
+    "question": "Which feature lets signals bypass a sublayer so that very tall stacks stay trainable?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "transformer.txt",
+        "phrase": "Residual connections help information and gradients flow through deep networks",
+        "sentence": "Residual connections help information and gradients flow through deep networks, while layer normalization helps stabilize training"
+      }
+    ],
+    "answer_keywords": [
+      "gradient",
+      "flow"
+    ]
+  },
+  {
+    "id": "q34",
+    "question": "How are text-writing models stopped from peeking at upcoming words while being trained?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "transformer.txt",
+        "phrase": "Causal attention masks prevent decoder-only models from accessing future tokens",
+        "sentence": "Causal attention masks prevent decoder-only models from accessing future tokens during training"
+      }
+    ],
+    "answer_keywords": [
+      "future"
+    ]
+  },
+  {
+    "id": "q35",
+    "question": "Which pretraining objective hides some input pieces and asks the network to recover them?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "transformer.txt",
+        "phrase": "was originally trained using masked language modeling",
+        "sentence": "BERT, on the other hand, was originally trained using masked language modeling, in which selected input tokens are hidden and predicted"
+      }
+    ],
+    "answer_keywords": [
+      "masked"
+    ]
+  },
+  {
+    "id": "q36",
+    "question": "What is kept in memory while a model emits output one step at a time, so earlier work is not repeated?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "transformer.txt",
+        "phrase": "a key-value cache stores previously calculated attention keys and values",
+        "sentence": "During autoregressive generation, a key-value cache stores previously calculated attention keys and values, avoiding unnecessary recomputation"
+      }
+    ],
+    "answer_keywords": [
+      "keys and values"
+    ]
+  },
+  {
+    "id": "q37",
+    "question": "If an input becomes twice as long, roughly how does the work for pairwise token scoring change?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "transformer.txt",
+        "phrase": "computational complexity that grows quadratically with sequence length",
+        "sentence": "Standard full self-attention has computational complexity that grows quadratically with sequence length in its attention-score calculations"
+      }
+    ],
+    "answer_keywords": [
+      "quadratic",
+      "four times",
+      "4x"
+    ]
+  },
+  {
+    "id": "q38",
+    "question": "Which design makes a person sign off on an automated system's actions at chosen points?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "agents.txt",
+        "phrase": "Human-in-the-loop systems require human review or approval at selected stages",
+        "sentence": "Human-in-the-loop systems require human review or approval at selected stages"
+      }
+    ],
+    "answer_keywords": [
+      "approval",
+      "review"
+    ]
+  },
+  {
+    "id": "q39",
+    "question": "How much access should each part of an automated assistant be granted to limit damage?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "agents.txt",
+        "phrase": "Tool permissions should follow the principle of least privilege",
+        "sentence": "Tool permissions should follow the principle of least privilege, granting each component only the access it needs"
+      }
+    ],
+    "answer_keywords": [
+      "least privilege",
+      "only the access"
+    ]
+  },
+  {
+    "id": "q40",
+    "question": "Which observability practice captures the ordered steps of one execution so you can see where it went wrong?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "agents.txt",
+        "phrase": "Tracing records the sequence of operations performed during an agent run",
+        "sentence": "Tracing records the sequence of operations performed during an agent run and helps identify where a workflow failed"
+      }
+    ],
+    "answer_keywords": [
+      "sequence",
+      "tracing"
+    ]
+  },
+  {
+    "id": "q41",
+    "question": "Which kind of agent memory persists between separate conversations?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "agents.txt",
+        "phrase": "long-term memory refers to information stored for use across multiple interactions or sessions",
+        "sentence": "Short-term memory generally refers to information maintained during a conversation or task, while long-term memory refers to information stored for use across multiple interactions or sessions"
+      }
+    ],
+    "answer_keywords": [
+      "multiple interactions",
+      "sessions",
+      "across"
+    ]
+  },
+  {
+    "id": "q42",
+    "question": "When might one assistant with carefully built functions beat a team of cooperating assistants?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "agents.txt",
+        "phrase": "A single agent with well-designed tools may be more effective",
+        "sentence": "A single agent with well-designed tools may be more effective than a complex multi-agent architecture"
+      }
+    ],
+    "answer_keywords": [
+      "single agent",
+      "more effective",
+      "yes"
+    ]
+  },
+  {
+    "id": "q43",
+    "question": "Why might having an automated system re-examine its own output still leave a mistake in place?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "agents.txt",
+        "phrase": "reflection does not guarantee correctness and may sometimes reinforce an incorrect assumption",
+        "sentence": "However, reflection does not guarantee correctness and may sometimes reinforce an incorrect assumption"
+      }
+    ],
+    "answer_keywords": [
+      "reinforce",
+      "guarantee"
+    ]
+  },
+  {
+    "id": "q44",
+    "question": "What kind of material is used to teach these systems the patterns of language?",
+    "type": "answerable",
+    "evidence": [
+      {
+        "source": "LLM.txt",
+        "phrase": "trained on massive amounts of textual data",
+        "sentence": "They are trained on massive amounts of textual data to learn language patterns, context, and relationships between words"
+      }
+    ],
+    "answer_keywords": [
+      "textual data",
+      "text"
+    ]
+  },
+  {
+    "id": "q45",
+    "question": "What is the default value of k in a RAG system?",
+    "type": "unanswerable",
+    "evidence": [],
+    "answer_keywords": []
+  },
+  {
+    "id": "q46",
+    "question": "What year was BERT released?",
+    "type": "unanswerable",
+    "evidence": [],
+    "answer_keywords": []
+  },
+  {
+    "id": "q47",
+    "question": "How many attention heads does the original Transformer use?",
+    "type": "unanswerable",
+    "evidence": [],
+    "answer_keywords": []
+  },
+  {
+    "id": "q48",
+    "question": "Which vector database has the fastest search speed?",
+    "type": "unanswerable",
+    "evidence": [],
+    "answer_keywords": []
+  }
+]

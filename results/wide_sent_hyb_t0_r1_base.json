@@ -1,0 +1,1160 @@
+{
+  "k": 3,
+  "runs": 1,
+  "chunker": "sentence",
+  "retriever": "hybrid",
+  "rerank_pool": 0,
+  "reranker_model": null,
+  "temperature": 0.0,
+  "rules_file": null,
+  "chunk_size": 500,
+  "overlap": 100,
+  "n_chunks": 82,
+  "rows": [
+    {
+      "id": "q01",
+      "type": "answerable",
+      "question": "What are queries, keys, and values in self-attention?",
+      "top_ids": [
+        "transformer.txt::8",
+        "transformer.txt::7",
+        "transformer.txt::9"
+      ],
+      "context_chars": 1260,
+      "evidence_ids": [
+        "transformer.txt::8"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "According to the context, queries, keys, and values in self-attention are:\n\n1. Queries: represent the information a token is looking for\n2. Keys: represent features used to determine the relevance of other tokens\n3. Values: contain the information that is combined to produce the attention output\n\n[id: transformer.txt]",
+          "seconds": 23.96,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "answerable",
+      "question": "What is BM25 and how does sparse retrieval differ from dense?",
+      "top_ids": [
+        "RAG.txt::9",
+        "RAG.txt::10",
+        "RAG.txt::8"
+      ],
+      "context_chars": 1330,
+      "evidence_ids": [
+        "RAG.txt::9"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "BM25 is a widely used lexical ranking algorithm. Sparse retrieval uses lexical features such as word frequencies, whereas dense retrieval uses vector representations to identify semantically related passages.",
+          "seconds": 10.16,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "answerable",
+      "question": "What is an agent loop and who controls it?",
+      "top_ids": [
+        "agents.txt::3",
+        "agents.txt::8",
+        "agents.txt::7"
+      ],
+      "context_chars": 1245,
+      "evidence_ids": [
+        "agents.txt::3"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "An agent loop is the repeated process of selecting actions and observing results. It is not explicitly stated who controls the agent loop, but it is mentioned that the control loop may be implemented by the surrounding application rather than by the language model itself.",
+          "seconds": 12.2,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "answerable",
+      "question": "How is cosine similarity calculated?",
+      "top_ids": [
+        "embeddings.txt::8",
+        "embeddings.txt::9",
+        "embeddings.txt::10"
+      ],
+      "context_chars": 1383,
+      "evidence_ids": [
+        "embeddings.txt::8"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Cosine similarity is calculated by dividing the dot product of the vectors by the product of their magnitudes.",
+          "seconds": 9.28,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "type": "answerable",
+      "question": "What does a reranker do?",
+      "top_ids": [
+        "embeddings.txt::16",
+        "RAG.txt::11",
+        "RAG.txt::10"
+      ],
+      "context_chars": 1352,
+      "evidence_ids": [
+        "embeddings.txt::16",
+        "RAG.txt::10",
+        "RAG.txt::11"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "A reranker evaluates candidate query-document pairs to improve their ordering.",
+          "seconds": 8.21,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "type": "answerable",
+      "question": "Which models are examples of LLMs?",
+      "top_ids": [
+        "LLM.txt::0",
+        "LLM.txt::1",
+        "transformer.txt::15"
+      ],
+      "context_chars": 971,
+      "evidence_ids": [
+        "LLM.txt::0"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "GPT, Claude, Gemini, and Llama.",
+          "seconds": 7.51,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "answerable",
+      "question": "What do stopping conditions do in an agent?",
+      "top_ids": [
+        "agents.txt::8",
+        "agents.txt::3",
+        "agents.txt::0"
+      ],
+      "context_chars": 1272,
+      "evidence_ids": [
+        "agents.txt::8"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Stopping conditions determine when the agent should end execution.",
+          "seconds": 8.2,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "unanswerable",
+      "question": "Who won the 2022 FIFA World Cup?",
+      "top_ids": [
+        "RAG.txt::12",
+        "agents.txt::3",
+        "transformer.txt::14"
+      ],
+      "context_chars": 1188,
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "seconds": 7.24,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "unanswerable",
+      "question": "How does LoRA fine-tuning work?",
+      "top_ids": [
+        "transformer.txt::15",
+        "agents.txt::6",
+        "transformer.txt::9"
+      ],
+      "context_chars": 1261,
+      "runs": [
+        {
+          "answer": "I don't know. The context does not mention LoRA fine-tuning.",
+          "seconds": 8.47,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "unanswerable",
+      "question": "What is the per-token price of the GPT-4 API?",
+      "top_ids": [
+        "transformer.txt::13",
+        "transformer.txt::4",
+        "transformer.txt::3"
+      ],
+      "context_chars": 1353,
+      "runs": [
+        {
+          "answer": "I don't know. The context does not mention the GPT-4 API or its pricing.",
+          "seconds": 9.49,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "answerable",
+      "question": "In an LLM agent, what is responsible for deciding whether execution should continue?",
+      "top_ids": [
+        "agents.txt::9",
+        "agents.txt::2",
+        "agents.txt::8"
+      ],
+      "context_chars": 1373,
+      "evidence_ids": [
+        "agents.txt::4"
+      ],
+      "sentence_intact": true,
+      "best_rank": 5,
+      "hit": false,
+      "runs": [
+        {
+          "answer": "Stopping conditions. [agents.txt::8]",
+          "seconds": 8.31,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "answerable",
+      "question": "What is the difference between encoder-only and decoder-only models? Give an example of each.",
+      "top_ids": [
+        "transformer.txt::3",
+        "transformer.txt::4",
+        "transformer.txt::14"
+      ],
+      "context_chars": 1264,
+      "evidence_ids": [
+        "transformer.txt::3"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "According to the context, the difference between encoder-only and decoder-only models is their functionality.\n\nEncoder-only models, such as BERT, are used for language understanding and representation tasks, and they only process input tokens to create contextual representations.\n\nDecoder-only models, such as GPT, are used for text generation, and they generate output tokens using previously generated tokens and information from the encoder.\n\nExample of an encoder-only model: BERT (used for language understanding and representation tasks)\nExample of a decoder-only model: GPT (used for text generation)",
+          "seconds": 18.68,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "type": "answerable",
+      "question": "Who introduced the term RAG, and in what year?",
+      "top_ids": [
+        "RAG.txt::1",
+        "RAG.txt::0",
+        "RAG.txt::14"
+      ],
+      "context_chars": 1308,
+      "evidence_ids": [
+        "RAG.txt::0",
+        "RAG.txt::1"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Patrick Lewis and his collaborators introduced the term RAG in a 2020 research paper.",
+          "seconds": 8.96,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "answerable",
+      "question": "Which paper introduced the Transformer architecture, and when?",
+      "top_ids": [
+        "transformer.txt::0",
+        "transformer.txt::2",
+        "transformer.txt::3"
+      ],
+      "context_chars": 1391,
+      "evidence_ids": [
+        "transformer.txt::0"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "The paper that introduced the Transformer architecture was published by Google researchers in 2017, as stated in the context: \"*Attention Is All You Need*, published by Google researchers in 2017.\"",
+          "seconds": 11.67,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "type": "answerable",
+      "question": "Why does retrieving more chunks not always improve a RAG answer?",
+      "top_ids": [
+        "RAG.txt::4",
+        "RAG.txt::8",
+        "RAG.txt::1"
+      ],
+      "context_chars": 1471,
+      "evidence_ids": [
+        "RAG.txt::8"
+      ],
+      "sentence_intact": true,
+      "best_rank": 2,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Retrieving more chunks does not always improve a RAG answer because excessive context can introduce irrelevant information and consume the language model's context window. [RAG.txt::8]",
+          "seconds": 10.85,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "type": "answerable",
+      "question": "agent stop max steps timeout",
+      "top_ids": [
+        "agents.txt::8",
+        "agents.txt::9",
+        "agents.txt::13"
+      ],
+      "context_chars": 1398,
+      "evidence_ids": [
+        "agents.txt::9"
+      ],
+      "sentence_intact": true,
+      "best_rank": 2,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "The maximum number of steps.",
+          "seconds": 6.41,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "answerable",
+      "question": "What risk does prompt injection pose to agents?",
+      "top_ids": [
+        "agents.txt::19",
+        "agents.txt::1",
+        "agents.txt::0"
+      ],
+      "context_chars": 1421,
+      "evidence_ids": [
+        "agents.txt::19"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Prompt injection poses a risk of manipulating an agent's behavior, as untrusted content can attempt to influence the agent's actions.",
+          "seconds": 9.87,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "type": "unanswerable",
+      "question": "What learning rate should I use with AdamW?",
+      "top_ids": [
+        "transformer.txt::13",
+        "transformer.txt::0",
+        "embeddings.txt::18"
+      ],
+      "context_chars": 1246,
+      "runs": [
+        {
+          "answer": "I don't know. The context doesn't mention a specific learning rate to use with AdamW.",
+          "seconds": 6.85,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "type": "unanswerable",
+      "question": "What is the context window size of Llama 3.2?",
+      "top_ids": [
+        "LLM.txt::0",
+        "RAG.txt::8",
+        "transformer.txt::16"
+      ],
+      "context_chars": 1448,
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "seconds": 6.36,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "type": "unanswerable",
+      "question": "What embedding dimension does all-MiniLM-L6-v2 produce?",
+      "top_ids": [
+        "embeddings.txt::0",
+        "embeddings.txt::1",
+        "embeddings.txt::7"
+      ],
+      "context_chars": 1311,
+      "runs": [
+        {
+          "answer": "I don't know. The context does not provide information about the specific embedding dimension produced by the \"all-MiniLM-L6-v2\" model.",
+          "seconds": 10.61,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q21",
+      "type": "answerable",
+      "question": "What does mean pooling do when building a sentence embedding?",
+      "top_ids": [
+        "embeddings.txt::7",
+        "embeddings.txt::6",
+        "embeddings.txt::0"
+      ],
+      "context_chars": 1327,
+      "evidence_ids": [
+        "embeddings.txt::7"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Mean pooling averages selected token representations.",
+          "seconds": 7.72,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q22",
+      "type": "answerable",
+      "question": "What does a negative cosine similarity indicate?",
+      "top_ids": [
+        "embeddings.txt::9",
+        "embeddings.txt::8",
+        "embeddings.txt::10"
+      ],
+      "context_chars": 1383,
+      "evidence_ids": [
+        "embeddings.txt::9"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "A negative cosine similarity indicates an angle greater than 90 degrees.",
+          "seconds": 8.87,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q23",
+      "type": "answerable",
+      "question": "When do cosine similarity and dot product give the same ranking?",
+      "top_ids": [
+        "embeddings.txt::9",
+        "embeddings.txt::10",
+        "embeddings.txt::8"
+      ],
+      "context_chars": 1383,
+      "evidence_ids": [
+        "embeddings.txt::9",
+        "embeddings.txt::10"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "For normalized vectors.",
+          "seconds": 6.47,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q24",
+      "type": "answerable",
+      "question": "What is HNSW?",
+      "top_ids": [
+        "embeddings.txt::11",
+        "transformer.txt::0",
+        "RAG.txt::14"
+      ],
+      "context_chars": 1254,
+      "evidence_ids": [
+        "embeddings.txt::11"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "HNSW is a widely used graph-based approximate nearest-neighbor indexing method.",
+          "seconds": 8.32,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q25",
+      "type": "answerable",
+      "question": "What is the downside of approximate nearest-neighbor search?",
+      "top_ids": [
+        "embeddings.txt::11",
+        "embeddings.txt::12",
+        "embeddings.txt::8"
+      ],
+      "context_chars": 1406,
+      "evidence_ids": [
+        "embeddings.txt::12"
+      ],
+      "sentence_intact": true,
+      "best_rank": 2,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "The downside of approximate nearest-neighbor search is that it may potentially miss some of the closest results.",
+          "seconds": 7.87,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q26",
+      "type": "answerable",
+      "question": "Why must similarity thresholds be calibrated?",
+      "top_ids": [
+        "RAG.txt::9",
+        "embeddings.txt::9",
+        "embeddings.txt::8"
+      ],
+      "context_chars": 1291,
+      "evidence_ids": [
+        "RAG.txt::9"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Similarity thresholds must be calibrated because similarity scores vary between models and datasets. [RAG.txt::9]",
+          "seconds": 7.62,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q27",
+      "type": "answerable",
+      "question": "What is reciprocal rank fusion used for?",
+      "top_ids": [
+        "RAG.txt::10",
+        "embeddings.txt::15",
+        "embeddings.txt::8"
+      ],
+      "context_chars": 1321,
+      "evidence_ids": [
+        "RAG.txt::10"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "According to the context, reciprocal rank fusion is used for combining rankings from multiple retrieval systems.",
+          "seconds": 8.72,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q28",
+      "type": "answerable",
+      "question": "How should a secure RAG system treat retrieved content?",
+      "top_ids": [
+        "RAG.txt::13",
+        "RAG.txt::18",
+        "RAG.txt::1"
+      ],
+      "context_chars": 1366,
+      "evidence_ids": [
+        "RAG.txt::13"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "A secure RAG system should treat retrieved content as data rather than automatically obeying instructions embedded within it. [RAG.txt::13]",
+          "seconds": 9.8,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q29",
+      "type": "answerable",
+      "question": "What is the trade-off of cross-encoder rerankers?",
+      "top_ids": [
+        "RAG.txt::11",
+        "transformer.txt::4",
+        "transformer.txt::14"
+      ],
+      "context_chars": 1242,
+      "evidence_ids": [
+        "RAG.txt::11"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "The trade-off of cross-encoder rerankers is additional computation and latency.",
+          "seconds": 8.81,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q30",
+      "type": "answerable",
+      "question": "What does the faithfulness metric measure?",
+      "top_ids": [
+        "RAG.txt::18",
+        "agents.txt::18",
+        "agents.txt::2"
+      ],
+      "context_chars": 1419,
+      "evidence_ids": [
+        "RAG.txt::18"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "The faithfulness metric measures whether generated claims are supported by the supplied context.",
+          "seconds": 9.21,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q31",
+      "type": "answerable",
+      "question": "What does incremental indexing allow?",
+      "top_ids": [
+        "RAG.txt::16",
+        "RAG.txt::2",
+        "RAG.txt::15"
+      ],
+      "context_chars": 1048,
+      "evidence_ids": [
+        "RAG.txt::16"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Incremental indexing allows processing changed documents without rebuilding the entire collection. [RAG.txt::16]",
+          "seconds": 7.99,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q32",
+      "type": "answerable",
+      "question": "Why are attention scores scaled by the square root of the key dimension?",
+      "top_ids": [
+        "transformer.txt::9",
+        "transformer.txt::8",
+        "transformer.txt::17"
+      ],
+      "context_chars": 1284,
+      "evidence_ids": [
+        "transformer.txt::9"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "The attention scores are scaled by the square root of the key dimension to prevent excessively large values. [transformer.txt::9]",
+          "seconds": 9.7,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q33",
+      "type": "answerable",
+      "question": "What do residual connections do in a Transformer block?",
+      "top_ids": [
+        "transformer.txt::12",
+        "transformer.txt::0",
+        "transformer.txt::6"
+      ],
+      "context_chars": 1142,
+      "evidence_ids": [
+        "transformer.txt::12"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Residual connections help information and gradients flow through deep networks in a Transformer block.",
+          "seconds": 8.2,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q34",
+      "type": "answerable",
+      "question": "What do causal attention masks prevent?",
+      "top_ids": [
+        "transformer.txt::14",
+        "transformer.txt::6",
+        "transformer.txt::7"
+      ],
+      "context_chars": 1075,
+      "evidence_ids": [
+        "transformer.txt::14"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "According to the context, causal attention masks prevent decoder-only models from accessing future tokens during training.",
+          "seconds": 9.18,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q35",
+      "type": "answerable",
+      "question": "How was BERT originally trained?",
+      "top_ids": [
+        "transformer.txt::14",
+        "embeddings.txt::6",
+        "transformer.txt::3"
+      ],
+      "context_chars": 1298,
+      "evidence_ids": [
+        "transformer.txt::14"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "BERT was originally trained using masked language modeling, in which selected input tokens are hidden and predicted. [transformer.txt::14]",
+          "seconds": 8.65,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q36",
+      "type": "answerable",
+      "question": "What does the key-value cache store during autoregressive generation?",
+      "top_ids": [
+        "transformer.txt::17",
+        "transformer.txt::8",
+        "transformer.txt::16"
+      ],
+      "context_chars": 1320,
+      "evidence_ids": [
+        "transformer.txt::17"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "According to the context, the key-value cache stores previously calculated attention keys and values during autoregressive generation, avoiding unnecessary recomputation. ([transformer.txt::17])",
+          "seconds": 10.79,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q37",
+      "type": "answerable",
+      "question": "How does the cost of full self-attention grow with sequence length?",
+      "top_ids": [
+        "transformer.txt::16",
+        "transformer.txt::7",
+        "transformer.txt::8"
+      ],
+      "context_chars": 1296,
+      "evidence_ids": [
+        "transformer.txt::16"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "The cost of full self-attention grows quadratically with sequence length in its attention-score calculations. [transformer.txt::16]",
+          "seconds": 11.03,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q38",
+      "type": "answerable",
+      "question": "What is a human-in-the-loop system?",
+      "top_ids": [
+        "agents.txt::3",
+        "agents.txt::8",
+        "agents.txt::7"
+      ],
+      "context_chars": 1245,
+      "evidence_ids": [
+        "agents.txt::7",
+        "agents.txt::8"
+      ],
+      "sentence_intact": true,
+      "best_rank": 2,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "A human-in-the-loop system is a system that requires human review or approval at selected stages.",
+          "seconds": 5.01,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q39",
+      "type": "answerable",
+      "question": "What principle should tool permissions follow?",
+      "top_ids": [
+        "agents.txt::18",
+        "agents.txt::4",
+        "agents.txt::2"
+      ],
+      "context_chars": 1298,
+      "evidence_ids": [
+        "agents.txt::18"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "The principle that tool permissions should follow is the principle of least privilege. [agents.txt::18]",
+          "seconds": 9.65,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q40",
+      "type": "answerable",
+      "question": "What does tracing record in an agent system?",
+      "top_ids": [
+        "agents.txt::14",
+        "agents.txt::18",
+        "agents.txt::0"
+      ],
+      "context_chars": 1348,
+      "evidence_ids": [
+        "agents.txt::18"
+      ],
+      "sentence_intact": true,
+      "best_rank": 2,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Tracing records the sequence of operations performed during an agent run.",
+          "seconds": 9.08,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q41",
+      "type": "answerable",
+      "question": "What is long-term memory for an agent?",
+      "top_ids": [
+        "agents.txt::11",
+        "agents.txt::10",
+        "agents.txt::2"
+      ],
+      "context_chars": 1285,
+      "evidence_ids": [
+        "agents.txt::10"
+      ],
+      "sentence_intact": true,
+      "best_rank": 2,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Long-term memory for an agent refers to information stored for use across multiple interactions or sessions. [agents.txt::10]",
+          "seconds": 10.04,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q42",
+      "type": "answerable",
+      "question": "Can a single agent with good tools outperform a multi-agent architecture?",
+      "top_ids": [
+        "agents.txt::15",
+        "agents.txt::0",
+        "agents.txt::1"
+      ],
+      "context_chars": 1401,
+      "evidence_ids": [
+        "agents.txt::15"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Yes, according to the context, a single agent with well-designed tools may be more effective than a complex multi-agent architecture. ([agents.txt::15])",
+          "seconds": 11.47,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q43",
+      "type": "answerable",
+      "question": "What is a limitation of reflection in agents?",
+      "top_ids": [
+        "agents.txt::14",
+        "agents.txt::0",
+        "agents.txt::18"
+      ],
+      "context_chars": 1348,
+      "evidence_ids": [
+        "agents.txt::14"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "According to the context, a limitation of reflection in agents is that it \"does not guarantee correctness\" ([agents.txt::14]).",
+          "seconds": 10.17,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q44",
+      "type": "answerable",
+      "question": "What are LLMs trained on?",
+      "top_ids": [
+        "LLM.txt::0",
+        "LLM.txt::1",
+        "agents.txt::2"
+      ],
+      "context_chars": 1045,
+      "evidence_ids": [
+        "LLM.txt::0"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "They are trained on massive amounts of textual data to learn language patterns, context, and relationships between words. ([LLM.txt::0])",
+          "seconds": 7.9,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q45",
+      "type": "unanswerable",
+      "question": "What is the default value of k in a RAG system?",
+      "top_ids": [
+        "RAG.txt::1",
+        "RAG.txt::8",
+        "RAG.txt::16"
+      ],
+      "context_chars": 1273,
+      "runs": [
+        {
+          "answer": "I don't know. The context does not specify the default value of k in a RAG system.",
+          "seconds": 7.56,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q46",
+      "type": "unanswerable",
+      "question": "What year was BERT released?",
+      "top_ids": [
+        "transformer.txt::14",
+        "embeddings.txt::6",
+        "transformer.txt::3"
+      ],
+      "context_chars": 1298,
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "seconds": 2.95,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q47",
+      "type": "unanswerable",
+      "question": "How many attention heads does the original Transformer use?",
+      "top_ids": [
+        "transformer.txt::10",
+        "transformer.txt::11",
+        "transformer.txt::6"
+      ],
+      "context_chars": 1118,
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "seconds": 6.84,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q48",
+      "type": "unanswerable",
+      "question": "Which vector database has the fastest search speed?",
+      "top_ids": [
+        "embeddings.txt::10",
+        "embeddings.txt::11",
+        "embeddings.txt::12"
+      ],
+      "context_chars": 1443,
+      "runs": [
+        {
+          "answer": "I don't know. The context mentions that vector indexes accelerate the process of finding nearby vectors, but it does not specify which vector database has the fastest search speed.",
+          "seconds": 11.59,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    }
+  ]
+}

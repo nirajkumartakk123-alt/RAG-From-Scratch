@@ -1,0 +1,2312 @@
+{
+  "k": 3,
+  "runs": 5,
+  "chunker": "sentence",
+  "retriever": "hybrid",
+  "rerank_pool": 0,
+  "reranker_model": null,
+  "temperature": null,
+  "rules_file": null,
+  "chunk_size": 500,
+  "overlap": 100,
+  "n_chunks": 82,
+  "rows": [
+    {
+      "id": "q01",
+      "type": "answerable",
+      "question": "In a Transformer's attention layer, what role does each of the three learned vectors play for a token?",
+      "top_ids": [
+        "transformer.txt::6",
+        "transformer.txt::11",
+        "transformer.txt::10"
+      ],
+      "context_chars": 1118,
+      "evidence_ids": [
+        "transformer.txt::8"
+      ],
+      "sentence_intact": true,
+      "best_rank": 5,
+      "hit": false,
+      "runs": [
+        {
+          "answer": "According to the context, each of the three learned vectors (query, key, and value) plays the role of \"projecting\" or \"transforming\" the token information.\n\nMore specifically, the query vector is used to compute attention scores, the key vector is used to compute attention weights, and the value vector is used to compute the weighted combination of the attention scores.\n\nThis information can be inferred from the following lines in the context:\n\n* \"[transformer.txt::10] The resulting output is a weighted combination of value vectors.\"\n* \"[transformer.txt::11] The outputs of these heads are combined through concatenation and a learned linear projection.\"\n* \"[transformer.txt::6] Positional information helps the model distinguish between different token positions.\"\n\nWhile the context does not explicitly state the role of each of the three learned vectors, it provides enough information to infer their roles in the attention layer.",
+          "seconds": 37.71,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.81,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 3.01,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.68,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.75,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "answerable",
+      "question": "Which popular keyword-based ranking function exists, and how does it differ from embedding-based search?",
+      "top_ids": [
+        "embeddings.txt::2",
+        "embeddings.txt::16",
+        "embeddings.txt::15"
+      ],
+      "context_chars": 1311,
+      "evidence_ids": [
+        "RAG.txt::9"
+      ],
+      "sentence_intact": true,
+      "best_rank": 15,
+      "hit": false,
+      "runs": [
+        {
+          "answer": "I don't know. The context does not explicitly mention a popular keyword-based ranking function. It only talks about the differences between traditional keyword search, semantic search, and the potential limitations of embedding-based search.",
+          "seconds": 8.6,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context does not mention a specific popular keyword-based ranking function. It only discusses the differences between traditional keyword search and semantic search, and how embeddings can be used to improve retrieval, but it does not mention a specific existing keyword-based function.",
+          "seconds": 8.6,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context only discusses embeddings and semantic search, but it does not mention a specific popular keyword-based ranking function.",
+          "seconds": 5.16,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context only discusses the differences between traditional keyword search and semantic search, and how embeddings can improve retrieval, but it does not mention a specific popular keyword-based ranking function.",
+          "seconds": 5.65,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.64,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "answerable",
+      "question": "What do we call the cycle of choosing an action and then observing its outcome, and which part of the system runs it?",
+      "top_ids": [
+        "agents.txt::3",
+        "agents.txt::0",
+        "agents.txt::2"
+      ],
+      "context_chars": 1305,
+      "evidence_ids": [
+        "agents.txt::3"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "The cycle of choosing an action and then observing its outcome is called an \"agent loop\". This process is typically implemented by the surrounding application, not the language model itself.",
+          "seconds": 10.47,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "The cycle of choosing an action and then observing its outcome is called an \"agent loop\".\n\nThis part of the system runs the control loop, which may be implemented by the surrounding application rather than by the language model itself.",
+          "seconds": 9.07,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "The cycle of choosing an action and then observing its outcome is called an \"agent loop\". According to [agents.txt::3], the repeated process of selecting actions and observing results is commonly called an agent loop.\n\nThe control loop that runs this cycle is typically implemented by the surrounding application, rather than by the language model itself.",
+          "seconds": 9.21,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "The cycle of choosing an action and then observing its outcome is commonly called an \"agent loop\" ([agents.txt::3]). The agent loop is typically implemented by the surrounding application, but the agent itself can run it.",
+          "seconds": 5.92,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "The cycle of choosing an action and then observing its outcome is called an \"agent loop\". The part of the system that runs it is the \"control loop\", which may be implemented by the surrounding application rather than the language model itself.",
+          "seconds": 6.29,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "answerable",
+      "question": "What computation gives the angle-based similarity between two embedding vectors?",
+      "top_ids": [
+        "embeddings.txt::8",
+        "embeddings.txt::9",
+        "embeddings.txt::10"
+      ],
+      "context_chars": 1383,
+      "evidence_ids": [
+        "embeddings.txt::8"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "The computation that gives the angle-based similarity between two embedding vectors is the cosine similarity.",
+          "seconds": 7.69,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "Cosine similarity.",
+          "seconds": 2.54,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "Cosine similarity.",
+          "seconds": 2.53,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "The computation that gives the angle-based similarity between two embedding vectors is the cosine similarity.",
+          "seconds": 3.6,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "The computation that gives the angle-based similarity between two embedding vectors is cosine similarity.",
+          "seconds": 3.61,
+          "refused": false,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "type": "answerable",
+      "question": "After a first search returns candidate passages, what can be done to sort them more accurately?",
+      "top_ids": [
+        "RAG.txt::11",
+        "RAG.txt::10",
+        "RAG.txt::8"
+      ],
+      "context_chars": 1377,
+      "evidence_ids": [
+        "embeddings.txt::16",
+        "RAG.txt::10",
+        "RAG.txt::11"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "A reranker can evaluate candidate query-document pairs to improve their ordering. [RAG.txt::8]",
+          "seconds": 8.32,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "A reranker can evaluate candidate query-document pairs to improve their ordering.",
+          "seconds": 3.52,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "To improve the ordering of candidate passages, a reranker can evaluate candidate query-document pairs (RAG.txt::8) or provide a more detailed relevance assessment (RAG.txt::11).",
+          "seconds": 6.34,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "A reranker can evaluate candidate query-document pairs to improve their ordering. [RAG.txt::10]",
+          "seconds": 4.41,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "A reranker can evaluate candidate query-document pairs to improve their ordering. [RAG.txt::10]",
+          "seconds": 3.94,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "type": "answerable",
+      "question": "Can you name a few widely used large language models?",
+      "top_ids": [
+        "LLM.txt::0",
+        "transformer.txt::15",
+        "agents.txt::1"
+      ],
+      "context_chars": 1391,
+      "evidence_ids": [
+        "LLM.txt::0"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "GPT, Claude, Gemini, and Llama. [LLM.txt::0]",
+          "seconds": 7.92,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Yes, according to the context, a few widely used large language models are:\n\n1. GPT\n2. Claude\n3. Gemini\n4. Llama",
+          "seconds": 5.42,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Yes, according to the context, a few widely used large language models include:\n\n1. GPT\n2. Claude\n3. Gemini\n4. Llama",
+          "seconds": 4.98,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Yes, according to the context, a few widely used large language models are:\n\n1. GPT\n2. Claude\n3. Gemini\n4. Llama",
+          "seconds": 5.0,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Yes, according to the context, a few widely used large language models include:\n\n1. GPT (not specified which version)\n2. Claude\n3. Gemini\n4. Llama",
+          "seconds": 5.51,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "answerable",
+      "question": "How does an agent know when to quit working on a task?",
+      "top_ids": [
+        "agents.txt::8",
+        "agents.txt::13",
+        "agents.txt::3"
+      ],
+      "context_chars": 1332,
+      "evidence_ids": [
+        "agents.txt::8"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "An agent knows when to quit working on a task based on stopping conditions, which can include task completion, a maximum number of steps, a timeout, or an unrecoverable error. [agents.txt::8]",
+          "seconds": 10.59,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "According to the context, an agent knows when to quit working on a task based on stopping conditions, which may include task completion, a maximum number of steps, a timeout, or an unrecoverable error ([agents.txt::8]).",
+          "seconds": 6.99,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "An agent knows when to quit working on a task based on stopping conditions, which may include task completion, a maximum number of steps, a timeout, or an unrecoverable error. [agents.txt::8]",
+          "seconds": 6.2,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "According to the context, an agent knows when to quit working on a task based on stopping conditions, which may include task completion, a maximum number of steps, a timeout, or an unrecoverable error ([agents.txt::8]).",
+          "seconds": 6.35,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "According to the context, an agent knows when to quit working on a task when one of the stopping conditions is reached, which may include:\n\n* Task completion [agents.txt::8]\n* A maximum number of steps [agents.txt::8]\n* A timeout [agents.txt::8]\n* An unrecoverable error [agents.txt::8]",
+          "seconds": 10.37,
+          "refused": false,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "unanswerable",
+      "question": "Who won the 2022 FIFA World Cup?",
+      "top_ids": [
+        "RAG.txt::12",
+        "agents.txt::3",
+        "transformer.txt::14"
+      ],
+      "context_chars": 1188,
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "seconds": 2.92,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.6,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.69,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.59,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.7,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "unanswerable",
+      "question": "How does LoRA fine-tuning work?",
+      "top_ids": [
+        "transformer.txt::15",
+        "agents.txt::6",
+        "transformer.txt::9"
+      ],
+      "context_chars": 1261,
+      "runs": [
+        {
+          "answer": "I don't know. The provided context does not mention LoRA (Low-Rank Adaptation) fine-tuning.",
+          "seconds": 7.71,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.6,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.61,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.63,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The provided context does not mention LoRA fine-tuning.",
+          "seconds": 3.6,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "unanswerable",
+      "question": "What is the per-token price of the GPT-4 API?",
+      "top_ids": [
+        "transformer.txt::13",
+        "transformer.txt::4",
+        "transformer.txt::3"
+      ],
+      "context_chars": 1353,
+      "runs": [
+        {
+          "answer": "I don't know. The context does not provide information about the pricing of the GPT-4 API.",
+          "seconds": 8.02,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The provided context does not mention anything about the GPT-4 API, including its per-token price.",
+          "seconds": 4.38,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. There is no mention of the per-token price of the GPT-4 API in the provided context.",
+          "seconds": 4.37,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context does not mention the pricing of the GPT-4 API.",
+          "seconds": 3.85,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The provided context doesn't mention the per-token price of the GPT-4 API.",
+          "seconds": 4.58,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "answerable",
+      "question": "In an agent system, which component has the final say on whether to keep going?",
+      "top_ids": [
+        "agents.txt::3",
+        "agents.txt::0",
+        "agents.txt::14"
+      ],
+      "context_chars": 1274,
+      "evidence_ids": [
+        "agents.txt::4"
+      ],
+      "sentence_intact": true,
+      "best_rank": 15,
+      "hit": false,
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "seconds": 4.71,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.81,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.63,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.64,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context does not explicitly state which component has the final say on whether to keep going in an agent system. The context mentions the \"agent loop\" and the \"control loop\" but does not provide clear information on who or what makes the final decision.",
+          "seconds": 7.1,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "answerable",
+      "question": "Which Transformer variant is mainly used for understanding text and which for writing it? Name an example of each.",
+      "top_ids": [
+        "transformer.txt::2",
+        "transformer.txt::3",
+        "transformer.txt::4"
+      ],
+      "context_chars": 1391,
+      "evidence_ids": [
+        "transformer.txt::3"
+      ],
+      "sentence_intact": true,
+      "best_rank": 2,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "According to the context, Encoder-only models (such as BERT) are commonly used for language understanding and representation tasks, while decoder-only models (such as GPT) are widely used for text generation.\n\nExample of an Encoder-only model: BERT\n\nExample of a decoder-only model: GPT",
+          "seconds": 12.42,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, BERT (Encoder-only model) is mainly used for understanding text, while GPT (Decoder-only model) is widely used for writing (text generation).\n\nExamples are provided: BERT for language understanding and representation tasks, and GPT for text generation.",
+          "seconds": 7.58,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, BERT (Encoder-only model) is mainly used for understanding text, and GPT (Decoder-only model) is mainly used for writing.\n\n[transformer.txt::3] mentions that BERT is commonly used for language understanding and representation tasks, implying it's used for understanding text.\n\n[transformer.txt::4] mentions that GPT is widely used for text generation, implying it's used for writing.\n\nNote: T5 is mentioned as an example of an Encoder-decoder model, which is used for sequence-to-sequence tasks, but it's not specifically mentioned as being used for understanding text or writing.",
+          "seconds": 14.6,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, the Transformer variant mainly used for understanding text is BERT, and it is an encoder-only model. \n\nOn the other hand, the Transformer variant mainly used for writing text is GPT, and it is a decoder-only model.\n\nNote that T5 is a hybrid model that can be used for both understanding text and writing, but it is not specified as the primary variant for each task in the provided context.",
+          "seconds": 10.05,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Based on the context, BERT is mainly used for understanding text, and GPT is mainly used for writing.\n\nFor understanding text, BERT is an example of an encoder-only model, as mentioned in [transformer.txt::3].\n\nFor writing text, GPT is an example of a decoder-only model, as mentioned in [transformer.txt::3].",
+          "seconds": 9.23,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "type": "answerable",
+      "question": "Who is credited with coining the name RAG, and in what year?",
+      "top_ids": [
+        "RAG.txt::0",
+        "RAG.txt::1",
+        "RAG.txt::14"
+      ],
+      "context_chars": 1308,
+      "evidence_ids": [
+        "RAG.txt::0",
+        "RAG.txt::1"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Patrick Lewis and his collaborators introduced the term \"RAG\" in a 2020 research paper.",
+          "seconds": 8.07,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, Patrick Lewis and his collaborators are credited with coining the name RAG, in the year 2020.",
+          "seconds": 4.49,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Patrick Lewis and his collaborators are credited with introducing the term RAG in a 2020 research paper.",
+          "seconds": 4.41,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Patrick Lewis is credited with coining the name RAG, and it was in 2020. [RAG.txt::0]",
+          "seconds": 4.45,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Patrick Lewis and his collaborators are credited with coining the name RAG, and the year is 2020.",
+          "seconds": 4.13,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "answerable",
+      "question": "Which research article first presented the Transformer, and in which year?",
+      "top_ids": [
+        "transformer.txt::0",
+        "transformer.txt::2",
+        "transformer.txt::6"
+      ],
+      "context_chars": 1191,
+      "evidence_ids": [
+        "transformer.txt::0"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "The research article that first presented the Transformer was *Attention Is All You Need*, published by Google researchers, and it was introduced in 2017. [transformer.txt::0]",
+          "seconds": 8.84,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "The research paper \"Attention Is All You Need\" first presented the Transformer, published by Google researchers in 2017.",
+          "seconds": 4.23,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "The research paper \"Attention Is All You Need\" first presented the Transformer, published by Google researchers in 2017. [transformer.txt::0]",
+          "seconds": 4.82,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "The research paper that first presented the Transformer was published by Google researchers in 2017. ([transformer.txt::0])",
+          "seconds": 4.33,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "According to the context, the research paper \"Attention Is All You Need\" published by Google researchers in 2017 first presented the Transformer. [transformer.txt::0]",
+          "seconds": 5.16,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "type": "answerable",
+      "question": "Why can fetching a larger number of passages hurt answer quality?",
+      "top_ids": [
+        "RAG.txt::8",
+        "RAG.txt::4",
+        "transformer.txt::17"
+      ],
+      "context_chars": 1451,
+      "evidence_ids": [
+        "RAG.txt::8"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Fetching a larger number of passages can hurt answer quality because excessive context can introduce irrelevant information and consume the language model's context window. [RAG.txt::8]",
+          "seconds": 8.77,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Excessive context can introduce irrelevant information and consume the language model's context window. [RAG.txt::8]",
+          "seconds": 4.14,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Fetching a larger number of passages can hurt answer quality because excessive context can introduce irrelevant information and consume the language model's context window. (RAG.txt::8)",
+          "seconds": 5.01,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Fetching a larger number of passages can hurt answer quality because excessive context can introduce irrelevant information and consume the language model's context window. [RAG.txt::8]",
+          "seconds": 4.97,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Excessive context can introduce irrelevant information and consume the language model's context window.",
+          "seconds": 3.54,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "type": "answerable",
+      "question": "How can an agent be kept from looping forever?",
+      "top_ids": [
+        "agents.txt::9",
+        "agents.txt::7",
+        "agents.txt::3"
+      ],
+      "context_chars": 1277,
+      "evidence_ids": [
+        "agents.txt::9"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "A maximum iteration count can prevent an agent from continuing indefinitely when it cannot make meaningful progress.",
+          "seconds": 7.31,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "A maximum iteration count can prevent an agent from continuing indefinitely when it cannot make meaningful progress.",
+          "seconds": 3.72,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "A maximum iteration count can prevent an agent from continuing indefinitely when it cannot make meaningful progress [agents.txt::9].",
+          "seconds": 4.12,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "A maximum iteration count can prevent an agent from continuing indefinitely when it cannot make meaningful progress. ([agents.txt::9])",
+          "seconds": 4.2,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "A maximum iteration count can prevent an agent from continuing indefinitely when it cannot make meaningful progress.",
+          "seconds": 3.7,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "answerable",
+      "question": "How can malicious content in the data an agent reads hijack its behaviour?",
+      "top_ids": [
+        "agents.txt::19",
+        "RAG.txt::13",
+        "agents.txt::0"
+      ],
+      "context_chars": 1334,
+      "evidence_ids": [
+        "agents.txt::19"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Malicious content in the data an agent reads can hijack its behavior by attempting to manipulate the agent's behavior through untrusted content. This can happen when the agent's behavior is not distinguished from trusted instructions, allowing untrusted data to affect its actions. (agents.txt::19)",
+          "seconds": 12.21,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Malicious content in the data an agent reads can hijack its behavior by manipulating the agent's instructions and actions. According to [agents.txt::19], \"Prompt injection can occur when untrusted content attempts to manipulate an agent's behavior...\" This suggests that untrusted data can influence the agent's behavior, potentially leading to hijacking.",
+          "seconds": 8.52,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, malicious content in the data an agent reads can hijack its behavior by manipulating the agent's behavior when untrusted content attempts to do so. The agents.txt::19 states that \"Prompt injection can occur when untrusted content attempts to manipulate an agent's behavior, so systems should distinguish trusted instructions from untrusted data and validate actions before execution.\"",
+          "seconds": 8.86,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Malicious content in the data an agent reads can hijack its behavior by manipulating the agent's instructions, causing the agent to perform actions that are not aligned with its intended goals. This can happen when untrusted content is injected into the agent's environment, potentially leading to unsafe actions being taken.",
+          "seconds": 7.76,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Malicious content in the data an agent reads can hijack its behavior by manipulating the agent's behavior, as stated in [agents.txt::19]: \"Prompt injection can occur when untrusted content attempts to manipulate an agent's behavior...\" This suggests that untrusted data can be used to influence the agent's actions.",
+          "seconds": 9.13,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "type": "unanswerable",
+      "question": "What learning rate should I use with AdamW?",
+      "top_ids": [
+        "transformer.txt::13",
+        "transformer.txt::0",
+        "embeddings.txt::18"
+      ],
+      "context_chars": 1246,
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "seconds": 6.21,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context does not mention a specific learning rate for AdamW.",
+          "seconds": 4.21,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context doesn't mention a specific learning rate to use with AdamW. It only mentions AdamW as an optimizer, but doesn't provide any information on the learning rate parameter.",
+          "seconds": 7.1,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context only mentions that an optimizer such as AdamW is used, but it does not specify a recommended learning rate.",
+          "seconds": 5.54,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context only mentions the optimizer AdamW, but does not provide information on the specific learning rate to use.",
+          "seconds": 5.94,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "type": "unanswerable",
+      "question": "What is the context window size of Llama 3.2?",
+      "top_ids": [
+        "LLM.txt::0",
+        "RAG.txt::8",
+        "transformer.txt::16"
+      ],
+      "context_chars": 1448,
+      "runs": [
+        {
+          "answer": "I don't know. The context doesn't mention the specific model \"Llama 3.2\" or its context window size.",
+          "seconds": 10.43,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context cannot be determined from the provided context, as the context window size is not mentioned in the context.",
+          "seconds": 5.13,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context cannot be inferred from the provided text.",
+          "seconds": 3.48,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.74,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context does not mention the specific context window size of Llama 3.2. It only mentions that the context window determines how much input and generated text the model can handle in a sequence, and that standard full self-attention has computational complexity that grows quadratically with sequence length in its attention-score calculations.",
+          "seconds": 8.05,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "type": "unanswerable",
+      "question": "What embedding dimension does all-MiniLM-L6-v2 produce?",
+      "top_ids": [
+        "embeddings.txt::0",
+        "embeddings.txt::1",
+        "embeddings.txt::7"
+      ],
+      "context_chars": 1311,
+      "runs": [
+        {
+          "answer": "I don't know. The context does not specify the dimensionality of the embedding produced by the all-MiniLM-L6-v2 model.",
+          "seconds": 5.14,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The provided context does not mention the specific embedding model \"all-MiniLM-L6-v2\" or its dimensionality.",
+          "seconds": 4.81,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context does not mention the specific embedding dimension of the all-MiniLM-L6-v2 model.",
+          "seconds": 4.46,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.6,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context does not provide information about the specific embedding dimension produced by the \"all-MiniLM-L6-v2\" model.",
+          "seconds": 5.2,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q21",
+      "type": "answerable",
+      "question": "Which technique combines the vectors of individual tokens into one sentence-level vector by computing their arithmetic mean?",
+      "top_ids": [
+        "embeddings.txt::7",
+        "embeddings.txt::6",
+        "embeddings.txt::8"
+      ],
+      "context_chars": 1320,
+      "evidence_ids": [
+        "embeddings.txt::7"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Mean pooling.",
+          "seconds": 6.58,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "Mean pooling.",
+          "seconds": 2.53,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "Mean pooling. [embeddings.txt::7]",
+          "seconds": 3.04,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "Mean pooling.",
+          "seconds": 2.44,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "Mean pooling.",
+          "seconds": 2.45,
+          "refused": false,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q22",
+      "type": "answerable",
+      "question": "If two vectors score below zero on the angle-based measure, what does that say about how far apart they point?",
+      "top_ids": [
+        "embeddings.txt::8",
+        "embeddings.txt::9",
+        "embeddings.txt::10"
+      ],
+      "context_chars": 1383,
+      "evidence_ids": [
+        "embeddings.txt::9"
+      ],
+      "sentence_intact": true,
+      "best_rank": 2,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "If two vectors score below zero on the angle-based measure, it means that they point in opposite directions.",
+          "seconds": 4.84,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "If two vectors score below zero on the angle-based measure, that indicates that they point in opposite directions.",
+          "seconds": 3.96,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "If two vectors score below zero on the angle-based measure, it means that they point in opposite directions, since the cosine similarity measures the cosine of the angle between two nonzero vectors. A negative value indicates an angle greater than 90 degrees, which implies that the vectors are pointing in opposite directions, not similar directions.",
+          "seconds": 7.78,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "If two vectors score below zero on the angle-based measure, that says that the angle between them is greater than 90 degrees, indicating that the vectors point in opposite directions.",
+          "seconds": 5.49,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "If two vectors score below zero on the angle-based measure, it means that the angle between the vectors is greater than 90 degrees.",
+          "seconds": 4.47,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q23",
+      "type": "answerable",
+      "question": "Under what condition on the vectors do the angle-based score and the plain inner product order results identically?",
+      "top_ids": [
+        "embeddings.txt::9",
+        "embeddings.txt::8",
+        "embeddings.txt::10"
+      ],
+      "context_chars": 1383,
+      "evidence_ids": [
+        "embeddings.txt::9",
+        "embeddings.txt::10"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "The vectors must be normalized.",
+          "seconds": 3.71,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "The angle-based score and the plain inner product order results identically when the vectors are normalized.",
+          "seconds": 3.9,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "The vectors should be normalized, as stated in [embeddings.txt::8]: \"For normalized vectors, cosine similarity and dot product produce the same ranking.\"",
+          "seconds": 4.84,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.63,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "The vectors must be normalized.",
+          "seconds": 2.7,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q24",
+      "type": "answerable",
+      "question": "Which structure links vectors into a network so likely closest matches can be located without checking every stored item?",
+      "top_ids": [
+        "embeddings.txt::11",
+        "embeddings.txt::12",
+        "RAG.txt::7"
+      ],
+      "context_chars": 1391,
+      "evidence_ids": [
+        "embeddings.txt::11"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "HNSW.",
+          "seconds": 5.14,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "HNSW (Hierarchical Navigable Small World) [embeddings.txt::11].",
+          "seconds": 3.97,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "HNSW. [embeddings.txt::11]",
+          "seconds": 3.08,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "HNSW.",
+          "seconds": 2.52,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "HNSW.",
+          "seconds": 2.63,
+          "refused": false,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q25",
+      "type": "answerable",
+      "question": "What do you give up when a vector lookup trades exactness for speed?",
+      "top_ids": [
+        "embeddings.txt::10",
+        "RAG.txt::9",
+        "embeddings.txt::11"
+      ],
+      "context_chars": 1357,
+      "evidence_ids": [
+        "embeddings.txt::12"
+      ],
+      "sentence_intact": true,
+      "best_rank": 7,
+      "hit": false,
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "seconds": 6.61,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "You don't know. The context does not provide information about what is given up when a vector lookup trades exactness for speed.",
+          "seconds": 4.64,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "When a vector lookup trades exactness for speed, you give up the ability to identify semantically related passages (Dense retrieval) or to get precise lexical features such as word frequencies (Sparse retrieval).",
+          "seconds": 5.55,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "When a vector lookup trades exactness for speed, you give up the ability to get the same ranking results as you would with a non-normalized vector, because normalization scales the vector to a specified magnitude, commonly one, and this scaling can alter the results of the lookup.",
+          "seconds": 7.04,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "Speed.",
+          "seconds": 2.39,
+          "refused": false,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q26",
+      "type": "answerable",
+      "question": "Why can a single cutoff on relevance numbers not be reused safely across different embedding setups?",
+      "top_ids": [
+        "embeddings.txt::16",
+        "embeddings.txt::15",
+        "embeddings.txt::13"
+      ],
+      "context_chars": 1389,
+      "evidence_ids": [
+        "RAG.txt::9"
+      ],
+      "sentence_intact": true,
+      "best_rank": 26,
+      "hit": false,
+      "runs": [
+        {
+          "answer": "I don't know. The context doesn't provide information on why a single cutoff on relevance numbers cannot be reused safely across different embedding setups.",
+          "seconds": 8.34,
+          "refused": true,
+          "has_keyword": true
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.62,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.6,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The provided context doesn't mention why a single cutoff on relevance numbers cannot be reused across different embedding setups. It discusses evaluation metrics for embeddings, chunking, and retrieval quality, but doesn't address the reusability of relevance cutoffs.",
+          "seconds": 7.02,
+          "refused": true,
+          "has_keyword": true
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.64,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q27",
+      "type": "answerable",
+      "question": "Which technique merges result lists produced by several different searchers into one ordering?",
+      "top_ids": [
+        "RAG.txt::10",
+        "RAG.txt::11",
+        "RAG.txt::19"
+      ],
+      "context_chars": 1352,
+      "evidence_ids": [
+        "RAG.txt::10"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Reciprocal rank fusion.",
+          "seconds": 6.75,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "Reciprocal rank fusion.",
+          "seconds": 2.72,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "Reciprocal rank fusion. [RAG.txt::11]",
+          "seconds": 3.27,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "Reciprocal rank fusion.",
+          "seconds": 2.68,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context mentions \"reciprocal rank fusion\" as a method of combining rankings from multiple retrieval systems, but it doesn't explicitly state that this is the technique that merges result lists produced by several different searchers into one ordering.",
+          "seconds": 6.46,
+          "refused": true,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q28",
+      "type": "answerable",
+      "question": "What stance should a protected pipeline take toward fetched text that contains commands?",
+      "top_ids": [
+        "agents.txt::4",
+        "agents.txt::6",
+        "transformer.txt::4"
+      ],
+      "context_chars": 1230,
+      "evidence_ids": [
+        "RAG.txt::13"
+      ],
+      "sentence_intact": true,
+      "best_rank": 8,
+      "hit": false,
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "seconds": 6.58,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The provided context does not mention the stance a protected pipeline should take toward fetched text that contains commands. The context discusses the roles of agents, tools, and Transformers in text processing, but does not address the specific topic of handling commands in text.",
+          "seconds": 7.97,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context does not mention protected pipelines or stance toward fetched text containing commands.",
+          "seconds": 4.07,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context doesn't mention anything about protected pipelines, fetched text, or commands.",
+          "seconds": 3.97,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context does not provide information on how a protected pipeline should handle fetched text that contains commands.",
+          "seconds": 4.28,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q29",
+      "type": "answerable",
+      "question": "What do you pay for the finer scoring that a joint query-and-passage scorer delivers?",
+      "top_ids": [
+        "RAG.txt::11",
+        "RAG.txt::7",
+        "transformer.txt::8"
+      ],
+      "context_chars": 1307,
+      "evidence_ids": [
+        "RAG.txt::11"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "seconds": 6.59,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "Don't know. The context doesn't explicitly mention what you pay for the finer scoring, but it does mention that the process of using a cross-encoder reranker to improve the ordering of candidate query-document pairs may provide a \"more detailed relevance assessment\" at the cost of additional computation and latency ([RAG.txt::11]).",
+          "seconds": 8.15,
+          "refused": true,
+          "has_keyword": true
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.62,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "You pay for the additional computation and latency that a cross-encoder reranker provides, which allows for a more detailed relevance assessment.",
+          "seconds": 4.62,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "I don't know. The context discusses the finer scoring achieved by a joint query-and-passage scorer, but it does not explicitly state what is paid for this finer scoring.",
+          "seconds": 5.5,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q30",
+      "type": "answerable",
+      "question": "Which evaluation measure checks that statements in a produced reply are backed by the material provided?",
+      "top_ids": [
+        "RAG.txt::17",
+        "RAG.txt::12",
+        "agents.txt::18"
+      ],
+      "context_chars": 1189,
+      "evidence_ids": [
+        "RAG.txt::18"
+      ],
+      "sentence_intact": true,
+      "best_rank": 8,
+      "hit": false,
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "seconds": 2.82,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I think the answer is: \"context assembly or prompt construction\" (from [RAG.txt::12]). This process involves assembling the context to inform the model's response, which should include statements backed by the provided material.\n\nHowever, a more specific evaluation measure that checks the accuracy of the model's response in relation to the provided material is not explicitly mentioned in the context. But, it's related to \"factual correctness\" (from [agents.txt::18]), which evaluates the accuracy of the model's response.\n\nIf I had to pick a more specific answer, I'd say it's related to \"factual correctness\", but it's not a direct match to the question.",
+          "seconds": 16.0,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context doesn't explicitly mention an evaluation measure that checks the backing of statements in a reply by the provided material. It mentions that some RAG applications provide citations that identify the source documents or passages supporting individual claims, but it doesn't specifically relate to a general evaluation measure.",
+          "seconds": 7.54,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "Don't know.",
+          "seconds": 2.54,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "Don't know.",
+          "seconds": 2.53,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q31",
+      "type": "answerable",
+      "question": "How can a knowledge base absorb edited files without starting over?",
+      "top_ids": [
+        "RAG.txt::15",
+        "RAG.txt::16",
+        "RAG.txt::2"
+      ],
+      "context_chars": 1048,
+      "evidence_ids": [
+        "RAG.txt::16"
+      ],
+      "sentence_intact": true,
+      "best_rank": 2,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "According to the context, a RAG system can often incorporate new documents by updating its index (RAG.txt::15). This suggests that the knowledge base can absorb edited files without starting over by updating the index, rather than regenerating existing vectors.",
+          "seconds": 8.8,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "Incremental indexing can process changed documents without rebuilding the entire collection.",
+          "seconds": 3.31,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Incremental indexing can process changed documents without rebuilding the entire collection.",
+          "seconds": 3.28,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, a RAG system can absorb edited files without starting over through incremental indexing, which can process changed documents without rebuilding the entire collection.",
+          "seconds": 4.79,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Incremental indexing can process changed documents without rebuilding the entire collection.",
+          "seconds": 3.29,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q32",
+      "type": "answerable",
+      "question": "What is the reason for dividing the query-key similarity numbers by a dimension-related factor?",
+      "top_ids": [
+        "embeddings.txt::8",
+        "transformer.txt::9",
+        "transformer.txt::8"
+      ],
+      "context_chars": 1284,
+      "evidence_ids": [
+        "transformer.txt::9"
+      ],
+      "sentence_intact": true,
+      "best_rank": 2,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "The reason for dividing the query-key similarity numbers by a dimension-related factor (the product of the magnitudes of the vectors) is to prevent excessively large values, as stated in [transformer.txt::8].",
+          "seconds": 9.17,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "To prevent excessively large values. According to [transformer.txt::9], the scores are scaled by the square root of the key dimension.",
+          "seconds": 4.66,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "To prevent excessively large values, the dot product of the vectors is divided by the product of their magnitudes. \n\nSource: [transformer.txt::8]",
+          "seconds": 5.87,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "To prevent excessively large values. [transformer.txt::9]",
+          "seconds": 3.31,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, the reason for dividing the query-key similarity numbers by a dimension-related factor is to prevent excessively large values, as stated in [transformer.txt::8].",
+          "seconds": 5.28,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q33",
+      "type": "answerable",
+      "question": "Which feature lets signals bypass a sublayer so that very tall stacks stay trainable?",
+      "top_ids": [
+        "transformer.txt::1",
+        "embeddings.txt::4",
+        "embeddings.txt::17"
+      ],
+      "context_chars": 1067,
+      "evidence_ids": [
+        "transformer.txt::12"
+      ],
+      "sentence_intact": true,
+      "best_rank": 20,
+      "hit": false,
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "seconds": 6.12,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.61,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context does not mention anything about features that let signals bypass a sublayer or how to keep very tall stacks trainable.",
+          "seconds": 5.2,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context does not mention a feature that allows signals to bypass a sublayer. However, the context does mention that transformers address limitations of sequential architectures, but it does not specifically mention this feature.",
+          "seconds": 6.36,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context doesn't mention any feature that lets signals bypass a sublayer or any information about stack sizes and trainability.",
+          "seconds": 4.8,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q34",
+      "type": "answerable",
+      "question": "How are text-writing models stopped from peeking at upcoming words while being trained?",
+      "top_ids": [
+        "transformer.txt::15",
+        "transformer.txt::16",
+        "LLM.txt::0"
+      ],
+      "context_chars": 1346,
+      "evidence_ids": [
+        "transformer.txt::14"
+      ],
+      "sentence_intact": true,
+      "best_rank": 4,
+      "hit": false,
+      "runs": [
+        {
+          "answer": "I don't know. The context does not mention a method to prevent text-writing models from peeking at upcoming words while being trained.",
+          "seconds": 9.3,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "Don't know.",
+          "seconds": 2.55,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.99,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context mentions generation strategies such as greedy decoding, temperature-based sampling, top-k sampling, and top-p sampling, but it doesn't explicitly discuss how to prevent peeking at upcoming words during training.",
+          "seconds": 8.5,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context does not mention any method for stopping text-writing models from peeking at upcoming words while being trained.",
+          "seconds": 5.28,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q35",
+      "type": "answerable",
+      "question": "Which pretraining objective hides some input pieces and asks the network to recover them?",
+      "top_ids": [
+        "transformer.txt::11",
+        "transformer.txt::1",
+        "transformer.txt::15"
+      ],
+      "context_chars": 1149,
+      "evidence_ids": [
+        "transformer.txt::14"
+      ],
+      "sentence_intact": true,
+      "best_rank": 4,
+      "hit": false,
+      "runs": [
+        {
+          "answer": "I don't know. The context does not mention any pretraining objective that involves hiding input pieces and asking the network to recover them.",
+          "seconds": 8.13,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context mentions pretraining, but it does not specify the objective of pretraining or how it hides input pieces and asks the network to recover them.",
+          "seconds": 5.68,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.74,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.61,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context does not mention a specific pretraining objective that involves hiding some input pieces and asking the network to recover them.",
+          "seconds": 4.68,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q36",
+      "type": "answerable",
+      "question": "What is kept in memory while a model emits output one step at a time, so earlier work is not repeated?",
+      "top_ids": [
+        "agents.txt::9",
+        "agents.txt::11",
+        "agents.txt::3"
+      ],
+      "context_chars": 1341,
+      "evidence_ids": [
+        "transformer.txt::17"
+      ],
+      "sentence_intact": true,
+      "best_rank": 8,
+      "hit": false,
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "seconds": 6.55,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.59,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.6,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.74,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.61,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q37",
+      "type": "answerable",
+      "question": "If an input becomes twice as long, roughly how does the work for pairwise token scoring change?",
+      "top_ids": [
+        "transformer.txt::1",
+        "transformer.txt::4",
+        "transformer.txt::14"
+      ],
+      "context_chars": 1114,
+      "evidence_ids": [
+        "transformer.txt::16"
+      ],
+      "sentence_intact": true,
+      "best_rank": 5,
+      "hit": false,
+      "runs": [
+        {
+          "answer": "I don't know. The context doesn't provide enough information about how the work for pairwise token scoring would change if an input becomes twice as long.",
+          "seconds": 8.68,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context doesn't provide information on how the work for pairwise token scoring changes if an input becomes twice as long.",
+          "seconds": 4.72,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context doesn't mention how the work for pairwise token scoring changes if an input becomes twice as long. The context discusses the limitations of sequential processing, the role of attention mechanisms, and the specifics of tokenization and loss functions, but doesn't address the impact of sequence length on pairwise token scoring.",
+          "seconds": 8.14,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.6,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context doesn't provide enough information to determine how the work for pairwise token scoring would change if an input becomes twice as long.",
+          "seconds": 5.12,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q38",
+      "type": "answerable",
+      "question": "Which design makes a person sign off on an automated system's actions at chosen points?",
+      "top_ids": [
+        "agents.txt::7",
+        "agents.txt::20",
+        "agents.txt::3"
+      ],
+      "context_chars": 971,
+      "evidence_ids": [
+        "agents.txt::7",
+        "agents.txt::8"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Human-in-the-loop system.",
+          "seconds": 6.66,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "Human-in-the-loop.",
+          "seconds": 2.6,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "Human-in-the-loop systems.",
+          "seconds": 2.75,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "Human-in-the-loop systems.",
+          "seconds": 2.69,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "Human-in-the-loop system.",
+          "seconds": 2.68,
+          "refused": false,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q39",
+      "type": "answerable",
+      "question": "How much access should each part of an automated assistant be granted to limit damage?",
+      "top_ids": [
+        "agents.txt::18",
+        "agents.txt::6",
+        "RAG.txt::14"
+      ],
+      "context_chars": 1302,
+      "evidence_ids": [
+        "agents.txt::18"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "The principle of least privilege should be followed, granting each component only the access it needs, to limit damage. ([agents.txt::18](agents.txt::18))",
+          "seconds": 8.44,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "The principle of least privilege should be followed, granting each component only the access it needs, to limit damage. [agents.txt::18]",
+          "seconds": 4.8,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "The principle of least privilege should be followed, granting each component only the access it needs. [agents.txt::18]",
+          "seconds": 4.25,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "The principle of least privilege should be followed, granting each component only the access it needs, to limit damage. [agents.txt::18]",
+          "seconds": 4.8,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "According to the context, each part of an automated assistant should be granted \"only the access it needs\" to limit damage, following the principle of least privilege (Source: [agents.txt::18]).",
+          "seconds": 5.86,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q40",
+      "type": "answerable",
+      "question": "Which observability practice captures the ordered steps of one execution so you can see where it went wrong?",
+      "top_ids": [
+        "agents.txt::9",
+        "agents.txt::8",
+        "agents.txt::17"
+      ],
+      "context_chars": 1333,
+      "evidence_ids": [
+        "agents.txt::18"
+      ],
+      "sentence_intact": true,
+      "best_rank": 4,
+      "hit": false,
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "seconds": 6.37,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.6,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.61,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.59,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context does not provide information on which observability practice captures the ordered steps of one execution.",
+          "seconds": 4.26,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q41",
+      "type": "answerable",
+      "question": "Which kind of agent memory persists between separate conversations?",
+      "top_ids": [
+        "agents.txt::11",
+        "agents.txt::2",
+        "agents.txt::10"
+      ],
+      "context_chars": 1285,
+      "evidence_ids": [
+        "agents.txt::10"
+      ],
+      "sentence_intact": true,
+      "best_rank": 3,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Long-term memory.",
+          "seconds": 6.12,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "Long-term memory.",
+          "seconds": 2.61,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "Long-term memory.",
+          "seconds": 2.57,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "Long-term memory.",
+          "seconds": 2.65,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "Long-term memory. [ids: [10], [11]]",
+          "seconds": 3.26,
+          "refused": false,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q42",
+      "type": "answerable",
+      "question": "When might one assistant with carefully built functions beat a team of cooperating assistants?",
+      "top_ids": [
+        "agents.txt::4",
+        "agents.txt::8",
+        "RAG.txt::14"
+      ],
+      "context_chars": 1165,
+      "evidence_ids": [
+        "agents.txt::15"
+      ],
+      "sentence_intact": true,
+      "best_rank": 6,
+      "hit": false,
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "seconds": 5.9,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.63,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.6,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context does not provide information on when one assistant with carefully built functions might beat a team of cooperating assistants.",
+          "seconds": 5.02,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.63,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q43",
+      "type": "answerable",
+      "question": "Why might having an automated system re-examine its own output still leave a mistake in place?",
+      "top_ids": [
+        "agents.txt::8",
+        "agents.txt::14",
+        "agents.txt::6"
+      ],
+      "context_chars": 1324,
+      "evidence_ids": [
+        "agents.txt::14"
+      ],
+      "sentence_intact": true,
+      "best_rank": 2,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "Having an automated system re-examine its own output through reflection may not guarantee correctness because reflection does not guarantee correctness. According to the context, reflection \"does not guarantee correctness and may sometimes reinforce an incorrect assumption\" ([agents.txt::14]).",
+          "seconds": 10.25,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Having an automated system re-examine its own output through reflection may not guarantee correctness, and may sometimes reinforce an incorrect assumption.",
+          "seconds": 4.58,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Having an automated system re-examine its own output through reflection may not guarantee correctness and may sometimes reinforce an incorrect assumption. This is because reflection does not guarantee correctness, and may sometimes leave a mistake in place.",
+          "seconds": 6.2,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Having an automated system re-examine its own output, also known as reflection, may not guarantee correctness because it does not guarantee that the agent has considered all possible scenarios or has the necessary information to make an accurate assessment.",
+          "seconds": 6.26,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Having an automated system re-examine its own output through reflection does not guarantee correctness, and it may sometimes reinforce an incorrect assumption. Therefore, even if an agent uses reflection to evaluate its previous work and identify possible improvements, it may still leave a mistake in place if the reflection process itself is flawed or based on an incorrect assumption.",
+          "seconds": 8.24,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q44",
+      "type": "answerable",
+      "question": "What kind of material is used to teach these systems the patterns of language?",
+      "top_ids": [
+        "LLM.txt::0",
+        "transformer.txt::10",
+        "transformer.txt::15"
+      ],
+      "context_chars": 1308,
+      "evidence_ids": [
+        "LLM.txt::0"
+      ],
+      "sentence_intact": true,
+      "best_rank": 1,
+      "hit": true,
+      "runs": [
+        {
+          "answer": "According to the context, the material used to teach LLMs the patterns of language is \"large datasets\" ([LLM.txt::0]).",
+          "seconds": 8.9,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Data. \n\nAccording to [LLM.txt::0], LLMs are trained on \"massive amounts of textual data\" to learn language patterns, context, and relationships between words.",
+          "seconds": 5.49,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Based on the context, it appears that the material used to teach these systems the patterns of language is \"large datasets\". This is mentioned in the quote from [transformer.txt::10], which states that \"Pretraining teaches models general patterns from large datasets\".",
+          "seconds": 6.95,
+          "refused": false,
+          "has_keyword": true
+        },
+        {
+          "answer": "Data. [LLM.txt::0]",
+          "seconds": 2.97,
+          "refused": false,
+          "has_keyword": false
+        },
+        {
+          "answer": "According to the context, the material used to teach these systems the patterns of language is \"large datasets\" ([LLM.txt::0]).",
+          "seconds": 4.57,
+          "refused": false,
+          "has_keyword": true
+        }
+      ]
+    },
+    {
+      "id": "q45",
+      "type": "unanswerable",
+      "question": "What is the default value of k in a RAG system?",
+      "top_ids": [
+        "RAG.txt::1",
+        "RAG.txt::8",
+        "RAG.txt::16"
+      ],
+      "context_chars": 1273,
+      "runs": [
+        {
+          "answer": "I don't know. The context does not specify the default value of k in a RAG system.",
+          "seconds": 7.58,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context mentions that setting k to five requests five candidate chunks, but it doesn't mention a default value of k.",
+          "seconds": 4.65,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.61,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.6,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context does not specify the default value of k in a RAG system.",
+          "seconds": 4.03,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q46",
+      "type": "unanswerable",
+      "question": "What year was BERT released?",
+      "top_ids": [
+        "transformer.txt::14",
+        "embeddings.txt::6",
+        "transformer.txt::3"
+      ],
+      "context_chars": 1298,
+      "runs": [
+        {
+          "answer": "I don't know. The context doesn't mention the release year of BERT.",
+          "seconds": 4.6,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.71,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context doesn't mention the release year of BERT.",
+          "seconds": 3.86,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.6,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The text does not mention the release year of BERT.",
+          "seconds": 3.61,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q47",
+      "type": "unanswerable",
+      "question": "How many attention heads does the original Transformer use?",
+      "top_ids": [
+        "transformer.txt::10",
+        "transformer.txt::11",
+        "transformer.txt::6"
+      ],
+      "context_chars": 1118,
+      "runs": [
+        {
+          "answer": "I don't know.",
+          "seconds": 2.88,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context doesn't provide information on the number of attention heads used by the original Transformer.",
+          "seconds": 4.32,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.59,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.61,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.6,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    },
+    {
+      "id": "q48",
+      "type": "unanswerable",
+      "question": "Which vector database has the fastest search speed?",
+      "top_ids": [
+        "embeddings.txt::10",
+        "embeddings.txt::11",
+        "embeddings.txt::12"
+      ],
+      "context_chars": 1443,
+      "runs": [
+        {
+          "answer": "I don't know. The context mentions various vector databases such as FAISS, Qdrant, Milvus, and Chroma, but it does not provide information on which one has the fastest search speed.",
+          "seconds": 9.58,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context doesn't provide information about the search speed of specific vector databases. It only mentions that \"Vector indexes accelerate the process of finding nearby vectors in large collections\" and that \"approximate nearest-neighbor search\" can improve speed and scalability, but it doesn't specify which vector database is the fastest.",
+          "seconds": 7.83,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.6,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know.",
+          "seconds": 2.74,
+          "refused": true,
+          "has_keyword": false
+        },
+        {
+          "answer": "I don't know. The context mentions that vector indexes accelerate the process of finding nearby vectors, but it does not specify which vector database has the fastest search speed.",
+          "seconds": 4.97,
+          "refused": true,
+          "has_keyword": false
+        }
+      ]
+    }
+  ]
+}
