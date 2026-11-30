@@ -49,7 +49,7 @@ def load_or_embed(model, chunks, model_name, cache_dir):
             pass                                   # unreadable or truncated file: fall through and recompute
     vectors = embed_texts(model, [c["text"] for c in chunks])
     path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_name(path.name + ".tmp")
+    tmp = path.with_name(f"{path.name}.{os.getpid()}.tmp")   # unique per process: two writers never share a temp file
     with open(tmp, "wb") as f:                     # open by handle so numpy does not append ".npy"
         np.save(f, vectors)
     os.replace(tmp, path)
@@ -63,6 +63,9 @@ class Pipeline:
         self.chunker, self.chunk_size, self.overlap = chunker, chunk_size, overlap
         self.retriever, self.pool, self.reranker_model = retriever, rerank_pool, reranker_model
         self.chunks = build_chunks(load_documents(folder), chunk_size, overlap, chunker)
+        if not self.chunks:
+            raise ValueError(f"no chunks built from {folder!r} (folder missing, empty, or without .txt files); "
+                             f"current directory: {os.getcwd()!r}")
         self.model = SentenceTransformer(MODEL_NAME)
         self.vectors, self.fingerprint, self.from_cache = load_or_embed(self.model, self.chunks, MODEL_NAME, cache_dir)
         self.bm25 = BM25([c["text"] for c in self.chunks])
