@@ -48,11 +48,20 @@ def load_or_embed(model, chunks, model_name, cache_dir):
         except (OSError, ValueError):
             pass                                   # unreadable or truncated file: fall through and recompute
     vectors = embed_texts(model, [c["text"] for c in chunks])
-    path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_name(f"{path.name}.{os.getpid()}.tmp")   # unique per process: two writers never share a temp file
-    with open(tmp, "wb") as f:                     # open by handle so numpy does not append ".npy"
-        np.save(f, vectors)
-    os.replace(tmp, path)
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with open(tmp, "wb") as f:                 # open by handle so numpy does not append ".npy"
+            np.save(f, vectors)
+        os.replace(tmp, path)
+    except OSError as e:                           # unwritable folder, a FILE where the folder should be, disk full
+        try:
+            tmp.unlink(missing_ok=True)            # best effort: do not leave a half-written temp file behind
+        except OSError:
+            pass                                   # cleanup must never hide the real error below
+        raise RuntimeError(f"cannot write the vector cache to {str(Path(cache_dir).resolve())!r} ({type(e).__name__}: {e}). "
+                           f"Make that folder writable, or remove it if it is a file. "
+                           f"Reading an existing cache needs no write access; only a cache miss writes.") from e
     return vectors, fp, False
 
 

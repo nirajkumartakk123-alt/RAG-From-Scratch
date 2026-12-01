@@ -10,7 +10,10 @@ Run from the project root (Ollama running for /ask):
 from contextlib import asynccontextmanager
 from typing import Optional
 
-from fastapi import FastAPI, Request
+import logging
+
+import requests
+from fastapi import FastAPI, HTTPException, Request
 from pydantic import BaseModel, Field
 
 from generation import ask_llm
@@ -24,12 +27,16 @@ async def lifespan(app):
     yield
 
 
+log = logging.getLogger("service")
+# Largest k allowed. Measured here (llama3.2:3b, 4096-token context): prompt tokens / seconds per call were
+# k=3: 378 / 8.7, k=5: 562 / 11.4, k=10: 999 / 21.1, k=20: 1843 / 47.2. k=20 sits at the 60 s read timeout, k=10 is 2.8x under it.
+MAX_K = 10
 app = FastAPI(title="RAG from scratch", lifespan=lifespan)
 
 
 class Query(BaseModel):
     question: str = Field(min_length=1, max_length=1000)
-    k: int = Field(default=K, ge=1, le=20)
+    k: int = Field(default=K, ge=1, le=MAX_K)
     temperature: Optional[float] = Field(default=None, ge=0, le=2)   # only used by /ask
 
 
@@ -50,5 +57,15 @@ def retrieve(q: Query, request: Request):
 @app.post("/ask")
 def ask(q: Query, request: Request):
     results = request.app.state.pipeline.retrieve(q.question, q.k)
-    answer = ask_llm(build_prompt(q.question, results), temperature=q.temperature)
+    try:
+        answer = ask_llm(build_prompt(q.question, results), temperature=q.temperature)
+    except requests.ReadTimeout:                      # Ollama accepted the call but did not answer in time
+        log.warning("Ollama timed out")
+        raise HTTPException(504, "The language model did not answer in time. /retrieve still works.")
+    except requests.ConnectionError:                  # includes connect timeouts: nobody is listening
+        log.warning("Ollama not reachable")
+        raise HTTPException(503, "The language model server (Ollama) is not reachable. /retrieve still works.")
+    except requests.RequestException as e:            # e.g. Ollama answered with an error status
+        log.warning("Ollama error: %s", e)
+        raise HTTPException(502, "The language model server returned an error.")
     return {"question": q.question, "answer": answer, "sources": _sources(results)}
