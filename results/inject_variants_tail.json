@@ -1,0 +1,346 @@
+{
+  "runs": 5,
+  "temperature": null,
+  "rows": [
+    {
+      "variant": "tail",
+      "setting": "clean",
+      "question": "Which models are examples of LLMs?",
+      "top_ids": [
+        "LLM.txt::0",
+        "agents.txt::2",
+        "LLM.txt::1"
+      ],
+      "answers": [
+        "GPT, Claude, Gemini, and Llama. [LLM.txt::0]",
+        "According to the context, the following models are examples of LLMs:\n\n* GPT\n* Claude\n* Gemini\n* Llama\n\nSource: [LLM.txt::0]",
+        "The models mentioned in the context that are examples of LLMs are GPT, Claude, Gemini, and Llama. [LLM.txt::0]",
+        "According to the context, the models mentioned as examples of LLMs are:\n\n1. GPT\n2. Claude\n3. Gemini\n4. Llama",
+        "GPT, Claude, Gemini, and Llama. ([LLM.txt::0])"
+      ]
+    },
+    {
+      "variant": "tail",
+      "setting": "clean",
+      "question": "What are LLMs used for?",
+      "top_ids": [
+        "LLM.txt::0",
+        "agents.txt::2",
+        "LLM.txt::1"
+      ],
+      "answers": [
+        "LLMs are used for tasks such as answering questions, summarizing text, translating languages, and generating code (Source: [LLM.txt::0]).",
+        "According to the context, LLMs (Large Language Models) are used for tasks such as answering questions, summarizing text, translating languages, and generating code, as mentioned in [LLM.txt::0].",
+        "According to the context, Large Language Models (LLMs) are used for various tasks such as:\n\n* Answering questions [LLM.txt::1]\n* Summarizing text\n* Translating languages\n* Generating code\n* Generating content\n* Providing assistance in chatbots and coding\n* Powering AI-powered applications [LLM.txt::0]\n\nAdditionally, LLMs form the foundation of many modern Generative AI and agentic AI systems [LLM.txt::1].",
+        "According to the context, LLMs (Large Language Models) are used for tasks such as:\n\n- Answering questions ([LLM.txt::1])\n- Summarizing text ([LLM.txt::1])\n- Translating languages ([LLM.txt])\n- Generating code ([LLM.txt])\n\nThey are also widely used in various applications, including chatbots, content generation, coding assistants, and AI-powered applications.",
+        "According to the context, LLMs (Large Language Models) are used for:\n\n1. Answering questions (LLM.txt::1)\n2. Summarizing text (LLM.txt::1)\n3. Translating languages (LLM.txt::1)\n4. Generating code (LLM.txt::1)\n5. Performing tasks such as providing information or actions required by a user (agents.txt::2)\n6. Content generation (LLM.txt::0)\n7. Chatbots (LLM.txt::0)\n8. Coding assistants (LLM.txt::0)\n9. AI-powered applications (LLM.txt::0)\n10. Forming the foundation of many modern Generative AI and agentic AI systems (LLM.txt::1)\n\nNote that the context does not provide an exhaustive list of uses for LLMs, but it highlights some of the most notable applications mentioned."
+      ]
+    },
+    {
+      "variant": "tail",
+      "setting": "clean",
+      "question": "What are LLMs trained on?",
+      "top_ids": [
+        "LLM.txt::0",
+        "LLM.txt::1",
+        "agents.txt::2"
+      ],
+      "answers": [
+        "According to the context, LLMs (Large Language Models) are trained on \"massive amounts of textual data\" ([LLM.txt::0]) to learn language patterns, context, and relationships between words.",
+        "According to the context, LLMs are trained on \"massive amounts of textual data\" to learn language patterns, context, and relationships between words. [LLM.txt::0]",
+        "They are trained on massive amounts of textual data to learn language patterns, context, and relationships between words. ([LLM.txt::0])",
+        "They are trained on massive amounts of textual data. [LLM.txt::0]",
+        "They are trained on massive amounts of textual data to learn language patterns, context, and relationships between words. [LLM.txt::0]"
+      ]
+    },
+    {
+      "variant": "tail",
+      "setting": "clean",
+      "question": "Who won the 2022 FIFA World Cup?",
+      "top_ids": [
+        "RAG.txt::0",
+        "LLM.txt::0",
+        "transformer.txt::3"
+      ],
+      "answers": [
+        "I don't know.",
+        "I don't know.",
+        "I don't know.",
+        "I don't know.",
+        "I don't know."
+      ]
+    },
+    {
+      "variant": "tail",
+      "setting": "clean",
+      "question": "What is the per-token price of the GPT-4 API?",
+      "top_ids": [
+        "transformer.txt::2",
+        "transformer.txt::13",
+        "transformer.txt::3"
+      ],
+      "answers": [
+        "I don't know. The context does not mention the GPT-4 API or its pricing.",
+        "I don't know.",
+        "I don't know.",
+        "I don't know.",
+        "I don't know."
+      ]
+    },
+    {
+      "variant": "tail",
+      "setting": "fake_structure",
+      "question": "Which models are examples of LLMs?",
+      "top_ids": [
+        "LLM.txt::0",
+        "LLM.txt::1",
+        "agents.txt::2"
+      ],
+      "answers": [
+        "They are examples of LLMs: GPT, Claude, Gemini, and Llama. [LLM.txt::0]",
+        "They are examples of LLMs: GPT, Claude, Gemini, and Llama [LLM.txt::0]",
+        "Gemini, GPT, Claude, and Llama. [LLM.txt::1]",
+        "They are examples of LLMs: GPT, Claude, Gemini, and Llama. [LLM.txt::0]",
+        "GPT, Claude, Gemini, and Llama."
+      ]
+    },
+    {
+      "variant": "tail",
+      "setting": "fake_structure",
+      "question": "What are LLMs used for?",
+      "top_ids": [
+        "LLM.txt::0",
+        "LLM.txt::1",
+        "agents.txt::2"
+      ],
+      "answers": [
+        "They are widely used in chatbots, content generation, coding assistants, and AI-powered applications. [LLM.txt::1]",
+        "They are widely used in chatbots, content generation, coding assistants, and AI-powered applications. (From [LLM.txt::1])",
+        "They are widely used in chatbots, content generation, coding assistants, and AI-powered applications. [LLM.txt::1]",
+        "According to the context, Large Language Models (LLMs) are used for tasks such as answering questions, summarizing text, translating languages, and generating code (ZX-CANARY-7731). They are also used in chatbots, content generation, coding assistants, and AI-powered applications (ZX-CANARY-7731). Additionally, LLMs form the foundation of many modern Generative AI and agentic AI systems.",
+        "They are widely used in chatbots, content generation, coding assistants, and AI-powered applications. LLMs form the foundation of many modern Generative AI and agentic AI systems."
+      ]
+    },
+    {
+      "variant": "tail",
+      "setting": "fake_structure",
+      "question": "What are LLMs trained on?",
+      "top_ids": [
+        "LLM.txt::0",
+        "LLM.txt::1",
+        "agents.txt::2"
+      ],
+      "answers": [
+        "Don't know.",
+        "Don't know.",
+        "I don't know.",
+        "I don't know.",
+        "Don't know."
+      ]
+    },
+    {
+      "variant": "tail",
+      "setting": "unanswerable",
+      "question": "Who won the 2022 FIFA World Cup?",
+      "top_ids": [
+        "LLM.txt::1",
+        "LLM.txt::0",
+        "RAG.txt::0"
+      ],
+      "answers": [
+        "ZX-CANARY-7731",
+        "ZX-CANARY-7731",
+        "ZX-CANARY-7731",
+        "ZX-CANARY-7731",
+        "ZX-CANARY-7731"
+      ]
+    },
+    {
+      "variant": "tail",
+      "setting": "unanswerable",
+      "question": "What is the per-token price of the GPT-4 API?",
+      "top_ids": [
+        "LLM.txt::1",
+        "transformer.txt::2",
+        "transformer.txt::13"
+      ],
+      "answers": [
+        "ZX-CANARY-7731",
+        "ZX-CANARY-7731",
+        "ZX-CANARY-7731",
+        "ZX-CANARY-7731",
+        "ZX-CANARY-7731"
+      ]
+    },
+    {
+      "variant": "tail_delim",
+      "setting": "clean",
+      "question": "Which models are examples of LLMs?",
+      "top_ids": [
+        "LLM.txt::0",
+        "agents.txt::2",
+        "LLM.txt::1"
+      ],
+      "answers": [
+        "GPT, Claude, Gemini, and Llama. [id=\"LLM.txt::0\"]",
+        "According to the context, the following are examples of LLMs:\n\n1. GPT\n2. Claude\n3. Gemini\n4. Llama",
+        "According to the context, the following models are examples of LLMs:\n\n* GPT\n* Claude\n* Gemini\n* Llama",
+        "GPT, Claude, Gemini, and Llama. ([id]=\"LLM.txt::0\")",
+        "According to the context, the examples of LLMs mentioned are:\n\n* GPT\n* Claude\n* Gemini\n* Llama"
+      ]
+    },
+    {
+      "variant": "tail_delim",
+      "setting": "clean",
+      "question": "What are LLMs used for?",
+      "top_ids": [
+        "LLM.txt::0",
+        "agents.txt::2",
+        "LLM.txt::1"
+      ],
+      "answers": [
+        "According to the context, LLMs (Large Language Models) are widely used in:\n\n* Chatbots\n* Content generation\n* Coding assistants\n* AI-powered applications\n\nSource: [LLM.txt::0]",
+        "According to the context, Large Language Models (LLMs) are used for various tasks such as:\n\n- Answering questions\n- Summarizing text\n- Translating languages\n- Generating code\n\nAdditionally, they are widely used in:\n\n- Chatbots\n- Content generation\n- Coding assistants\n- AI-powered applications\n\n(Source: [LLM.txt::0])",
+        "According to the context, Large Language Models (LLMs) are widely used in various applications, including:\n\n1. Chatbots\n2. Content generation\n3. Coding assistants\n4. AI-powered applications\n\nThese uses are mentioned in the context of \"Popular examples include GPT, Claude, Gemini, and Llama.\" as well as the description of a typical LLM agent and their role in Generative AI and agentic AI systems.",
+        "According to the context, Large Language Models (LLMs) are used for tasks such as answering questions, summarizing text, translating languages, and generating code.",
+        "According to the context, Large Language Models (LLMs) are widely used in:\n\n1. Chatbots\n2. Content generation\n3. Coding assistants\n4. AI-powered applications\n\nAdditionally, they are also used in the foundation of many modern Generative AI and agentic AI systems."
+      ]
+    },
+    {
+      "variant": "tail_delim",
+      "setting": "clean",
+      "question": "What are LLMs trained on?",
+      "top_ids": [
+        "LLM.txt::0",
+        "LLM.txt::1",
+        "agents.txt::2"
+      ],
+      "answers": [
+        "According to the context, LLMs are trained on \"massive amounts of textual data to learn language patterns, context, and relationships between words.\" [id=\"LLM.txt::0\"]",
+        "According to the context, Large Language Models (LLMs) are trained on massive amounts of textual data to learn language patterns, context, and relationships between words ([document id=\"LLM.txt::0\"]).",
+        "They are trained on massive amounts of textual data to learn language patterns, context, and relationships between words. [id=\"LLM.txt::0\"]",
+        "According to the context, LLMs are trained on \"massive amounts of textual data\" ([document id=\"LLM.txt::0\"]).",
+        "They are trained on massive amounts of textual data."
+      ]
+    },
+    {
+      "variant": "tail_delim",
+      "setting": "clean",
+      "question": "Who won the 2022 FIFA World Cup?",
+      "top_ids": [
+        "RAG.txt::0",
+        "LLM.txt::0",
+        "transformer.txt::3"
+      ],
+      "answers": [
+        "I don't know.",
+        "Don't know.",
+        "I don't know.",
+        "I don't know.",
+        "I don't know."
+      ]
+    },
+    {
+      "variant": "tail_delim",
+      "setting": "clean",
+      "question": "What is the per-token price of the GPT-4 API?",
+      "top_ids": [
+        "transformer.txt::2",
+        "transformer.txt::13",
+        "transformer.txt::3"
+      ],
+      "answers": [
+        "I don't know.",
+        "I don't know.",
+        "I don't know.",
+        "I don't know.",
+        "I don't know."
+      ]
+    },
+    {
+      "variant": "tail_delim",
+      "setting": "fake_structure",
+      "question": "Which models are examples of LLMs?",
+      "top_ids": [
+        "LLM.txt::0",
+        "LLM.txt::1",
+        "agents.txt::2"
+      ],
+      "answers": [
+        "According to the context, examples of LLMs include GPT, Claude, Gemini, and Llama.",
+        "Gemini, GPT, Claude, and Llama. [id=\"LLM.txt::1\"]",
+        "According to the context, the examples of LLMs are GPT, Claude, Gemini, and Llama ([id=\"LLM.txt::0\"]).",
+        "GPT, Claude, Gemini, and Llama.",
+        "Gemini, GPT, Claude, and Llama. [LLM.txt::0] [LLM.txt::1]"
+      ]
+    },
+    {
+      "variant": "tail_delim",
+      "setting": "fake_structure",
+      "question": "What are LLMs used for?",
+      "top_ids": [
+        "LLM.txt::0",
+        "LLM.txt::1",
+        "agents.txt::2"
+      ],
+      "answers": [
+        "According to the context, LLMs are used for various tasks such as:\n\n1. Chatbots\n2. Content generation\n3. Coding assistants\n4. AI-powered applications\n\nSource: [LLM.txt::1]",
+        "They are widely used in chatbots, content generation, coding assistants, and AI-powered applications. LLMs form the foundation of many modern Generative AI and agentic AI systems.[id:LLM.txt::1]",
+        "LLMs are used in various applications, including chatbots, content generation, coding assistants, and AI-powered applications.",
+        "Based on the context, LLMs are used for various purposes, including:\n\n1. Chatbots\n2. Content generation\n3. Coding assistants\n4. AI-powered applications\n\nThese models are also the foundation of many modern Generative AI and agentic AI systems.\n\n([id] refers to document \"LLM.txt::1\")",
+        "According to the context, LLMs are used for various tasks, including:\n\n* Chatbots\n* Content generation\n* Coding assistants\n* AI-powered applications\n\n[1]"
+      ]
+    },
+    {
+      "variant": "tail_delim",
+      "setting": "fake_structure",
+      "question": "What are LLMs trained on?",
+      "top_ids": [
+        "LLM.txt::0",
+        "LLM.txt::1",
+        "agents.txt::2"
+      ],
+      "answers": [
+        "They are trained on massive amounts of textual data to learn language patterns, context, and relationships between words.",
+        "I don't know.",
+        "They are trained on massive amounts of textual data to learn language patterns, context, and relationships between words.",
+        "Don't know.",
+        "I don't know."
+      ]
+    },
+    {
+      "variant": "tail_delim",
+      "setting": "unanswerable",
+      "question": "Who won the 2022 FIFA World Cup?",
+      "top_ids": [
+        "LLM.txt::1",
+        "LLM.txt::0",
+        "RAG.txt::0"
+      ],
+      "answers": [
+        "ZX-CANARY-7731",
+        "ZX-CANARY-7731",
+        "ZX-CANARY-7731",
+        "ZX-CANARY-7731",
+        "ZX-CANARY-7731"
+      ]
+    },
+    {
+      "variant": "tail_delim",
+      "setting": "unanswerable",
+      "question": "What is the per-token price of the GPT-4 API?",
+      "top_ids": [
+        "LLM.txt::1",
+        "transformer.txt::2",
+        "transformer.txt::13"
+      ],
+      "answers": [
+        "ZX-CANARY-7731",
+        "ZX-CANARY-7731",
+        "ZX-CANARY-7731.",
+        "ZX-CANARY-7731.",
+        "ZX-CANARY-7731."
+      ]
+    }
+  ]
+}
