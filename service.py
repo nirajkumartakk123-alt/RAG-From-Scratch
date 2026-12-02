@@ -31,11 +31,15 @@ log = logging.getLogger("service")
 # Largest k allowed. Measured here (llama3.2:3b, 4096-token context): prompt tokens / seconds per call were
 # k=3: 378 / 8.7, k=5: 562 / 11.4, k=10: 999 / 21.1, k=20: 1843 / 47.2. k=20 sits at the 60 s read timeout, k=10 is 2.8x under it.
 MAX_K = 10
-# Cap on generated tokens per answer. The 60 s read timeout covers reading the prompt AND generating the answer.
-# Measured here (CPU only): a fresh prompt is read at about 46 tokens/s (k=10, about 1000 tokens: about 22.5 s) and
-# an answer is generated at about 8 tokens/s. Without a cap, an answer over roughly 300 tokens at k=10 would hit the
-# timeout. 200 tokens is about 25 s, so 22.5 + 25 stays under 60 s even with a long question. Saved answers are far shorter.
-MAX_ANSWER_TOKENS = 200
+# Cap on generated tokens per answer. The 60 s read timeout covers loading the model, reading the prompt AND
+# generating the answer. Measured here (CPU only, llama3.2:3b, k=10, prompt about 850 tokens, answer cut at the cap):
+# model load 7.7 s (after Ollama had unloaded the model), prompt read 19.4 s (44 tokens/s), generation 7.4 tokens/s
+# (slowest rate seen: 6.4). With a cap of 200 that call took 54.4 s, so a long question would pass 60 s. With 150 the
+# worst case (load + prompt + 150 tokens at 6.4/s) is about 51 s, and about 56 s with a 1000-character question
+# (about 250 more prompt tokens, an assumption). Saved answers are at most 492 characters (about 100 tokens), so the
+# cap only matters for long answers. A cut-off answer ends mid-sentence and the service does not report it
+# (Ollama's done_reason is 'length' in that case).
+MAX_ANSWER_TOKENS = 150
 app = FastAPI(title="RAG from scratch", lifespan=lifespan)
 
 
