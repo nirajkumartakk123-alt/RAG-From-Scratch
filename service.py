@@ -31,6 +31,11 @@ log = logging.getLogger("service")
 # Largest k allowed. Measured here (llama3.2:3b, 4096-token context): prompt tokens / seconds per call were
 # k=3: 378 / 8.7, k=5: 562 / 11.4, k=10: 999 / 21.1, k=20: 1843 / 47.2. k=20 sits at the 60 s read timeout, k=10 is 2.8x under it.
 MAX_K = 10
+# Cap on generated tokens per answer. The 60 s read timeout covers reading the prompt AND generating the answer.
+# Measured here (CPU only): a fresh prompt is read at about 46 tokens/s (k=10, about 1000 tokens: about 22.5 s) and
+# an answer is generated at about 8 tokens/s. Without a cap, an answer over roughly 300 tokens at k=10 would hit the
+# timeout. 200 tokens is about 25 s, so 22.5 + 25 stays under 60 s even with a long question. Saved answers are far shorter.
+MAX_ANSWER_TOKENS = 200
 app = FastAPI(title="RAG from scratch", lifespan=lifespan)
 
 
@@ -58,7 +63,7 @@ def retrieve(q: Query, request: Request):
 def ask(q: Query, request: Request):
     results = request.app.state.pipeline.retrieve(q.question, q.k)
     try:
-        answer = ask_llm(build_prompt(q.question, results), temperature=q.temperature)
+        answer = ask_llm(build_prompt(q.question, results), temperature=q.temperature, max_tokens=MAX_ANSWER_TOKENS)
     except requests.ReadTimeout:                      # Ollama accepted the call but did not answer in time
         log.warning("Ollama timed out")
         raise HTTPException(504, "The language model did not answer in time. /retrieve still works.")

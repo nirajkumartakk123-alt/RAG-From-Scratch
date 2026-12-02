@@ -10,14 +10,19 @@ LLM_MODEL = "llama3.2:3b"
 # 60 s read = 2.5x the worst cold case seen; the old 300 s let a hung Ollama hold a worker for 5 minutes.
 LLM_TIMEOUT = (5, 60)
 
-def ask_llm(prompt, model=LLM_MODEL, temperature=None):
+def ask_llm(prompt, model=LLM_MODEL, temperature=None, max_tokens=None):
     payload = {
         "model": model,
         "messages": [{"role": "user", "content": prompt}],
         "stream": False,
     }
+    options = {}
     if temperature is not None:          # None = keep Ollama's default sampling
-        payload["options"] = {"temperature": temperature}
+        options["temperature"] = temperature
+    if max_tokens is not None:           # None = no cap (evaluate.py); the service passes one
+        options["num_predict"] = max_tokens
+    if options:
+        payload["options"] = options
     resp = requests.post(OLLAMA_URL, json=payload, timeout=LLM_TIMEOUT)
     resp.raise_for_status()
     return resp.json()["message"]["content"]
